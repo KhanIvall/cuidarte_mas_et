@@ -1,0 +1,16 @@
+﻿Fecha: 2026-12-08 13:27:09
+API: http://localhost:4445
+LOGIN medico status=200 token_present=True
+LOGIN clave incorrecta status=401
+REGISTRO 5 caracteres status=400 (ERS pide 12 con complejidad; esquema actual min 6)
+REGISTRO 6 caracteres sin complejidad status=201
+REGISTRO 12 caracteres sin complejidad status=201
+CONSULTA columna contrasena (sin volcar el valor):
+nombre_usuario|largo|parece_bcrypt|igual_al_nombre
+admin|5|f|t
+medico|6|f|t
+paciente|8|f|t
+etari6|6|f|f
+etari12|12|f|f
+(5 rows)
+etari6 almacenada igual al texto enviado (6 caracteres, sin complejidad): t

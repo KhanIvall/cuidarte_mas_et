@@ -1,0 +1,24 @@
+﻿Corrida de aceptación, con pausa de 300 ms y keep-alive. Fecha 2026-12-08.
+Antes hubo una corrida sin pausa: desde 50 usuarios apareció java.net.BindException en JMeter (puertos del cliente), no un error HTTP de la API. Esos jtl están en primera-sin-pausa/. No usarlos como el criterio del ERS.
+Umbral NFR-PERF-1: p95 CRUD menor a 300 ms. NFR-PERF-2: portada menor a 2 s. NFR-PERF-3: 200 usuarios.
+
+FASE 20
+login	n=375	avg_ms=21,8	p95_ms=50	err=0	err_pct=0,00
+GET pacientes	n=364	avg_ms=12	p95_ms=24	err=0	err_pct=0,00
+portada	n=359	avg_ms=2,9	p95_ms=5	err=0	err_pct=0,00
+
+FASE 50
+login	n=850	avg_ms=25,2	p95_ms=55	err=0	err_pct=0,00
+GET pacientes	n=824	avg_ms=17,1	p95_ms=35	err=0	err_pct=0,00
+portada	n=808	avg_ms=2,6	p95_ms=4	err=0	err_pct=0,00
+
+FASE 100
+login	n=2137	avg_ms=15,2	p95_ms=26	err=0	err_pct=0,00
+GET pacientes	n=2105	avg_ms=11,1	p95_ms=19	err=0	err_pct=0,00
+portada	n=2072	avg_ms=2,2	p95_ms=4	err=0	err_pct=0,00
+
+FASE 200
+login	n=4676	avg_ms=35,2	p95_ms=90	err=0	err_pct=0,00
+GET pacientes	n=4607	avg_ms=22,1	p95_ms=52	err=0	err_pct=0,00
+portada	n=4539	avg_ms=2,1	p95_ms=4	err=0	err_pct=0,00
+
