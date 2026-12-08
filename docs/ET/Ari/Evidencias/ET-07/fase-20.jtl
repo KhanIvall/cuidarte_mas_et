@@ -1,0 +1,1099 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796747714443,118,login,200,OK,carga 1-1,text,true,,584,235,3,3,http://localhost:4445/autenticacion/login,112,0,44
+1796747714545,17,login,200,OK,carga 1-2,text,true,,584,235,3,3,http://localhost:4445/autenticacion/login,11,0,2
+1796747714794,41,login,200,OK,carga 1-3,text,true,,584,235,4,4,http://localhost:4445/autenticacion/login,41,0,2
+1796747714904,14,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,4,4,http://localhost:4445/pacientes,13,0,0
+1796747714904,35,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,4,4,http://localhost:4445/pacientes,35,0,0
+1796747715045,49,login,200,OK,carga 1-4,text,true,,584,235,5,5,http://localhost:4445/autenticacion/login,49,0,2
+1796747715138,9,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,5,5,http://localhost:4445/pacientes,9,0,0
+1796747715220,6,portada,200,OK,carga 1-1,text,true,,1252,116,5,5,http://localhost:3334/,5,0,2
+1796747715242,5,portada,200,OK,carga 1-2,text,true,,1252,116,6,6,http://localhost:3334/,5,0,1
+1796747715296,40,login,200,OK,carga 1-5,text,true,,584,235,6,6,http://localhost:4445/autenticacion/login,40,0,2
+1796747715395,10,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,6,6,http://localhost:4445/pacientes,10,0,0
+1796747715450,7,portada,200,OK,carga 1-3,text,true,,1252,116,6,6,http://localhost:3334/,7,0,2
+1796747715527,40,login,200,OK,carga 1-1,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,40,0,0
+1796747715543,26,login,200,OK,carga 1-6,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,26,0,2
+1796747715549,44,login,200,OK,carga 1-2,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,44,0,0
+1796747715638,11,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,7,7,http://localhost:4445/pacientes,11,0,0
+1796747715708,6,portada,200,OK,carga 1-4,text,true,,1252,116,7,7,http://localhost:3334/,5,0,2
+1796747715759,38,login,200,OK,carga 1-3,text,true,,584,235,8,8,http://localhost:4445/autenticacion/login,38,0,0
+1796747715793,14,login,200,OK,carga 1-7,text,true,,584,235,8,8,http://localhost:4445/autenticacion/login,14,0,2
+1796747715868,11,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,8,8,http://localhost:4445/pacientes,11,0,0
+1796747715871,9,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,8,8,http://localhost:4445/pacientes,9,0,0
+1796747715896,9,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,8,8,http://localhost:4445/pacientes,9,0,0
+1796747715952,5,portada,200,OK,carga 1-5,text,true,,1252,116,8,8,http://localhost:3334/,5,0,2
+1796747716015,14,login,200,OK,carga 1-4,text,true,,584,235,9,9,http://localhost:4445/autenticacion/login,14,0,0
+1796747716043,13,login,200,OK,carga 1-8,text,true,,584,235,9,9,http://localhost:4445/autenticacion/login,13,0,2
+1796747716099,11,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,9,9,http://localhost:4445/pacientes,11,0,0
+1796747716108,10,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,9,9,http://localhost:4445/pacientes,10,0,0
+1796747716182,4,portada,200,OK,carga 1-1,text,true,,1252,116,9,9,http://localhost:3334/,4,0,0
+1796747716183,8,portada,200,OK,carga 1-6,text,true,,1252,116,9,9,http://localhost:3334/,8,0,2
+1796747716206,4,portada,200,OK,carga 1-2,text,true,,1252,116,9,9,http://localhost:3334/,4,0,0
+1796747716260,39,login,200,OK,carga 1-5,text,true,,584,235,10,10,http://localhost:4445/autenticacion/login,39,0,0
+1796747716309,16,login,200,OK,carga 1-9,text,true,,584,235,10,10,http://localhost:4445/autenticacion/login,16,0,2
+1796747716331,11,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,10,10,http://localhost:4445/pacientes,11,0,0
+1796747716360,8,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,10,10,http://localhost:4445/pacientes,8,0,0
+1796747716411,4,portada,200,OK,carga 1-3,text,true,,1252,116,10,10,http://localhost:3334/,4,0,0
+1796747716420,7,portada,200,OK,carga 1-7,text,true,,1252,116,10,10,http://localhost:3334/,7,0,2
+1796747716488,40,login,200,OK,carga 1-1,text,true,,584,235,11,11,http://localhost:4445/autenticacion/login,40,0,0
+1796747716511,18,login,200,OK,carga 1-2,text,true,,584,235,11,11,http://localhost:4445/autenticacion/login,18,0,0
+1796747716492,38,login,200,OK,carga 1-6,text,true,,584,235,11,11,http://localhost:4445/autenticacion/login,38,0,0
+1796747716542,13,login,200,OK,carga 1-10,text,true,,584,235,11,11,http://localhost:4445/autenticacion/login,13,0,1
+1796747716601,10,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,11,11,http://localhost:4445/pacientes,10,0,0
+1796747716627,9,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,11,11,http://localhost:4445/pacientes,9,0,0
+1796747716644,3,portada,200,OK,carga 1-4,text,true,,1252,116,11,11,http://localhost:3334/,3,0,0
+1796747716670,5,portada,200,OK,carga 1-8,text,true,,1252,116,11,11,http://localhost:3334/,5,0,2
+1796747716729,28,login,200,OK,carga 1-7,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,28,0,0
+1796747716716,41,login,200,OK,carga 1-3,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,41,0,0
+1796747716793,17,login,200,OK,carga 1-11,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,17,0,2
+1796747716832,13,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,12,12,http://localhost:4445/pacientes,13,0,0
+1796747716831,15,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,12,12,http://localhost:4445/pacientes,15,0,0
+1796747716831,17,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,12,12,http://localhost:4445/pacientes,16,0,0
+1796747716856,9,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,12,12,http://localhost:4445/pacientes,9,0,0
+1796747716913,4,portada,200,OK,carga 1-5,text,true,,1252,116,12,12,http://localhost:3334/,4,0,0
+1796747716938,6,portada,200,OK,carga 1-9,text,true,,1252,116,12,12,http://localhost:3334/,6,0,2
+1796747716949,37,login,200,OK,carga 1-4,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,37,0,0
+1796747716978,14,login,200,OK,carga 1-8,text,true,,584,235,13,13,http://localhost:4445/autenticacion/login,14,0,0
+1796747717044,19,login,200,OK,carga 1-12,text,true,,584,235,13,13,http://localhost:4445/autenticacion/login,18,0,2
+1796747717058,13,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,13,13,http://localhost:4445/pacientes,13,0,0
+1796747717058,15,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,13,13,http://localhost:4445/pacientes,15,0,0
+1796747717112,9,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,13,13,http://localhost:4445/pacientes,8,0,0
+1796747717147,3,portada,200,OK,carga 1-6,text,true,,1252,116,13,13,http://localhost:3334/,3,0,0
+1796747717148,3,portada,200,OK,carga 1-1,text,true,,1252,116,13,13,http://localhost:3334/,2,0,0
+1796747717149,2,portada,200,OK,carga 1-2,text,true,,1252,116,13,13,http://localhost:3334/,1,0,0
+1796747717167,5,portada,200,OK,carga 1-10,text,true,,1252,116,13,13,http://localhost:3334/,5,0,2
+1796747717219,37,login,200,OK,carga 1-5,text,true,,584,235,14,14,http://localhost:4445/autenticacion/login,37,0,0
+1796747717245,12,login,200,OK,carga 1-9,text,true,,584,235,14,14,http://localhost:4445/autenticacion/login,12,0,0
+1796747717289,8,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,14,14,http://localhost:4445/pacientes,8,0,0
+1796747717294,8,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,14,14,http://localhost:4445/pacientes,8,0,0
+1796747717295,12,login,200,OK,carga 1-13,text,true,,584,235,14,14,http://localhost:4445/autenticacion/login,12,0,2
+1796747717364,9,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,14,14,http://localhost:4445/pacientes,9,0,0
+1796747717372,2,portada,200,OK,carga 1-7,text,true,,1252,116,14,14,http://localhost:3334/,2,0,0
+1796747717375,2,portada,200,OK,carga 1-3,text,true,,1252,116,14,14,http://localhost:3334/,2,0,0
+1796747717423,4,portada,200,OK,carga 1-11,text,true,,1252,116,14,14,http://localhost:3334/,4,0,1
+1796747717451,41,login,200,OK,carga 1-6,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,41,0,0
+1796747717452,40,login,200,OK,carga 1-1,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,40,0,0
+1796747717452,41,login,200,OK,carga 1-2,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,41,0,0
+1796747717473,34,login,200,OK,carga 1-10,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,34,0,0
+1796747717544,11,login,200,OK,carga 1-14,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,11,0,1
+1796747717559,7,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,15,15,http://localhost:4445/pacientes,7,0,0
+1796747717557,10,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,15,15,http://localhost:4445/pacientes,10,0,0
+1796747717599,3,portada,200,OK,carga 1-4,text,true,,1252,116,15,15,http://localhost:3334/,3,0,0
+1796747717604,2,portada,200,OK,carga 1-8,text,true,,1252,116,15,15,http://localhost:3334/,2,0,0
+1796747717608,7,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,15,15,http://localhost:4445/pacientes,7,0,0
+1796747717674,5,portada,200,OK,carga 1-12,text,true,,1252,116,15,15,http://localhost:3334/,5,0,2
+1796747717676,37,login,200,OK,carga 1-7,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,37,0,0
+1796747717677,37,login,200,OK,carga 1-3,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,37,0,0
+1796747717729,11,login,200,OK,carga 1-11,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,11,0,0
+1796747717793,14,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,16,16,http://localhost:4445/pacientes,13,0,0
+1796747717794,17,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,16,16,http://localhost:4445/pacientes,17,0,0
+1796747717794,20,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,16,16,http://localhost:4445/pacientes,20,0,0
+1796747717790,25,login,200,OK,carga 1-15,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,25,0,2
+1796747717807,14,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,16,16,http://localhost:4445/pacientes,14,0,0
+1796747717857,7,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,16,16,http://localhost:4445/pacientes,7,0,0
+1796747717868,2,portada,200,OK,carga 1-5,text,true,,1252,116,16,16,http://localhost:3334/,2,0,0
+1796747717867,3,portada,200,OK,carga 1-9,text,true,,1252,116,16,16,http://localhost:3334/,3,0,0
+1796747717903,12,login,200,OK,carga 1-4,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,12,0,0
+1796747717908,12,login,200,OK,carga 1-8,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,11,0,0
+1796747717917,5,portada,200,OK,carga 1-13,text,true,,1252,116,16,16,http://localhost:3334/,5,0,1
+1796747717980,11,login,200,OK,carga 1-12,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,11,0,0
+1796747718015,9,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,17,17,http://localhost:4445/pacientes,9,0,0
+1796747718015,10,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,17,17,http://localhost:4445/pacientes,10,0,0
+1796747718041,8,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,17,17,http://localhost:4445/pacientes,8,0,0
+1796747718042,13,login,200,OK,carga 1-16,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,13,0,1
+1796747718109,3,portada,200,OK,carga 1-6,text,true,,1252,116,17,17,http://localhost:3334/,3,0,0
+1796747718113,2,portada,200,OK,carga 1-2,text,true,,1252,116,17,17,http://localhost:3334/,2,0,0
+1796747718115,2,portada,200,OK,carga 1-1,text,true,,1252,116,17,17,http://localhost:3334/,2,0,0
+1796747718122,2,portada,200,OK,carga 1-10,text,true,,1252,116,17,17,http://localhost:3334/,2,0,0
+1796747718117,8,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,17,17,http://localhost:4445/pacientes,8,0,0
+1796747718166,4,portada,200,OK,carga 1-14,text,true,,1252,116,17,17,http://localhost:3334/,4,0,1
+1796747718171,9,login,200,OK,carga 1-9,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,9,0,0
+1796747718171,10,login,200,OK,carga 1-5,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,10,0,0
+1796747718216,10,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,17,17,http://localhost:4445/pacientes,10,0,0
+1796747718221,9,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,17,17,http://localhost:4445/pacientes,9,0,0
+1796747718223,13,login,200,OK,carga 1-13,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,13,0,0
+1796747718303,10,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,18,18,http://localhost:4445/pacientes,10,0,0
+1796747718303,14,login,200,OK,carga 1-17,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,14,0,2
+1796747718324,3,portada,200,OK,carga 1-7,text,true,,1252,116,18,18,http://localhost:3334/,3,0,0
+1796747718327,2,portada,200,OK,carga 1-3,text,true,,1252,116,18,18,http://localhost:3334/,2,0,0
+1796747718350,2,portada,200,OK,carga 1-11,text,true,,1252,116,18,18,http://localhost:3334/,2,0,0
+1796747718357,7,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,18,18,http://localhost:4445/pacientes,7,0,0
+1796747718412,16,login,200,OK,carga 1-6,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,16,0,0
+1796747718416,13,login,200,OK,carga 1-2,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,13,0,0
+1796747718427,4,portada,200,OK,carga 1-15,text,true,,1252,116,18,18,http://localhost:3334/,4,0,1
+1796747718418,17,login,200,OK,carga 1-1,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,17,0,0
+1796747718425,11,login,200,OK,carga 1-10,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,11,0,0
+1796747718472,10,login,200,OK,carga 1-14,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,10,0,0
+1796747718481,9,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,19,19,http://localhost:4445/pacientes,9,0,0
+1796747718483,9,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,19,19,http://localhost:4445/pacientes,9,0,0
+1796747718527,3,portada,200,OK,carga 1-4,text,true,,1252,116,19,19,http://localhost:3334/,3,0,0
+1796747718532,2,portada,200,OK,carga 1-8,text,true,,1252,116,19,19,http://localhost:3334/,2,0,0
+1796747718537,10,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,19,19,http://localhost:4445/pacientes,10,0,0
+1796747718539,13,login,200,OK,carga 1-18,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,13,0,2
+1796747718613,3,portada,200,OK,carga 1-12,text,true,,1252,116,19,19,http://localhost:3334/,3,0,0
+1796747718618,8,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,19,19,http://localhost:4445/pacientes,8,0,0
+1796747718628,10,login,200,OK,carga 1-7,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,10,0,0
+1796747718630,10,login,200,OK,carga 1-3,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,10,0,0
+1796747718654,10,login,200,OK,carga 1-11,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,10,0,0
+1796747718666,7,portada,200,OK,carga 1-16,text,true,,1252,116,19,19,http://localhost:3334/,7,0,1
+1796747718729,12,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747718731,12,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747718731,18,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,18,0,0
+1796747718736,16,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,16,0,0
+1796747718738,17,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,16,0,0
+1796747718784,8,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747718791,2,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747718794,1,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,1,0,0
+1796747718790,11,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,1
+1796747718831,12,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747718836,9,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747718848,1,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,1,0,0
+1796747718854,7,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747718918,10,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747718928,3,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,3,0,1
+1796747718940,7,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747718941,7,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747718966,8,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747718974,8,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1796747719049,2,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747719049,2,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747719049,11,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,2
+1796747719064,3,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747719064,3,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747719064,9,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747719095,2,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747719093,11,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747719110,9,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747719110,14,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747719156,11,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747719156,12,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747719156,13,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747719172,4,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,4,0,1
+1796747719234,9,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747719234,12,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747719249,2,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747719249,2,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747719280,2,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747719296,7,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747719374,3,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747719375,8,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747719374,22,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747719359,36,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,36,0,0
+1796747719359,39,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,39,0,0
+1796747719405,8,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747719374,41,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,41,0,0
+1796747719405,11,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747719421,4,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,4,0,1
+1796747719436,7,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747719483,5,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,5,0,0
+1796747719485,4,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747719483,13,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747719483,13,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747719544,3,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747719560,10,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747719560,15,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1796747719560,16,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,16,0,0
+1796747719591,9,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747719606,2,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747719685,14,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,14,0,2
+1796747719684,20,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,20,0,0
+1796747719699,17,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,17,0,0
+1796747719716,10,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,10,0,0
+1796747719704,28,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,28,0,0
+1796747719703,36,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,36,0,0
+1796747719745,10,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,10,0,0
+1796747719730,28,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,28,0,0
+1796747719730,31,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,30,0,0
+1796747719730,35,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,35,0,0
+1796747719791,10,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747719791,11,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747719807,3,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747719807,10,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747719854,9,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747719884,3,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747719884,8,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747719884,9,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747719915,11,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747719915,12,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747720009,8,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747720009,12,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747720024,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720039,3,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720039,10,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747720054,3,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720070,3,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720070,3,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720070,9,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747720071,9,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747720117,9,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747720118,10,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747720117,13,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747720132,3,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720179,8,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747720195,2,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747720195,2,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747720195,10,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747720241,3,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720241,8,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747720320,2,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747720335,9,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747720351,8,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747720335,36,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,36,0,0
+1796747720351,21,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1796747720367,10,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747720382,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747720382,8,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747720382,13,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747720382,14,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747720428,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720444,3,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747720444,10,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747720444,11,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747720490,3,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720506,9,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747720506,14,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747720506,16,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,16,0,0
+1796747720552,3,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747720552,10,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747720630,13,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747720645,9,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,9,0,0
+1796747720660,7,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,7,0,0
+1796747720676,11,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747720676,12,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747720692,10,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747720692,14,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747720707,2,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747720707,8,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747720707,9,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747720737,9,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747720752,9,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747720768,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747720768,7,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747720799,10,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747720830,2,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747720830,9,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747720830,10,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747720860,9,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747720876,7,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747720953,8,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747720968,10,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747720968,11,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747720999,2,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747720999,2,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721014,2,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721014,9,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747721015,13,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747721030,1,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,1,0,0
+1796747721030,2,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721061,11,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747721077,2,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721077,9,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747721077,14,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747721124,21,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,21,0,0
+1796747721154,4,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747721154,4,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747721139,23,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747721185,2,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721185,7,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747721263,2,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721294,9,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747721294,10,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747721326,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721310,39,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,39,0,0
+1796747721310,39,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,39,0,0
+1796747721326,24,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,24,0,0
+1796747721342,12,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747721342,17,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,17,0,0
+1796747721373,2,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721342,41,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,41,0,0
+1796747721388,3,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747721388,9,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747721404,9,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747721450,3,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747721465,8,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747721465,13,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747721465,13,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747721497,2,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721497,10,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747721575,10,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747721605,3,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747721605,3,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747721636,10,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747721652,9,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747721652,9,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747721652,11,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747721667,3,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747721667,9,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747721683,10,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747721698,9,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747721698,10,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747721698,14,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747721714,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721761,10,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747721776,8,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,8,0,0
+1796747721791,12,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747721791,12,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747721807,8,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1796747721822,14,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747721900,8,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747721915,37,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747721915,39,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,39,0,0
+1796747721962,2,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747721962,8,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747721977,4,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747721977,4,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747721978,3,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747721977,12,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747722008,3,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747722008,3,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747722008,8,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747722024,7,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747722024,12,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747722086,9,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747722086,10,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747722117,3,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747722117,3,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747722117,8,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747722148,3,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747722211,2,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722258,7,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747722258,8,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747722273,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722273,48,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,48,0,0
+1796747722320,2,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722289,39,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,39,0,0
+1796747722289,39,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,39,0,0
+1796747722289,40,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,40,0,0
+1796747722305,28,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,28,0,0
+1796747722335,2,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722320,23,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747722320,24,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,24,0,0
+1796747722351,7,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747722401,1,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,1,0,0
+1796747722399,8,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747722430,2,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722430,10,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747722430,11,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747722460,11,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747722523,10,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747722570,2,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722570,2,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722585,9,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747722632,11,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747722633,13,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747722632,20,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,20,0,0
+1796747722632,20,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,20,0,0
+1796747722632,21,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,20,0,0
+1796747722648,5,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747722647,13,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747722647,15,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747722663,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722648,22,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747722709,4,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747722709,11,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747722742,10,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747722741,12,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747722756,8,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747722788,10,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747722835,8,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747722883,11,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747722883,12,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747722897,9,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747722945,3,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747722953,2,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722960,2,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722960,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747722960,11,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747722960,11,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747722976,2,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722976,2,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747722975,8,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747722975,13,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747723022,7,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747723023,11,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747723053,2,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723054,7,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747723068,2,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723099,3,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747723146,2,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723206,8,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747723206,9,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747723221,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723284,2,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723284,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747723252,39,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,39,0,0
+1796747723269,22,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747723269,23,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747723269,24,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,24,0,0
+1796747723284,13,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747723284,14,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747723300,7,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747723331,2,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723284,52,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,52,0,0
+1796747723346,9,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747723361,3,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747723361,10,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747723377,10,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747723408,10,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747723455,11,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747723518,2,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723518,2,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723534,9,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747723595,14,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747723595,15,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747723595,16,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,16,0,0
+1796747723610,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723610,2,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723595,18,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,18,0,0
+1796747723595,23,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747723595,24,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,24,0,0
+1796747723610,11,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747723641,7,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747723642,11,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747723657,2,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723673,9,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747723673,10,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747723688,7,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747723734,6,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,6,0,0
+1796747723780,8,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747723827,10,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747723827,10,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747723859,7,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747723920,4,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747723920,4,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747723921,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747723920,4,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747723920,10,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747723920,12,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747723920,14,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747723935,2,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723921,17,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,17,0,0
+1796747723951,2,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747723966,7,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747723966,12,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747723997,3,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747723997,3,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747723997,9,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747724044,3,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724091,3,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724139,7,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747724138,9,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747724170,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747724232,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724233,12,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747724232,14,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747724232,17,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,17,0,0
+1796747724247,5,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,5,0,0
+1796747724233,21,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1796747724247,11,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747724247,13,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747724247,15,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1796747724262,11,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747724277,3,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724293,9,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747724309,2,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747724309,11,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747724308,13,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747724355,12,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747724401,10,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747724448,2,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747724448,2,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747724480,10,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747724542,10,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747724557,2,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747724557,12,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747724557,13,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747724557,15,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747724557,17,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,17,0,0
+1796747724573,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747724557,26,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,26,0,0
+1796747724573,12,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747724573,13,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747724587,10,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747724603,3,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724620,6,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,6,0,0
+1796747724619,12,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747724634,8,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747724680,9,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747724712,8,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747724758,37,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747724758,38,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,38,0,0
+1796747724804,8,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747724866,10,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747724866,12,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747724881,3,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724881,3,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724881,3,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724881,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724881,10,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747724897,2,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747724897,2,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747724897,8,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747724912,8,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747724912,14,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747724927,3,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747724943,2,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747724943,9,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747724990,2,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725021,3,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747725098,8,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747725098,9,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747725113,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725191,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747725191,14,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747725206,2,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725206,14,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747725222,1,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,1,0,0
+1796747725191,41,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,41,0,0
+1796747725191,42,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,42,0,0
+1796747725191,42,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,42,0,0
+1796747725191,43,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,43,0,0
+1796747725206,29,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,29,0,0
+1796747725206,29,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,29,0,0
+1796747725237,7,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747725237,12,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747725252,3,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725252,10,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747725299,10,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747725330,9,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747725407,2,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725422,2,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725422,11,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747725501,10,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747725517,3,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747725517,10,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747725532,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725532,8,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1796747725547,2,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725547,13,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747725547,14,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747725547,17,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,17,0,0
+1796747725547,19,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,19,0,0
+1796747725547,20,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,20,0,0
+1796747725547,21,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,21,0,0
+1796747725563,12,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747725562,14,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747725578,6,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,6,0,0
+1796747725624,8,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747725655,7,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747725716,36,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,36,0,0
+1796747725732,21,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1796747725747,8,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747725824,11,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747725824,16,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,16,0,0
+1796747725839,13,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747725839,13,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747725855,12,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747725855,12,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747725870,3,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747725871,2,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725870,3,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747725870,4,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747725871,2,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725870,4,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747725886,2,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725886,2,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725886,7,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747725933,2,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747725964,3,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726057,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747726057,10,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747726057,12,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747726150,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726151,8,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747726166,2,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747726166,7,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747726181,3,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726182,13,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747726197,2,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747726181,49,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,49,0,0
+1796747726181,50,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,50,0,0
+1796747726181,50,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,50,0,0
+1796747726197,35,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,35,0,0
+1796747726182,51,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,51,0,0
+1796747726181,52,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,52,0,0
+1796747726181,53,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,53,0,0
+1796747726197,51,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,51,0,0
+1796747726245,11,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747726277,9,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747726369,3,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726369,3,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726369,12,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747726461,3,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726461,10,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747726477,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747726477,9,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747726493,9,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747726508,3,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726508,10,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747726540,15,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747726539,17,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,17,0,0
+1796747726539,19,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,19,0,0
+1796747726540,19,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,19,0,0
+1796747726540,20,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,20,0,0
+1796747726540,22,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,22,0,0
+1796747726539,24,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,24,0,0
+1796747726555,13,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747726570,6,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,6,0,0
+1796747726601,7,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747726693,8,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747726678,36,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,36,0,0
+1796747726678,37,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747726772,9,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747726787,8,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747726788,10,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747726787,13,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747726803,6,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,6,0,0
+1796747726818,9,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747726833,7,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747726864,2,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747726864,2,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747726864,2,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747726864,3,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726864,3,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726864,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726864,3,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747726880,2,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747726880,2,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747726911,3,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747727004,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727020,9,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747727020,10,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747727082,8,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747727097,2,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727113,2,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727113,2,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727113,7,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747727129,7,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747727144,2,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727176,15,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1796747727175,21,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1796747727175,21,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1796747727175,22,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747727176,24,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,24,0,0
+1796747727175,28,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,27,0,0
+1796747727175,29,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,29,0,0
+1796747727191,19,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,19,0,0
+1796747727191,21,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1796747727222,12,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747727315,11,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747727331,2,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727331,2,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727393,2,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727409,9,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747727424,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727424,10,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747727424,11,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747727440,2,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727455,10,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747727503,10,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747727503,12,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747727503,13,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747727503,14,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747727503,15,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747727518,10,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747727517,12,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747727517,14,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747727517,15,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747727549,7,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747727628,8,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747727642,38,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747727642,38,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,38,0,0
+1796747727705,13,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747727720,8,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747727735,10,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747727735,12,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747727750,7,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747727750,12,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747727780,7,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747727827,2,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727827,2,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727827,2,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727827,3,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747727827,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747727842,2,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727842,2,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727842,3,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727842,3,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747727858,2,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747727951,3,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747727982,10,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747727982,10,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747728028,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747728028,9,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747728059,2,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747728059,2,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747728059,7,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747728074,7,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747728089,1,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,1,0,0
+1796747728135,38,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,38,0,0
+1796747728150,24,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,24,0,0
+1796747728135,40,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,40,0,0
+1796747728135,40,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,40,0,0
+1796747728150,26,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,26,0,0
+1796747728135,42,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,42,0,0
+1796747728135,42,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,42,0,0
+1796747728150,28,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,28,0,0
+1796747728150,37,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747728165,37,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747728257,13,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747728303,3,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747728303,3,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747728334,13,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747728350,2,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747728367,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747728381,2,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747728366,18,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,18,0,0
+1796747728366,19,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,19,0,0
+1796747728396,11,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747728474,9,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747728490,16,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,16,0,0
+1796747728490,18,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,18,0,0
+1796747728490,19,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,19,0,0
+1796747728490,20,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,20,0,0
+1796747728490,21,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,21,0,0
+1796747728490,22,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,22,0,0
+1796747728490,23,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,23,0,0
+1796747728490,24,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,24,0,0
+1796747728506,13,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747728584,7,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747728616,36,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,36,0,0
+1796747728615,37,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747728661,8,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747728661,9,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747728676,9,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747728691,10,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747728691,11,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747728691,11,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747728722,7,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747728785,3,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747728816,4,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747728816,4,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747728817,3,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747728817,3,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747728816,4,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747728816,4,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747728817,3,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747728816,4,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747728831,3,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747728894,3,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747728956,11,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747728956,12,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747728971,2,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747728971,8,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747728987,8,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747729002,2,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747729002,2,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747729003,8,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747729033,3,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729094,41,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,41,0,0
+1796747729127,21,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1796747729126,22,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747729127,22,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747729126,24,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,24,0,0
+1796747729126,30,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,30,0,0
+1796747729126,30,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,30,0,0
+1796747729126,31,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,31,0,0
+1796747729127,31,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,31,0,0
+1796747729142,21,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1796747729203,12,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747729281,2,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747729281,2,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747729281,2,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747729281,10,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747729296,3,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729312,2,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747729312,11,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747729312,12,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747729343,11,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747729438,8,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747729453,10,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747729453,11,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747729453,12,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747729453,14,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747729469,11,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747729468,13,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747729468,14,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747729468,15,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747729468,16,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,16,0,0
+1796747729532,8,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747729593,11,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747729594,41,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,41,0,0
+1796747729624,12,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747729593,44,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,44,0,0
+1796747729593,44,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,44,0,0
+1796747729608,30,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,30,0,0
+1796747729639,9,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747729639,9,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747729656,8,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747729748,4,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747729764,3,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729780,5,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,5,0,0
+1796747729780,5,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,5,0,0
+1796747729780,5,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,5,0,0
+1796747729795,3,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729795,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729795,3,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729795,3,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729795,3,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729841,4,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747729919,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729951,3,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729951,3,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747729951,13,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747729951,14,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747729951,15,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747729951,17,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,16,0,0
+1796747729966,2,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747729951,18,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,18,0,0
+1796747730059,39,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,39,0,0
+1796747730075,26,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,26,0,0
+1796747730091,12,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747730091,13,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747730091,14,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747730106,12,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747730106,15,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1796747730106,15,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1796747730106,17,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,17,0,0
+1796747730106,17,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,17,0,0
+1796747730153,12,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747730231,10,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747730262,11,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747730262,11,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747730277,3,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730277,3,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730277,3,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730277,3,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730277,3,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730277,10,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747730404,11,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747730404,12,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747730404,13,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747730419,9,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747730419,10,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747730419,11,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747730434,11,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747730435,11,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747730434,14,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747730435,14,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747730480,8,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747730557,9,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747730589,14,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747730588,21,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,21,0,0
+1796747730589,25,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,25,0,0
+1796747730588,48,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,48,0,0
+1796747730588,49,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,49,0,0
+1796747730588,49,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,49,0,0
+1796747730588,50,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,50,0,0
+1796747730588,50,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,50,0,0
+1796747730729,3,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730729,3,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730729,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730729,3,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730744,3,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730744,3,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730760,2,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747730760,2,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747730760,2,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747730760,3,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730791,3,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730870,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730918,3,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730918,3,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730918,3,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747730949,21,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,21,0,0
+1796747730949,22,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,22,0,0
+1796747730949,24,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,24,0,0
+1796747730949,25,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,25,0,0
+1796747730949,28,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,27,0,0
+1796747731033,14,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747731042,14,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747731042,15,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1796747731042,18,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,18,0,0
+1796747731057,12,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747731057,12,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747731073,15,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1796747731073,15,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1796747731073,16,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,16,0,0
+1796747731073,18,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,18,0,0
+1796747731104,14,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747731183,14,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747731228,10,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747731228,11,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747731228,13,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747731274,2,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731274,2,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731274,2,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731290,2,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731290,2,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731353,8,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747731369,9,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747731369,10,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747731369,11,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747731384,7,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747731384,9,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747731400,10,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747731400,11,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747731400,12,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747731400,13,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747731431,7,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747731511,7,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747731543,8,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747731543,10,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747731543,11,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747731589,37,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747731605,22,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747731589,39,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,39,0,0
+1796747731605,23,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747731589,40,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,40,0,0
+1796747731667,3,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747731683,2,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731683,2,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731683,2,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731698,2,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731698,2,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731714,2,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731714,2,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731714,2,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731714,3,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747731745,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731822,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731853,2,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731853,3,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747731868,2,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747731931,15,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747731930,17,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,17,0,0
+1796747731931,18,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,17,0,0
+1796747731931,19,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,19,0,0
+1796747731930,22,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,22,0,0
+1796747731976,37,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747731992,22,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747731992,23,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747731992,23,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747732007,13,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747732007,14,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1796747732023,11,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747732023,12,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747732023,13,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747732023,13,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747732053,10,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747732131,11,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1796747732162,9,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747732162,10,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747732177,9,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1796747732257,3,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747732256,4,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747732257,3,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747732256,4,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747732256,4,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747732319,13,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747732320,13,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747732319,15,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747732319,18,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,18,0,0
+1796747732334,10,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747732334,11,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747732351,11,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,11,0,0
+1796747732351,13,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747732351,14,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,14,0,0
+1796747732351,16,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,16,0,0
+1796747732366,6,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,6,0,0
+1796747732444,7,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747732475,8,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747732475,9,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747732491,8,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,8,0,0
+1796747732569,17,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,17,0,0
+1796747732569,17,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,17,0,0
+1796747732569,18,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,18,0,0
+1796747732569,19,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,19,0,0
+1796747732570,19,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,19,0,0
+1796747732647,3,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747732647,3,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747732647,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747732647,3,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747732647,3,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747732647,3,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747732663,2,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747732678,2,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747732678,2,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747732678,2,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747732678,3,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747732755,3,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747732787,2,portada,200,OK,carga 1-4,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747732786,3,portada,200,OK,carga 1-12,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747732802,2,portada,200,OK,carga 1-16,text,true,,1252,116,20,20,http://localhost:3334/,2,0,0
+1796747732896,12,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,20,20,http://localhost:4445/pacientes,12,0,0
+1796747732896,13,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,20,20,http://localhost:4445/pacientes,13,0,0
+1796747732896,15,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,20,20,http://localhost:4445/pacientes,15,0,0
+1796747732896,17,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,20,20,http://localhost:4445/pacientes,17,0,0
+1796747732896,19,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,20,20,http://localhost:4445/pacientes,19,0,0
+1796747732991,15,login,200,OK,carga 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1796747732959,50,login,200,OK,carga 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,50,0,0
+1796747732974,35,login,200,OK,carga 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,35,0,0
+1796747732959,51,login,200,OK,carga 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,51,0,0
+1796747732959,52,login,200,OK,carga 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,52,0,0
+1796747732959,53,login,200,OK,carga 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,53,0,0
+1796747732959,53,login,200,OK,carga 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,53,0,0
+1796747732959,54,login,200,OK,carga 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,54,0,0
+1796747732991,22,login,200,OK,carga 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747732991,23,login,200,OK,carga 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747732991,23,login,200,OK,carga 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747733068,12,login,200,OK,carga 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747733099,12,login,200,OK,carga 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1796747733099,13,login,200,OK,carga 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1796747733115,10,login,200,OK,carga 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1796747733210,4,portada,200,OK,carga 1-17,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747733225,3,portada,200,OK,carga 1-9,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747733225,3,portada,200,OK,carga 1-5,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747733224,4,portada,200,OK,carga 1-13,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747733224,4,portada,200,OK,carga 1-20,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747733316,20,GET pacientes,200,OK,carga 1-15,text,true,,15103,452,20,20,http://localhost:4445/pacientes,20,0,0
+1796747733316,21,GET pacientes,200,OK,carga 1-2,text,true,,15103,452,20,20,http://localhost:4445/pacientes,21,0,0
+1796747733316,22,GET pacientes,200,OK,carga 1-7,text,true,,15103,452,20,20,http://localhost:4445/pacientes,22,0,0
+1796747733316,23,GET pacientes,200,OK,carga 1-18,text,true,,15103,452,20,20,http://localhost:4445/pacientes,23,0,0
+1796747733316,25,GET pacientes,200,OK,carga 1-3,text,true,,15103,452,20,20,http://localhost:4445/pacientes,25,0,0
+1796747733316,26,GET pacientes,200,OK,carga 1-11,text,true,,15103,452,20,20,http://localhost:4445/pacientes,26,0,0
+1796747733316,28,GET pacientes,200,OK,carga 1-6,text,true,,15103,452,20,20,http://localhost:4445/pacientes,28,0,0
+1796747733316,29,GET pacientes,200,OK,carga 1-10,text,true,,15103,452,20,20,http://localhost:4445/pacientes,29,0,0
+1796747733316,30,GET pacientes,200,OK,carga 1-19,text,true,,15103,452,20,20,http://localhost:4445/pacientes,30,0,0
+1796747733316,31,GET pacientes,200,OK,carga 1-1,text,true,,15103,452,20,20,http://localhost:4445/pacientes,31,0,0
+1796747733316,32,GET pacientes,200,OK,carga 1-14,text,true,,15103,452,20,20,http://localhost:4445/pacientes,32,0,0
+1796747733393,7,GET pacientes,200,OK,carga 1-8,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747733423,9,GET pacientes,200,OK,carga 1-12,text,true,,15103,452,20,20,http://localhost:4445/pacientes,9,0,0
+1796747733423,10,GET pacientes,200,OK,carga 1-4,text,true,,15103,452,20,20,http://localhost:4445/pacientes,10,0,0
+1796747733439,7,GET pacientes,200,OK,carga 1-16,text,true,,15103,452,20,20,http://localhost:4445/pacientes,7,0,0
+1796747733517,37,login,200,OK,carga 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1796747733533,22,login,200,OK,carga 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747733534,22,login,200,OK,carga 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1796747733534,23,login,200,OK,carga 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747733534,23,login,200,OK,carga 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,23,0,0
+1796747733644,3,portada,200,OK,carga 1-18,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747733644,3,portada,200,OK,carga 1-11,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747733644,3,portada,200,OK,carga 1-15,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747733644,3,portada,200,OK,carga 1-3,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747733644,4,portada,200,OK,carga 1-7,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747733644,4,portada,200,OK,carga 1-2,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747733658,4,portada,200,OK,carga 1-14,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747733658,4,portada,200,OK,carga 1-19,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747733659,3,portada,200,OK,carga 1-6,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747733658,4,portada,200,OK,carga 1-1,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747733659,3,portada,200,OK,carga 1-10,text,true,,1252,116,20,20,http://localhost:3334/,3,0,0
+1796747733707,4,portada,200,OK,carga 1-8,text,true,,1252,116,20,20,http://localhost:3334/,4,0,0
+1796747733737,4,portada,200,OK,carga 1-12,text,true,,1252,116,19,19,http://localhost:3334/,4,0,0
+1796747733737,4,portada,200,OK,carga 1-4,text,true,,1252,116,19,19,http://localhost:3334/,4,0,0
+1796747733752,2,portada,200,OK,carga 1-16,text,true,,1252,116,17,17,http://localhost:3334/,2,0,0
+1796747733862,12,GET pacientes,200,OK,carga 1-9,text,true,,15103,452,16,16,http://localhost:4445/pacientes,12,0,0
+1796747733862,13,GET pacientes,200,OK,carga 1-20,text,true,,15103,452,16,16,http://localhost:4445/pacientes,13,0,0
+1796747733862,15,GET pacientes,200,OK,carga 1-13,text,true,,15103,452,14,14,http://localhost:4445/pacientes,15,0,0
+1796747733862,17,GET pacientes,200,OK,carga 1-17,text,true,,15103,452,13,13,http://localhost:4445/pacientes,17,0,0
+1796747733862,19,GET pacientes,200,OK,carga 1-5,text,true,,15103,452,12,12,http://localhost:4445/pacientes,19,0,0
+1796747733970,26,login,200,OK,carga 1-14,text,true,,584,235,11,11,http://localhost:4445/autenticacion/login,26,0,0
+1796747733954,48,login,200,OK,carga 1-3,text,true,,584,235,10,10,http://localhost:4445/autenticacion/login,48,0,0
+1796747733954,48,login,200,OK,carga 1-7,text,true,,584,235,10,10,http://localhost:4445/autenticacion/login,48,0,0
+1796747733954,49,login,200,OK,carga 1-15,text,true,,584,235,10,10,http://localhost:4445/autenticacion/login,49,0,0
+1796747733954,50,login,200,OK,carga 1-11,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,50,0,0
+1796747733970,38,login,200,OK,carga 1-19,text,true,,584,235,6,6,http://localhost:4445/autenticacion/login,37,0,0
+1796747733970,38,login,200,OK,carga 1-6,text,true,,584,235,6,6,http://localhost:4445/autenticacion/login,37,0,0
+1796747733954,54,login,200,OK,carga 1-18,text,true,,584,235,6,6,http://localhost:4445/autenticacion/login,53,0,0
+1796747733970,38,login,200,OK,carga 1-1,text,true,,584,235,6,6,http://localhost:4445/autenticacion/login,38,0,0
+1796747733954,54,login,200,OK,carga 1-2,text,true,,584,235,6,6,http://localhost:4445/autenticacion/login,54,0,0
+1796747733970,38,login,200,OK,carga 1-10,text,true,,584,235,6,6,http://localhost:4445/autenticacion/login,38,0,0
