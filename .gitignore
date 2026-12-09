@@ -5,6 +5,8 @@ FRONTEND/node_modules
 BACKEND/.env
 FRONTEND/.env
 
-BACKEND/uploads
+BACKEND/uploads/**
+!BACKEND/uploads/documentos/
+!BACKEND/uploads/documentos/.gitkeep
 *.pcapng
 *.pcap
