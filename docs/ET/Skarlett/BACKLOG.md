@@ -14,9 +14,9 @@ Un “no cumple” con evidencia y con propuesta vale para el informe. No hace f
 ## Checklist
 
 - [ ] ET-13 SonarQube frontend y backend
-- [ ] ET-14 TLS, reposo, logs y respaldo
-- [ ] ET-15 Plan de mantenimiento y diagrama
-- [ ] Tabla normativa de apoyo a Ninna
+- [x] ET-14 TLS, reposo, logs y respaldo
+- [x] ET-15 Plan de mantenimiento y diagrama
+- [x] Tabla normativa de apoyo a Ninna
 - [ ] Handoff a Ninna
 
 ---
