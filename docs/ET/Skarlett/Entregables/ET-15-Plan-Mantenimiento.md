@@ -54,7 +54,7 @@ Eso es la migración segura que pide NFR-DIS-2. La semilla del dump inicial no r
 | Prueba | Una restauración al mes, en otro volumen, sin borrar el ambiente de pruebas |
 | Registro | Fecha, duración, quién restauró y si los datos clínicos volvieron |
 
-ISO/IEC 27001:2022, A.8.13. Ley 19.628 y Ley 20.584: la ficha no puede depender de un único disco. El detalle del hueco actual está en la ficha de respaldo de ET-14.
+ISO/IEC 27001:2022, A.8.13. Ley 19.628 y Ley 20.584: la ficha no puede depender de un único disco. El 9 de diciembre, a las 22:32, se hizo una prueba de ese tipo en el laboratorio: un `pg_dump` volvió en otro volumen con las mismas 8 tablas (`Evidencias/ET-14/restore-prueba.txt`). La copia diaria y la retención de 30 días siguen sin existir. El detalle está en la ficha de respaldo de ET-14.
 
 ---
 

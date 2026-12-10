@@ -12,7 +12,7 @@
 | ET-14 logs | NFR-SEG-6 | No cumple. El cliente y el log del servidor reciben el mismo texto de PostgreSQL | H6 confirmada | `Evidencias/ET-14/logs-error-500.json` y `logs-morgan-500.txt` |
 | ET-14 TLS | NFR-SEG-1 | No cumple. Conclusión de equipo cerrada con ET-06 y la carga de Ari | H12 confirmada en configuración y en tráfico | `Evidencias/ET-14/ET-14-Fichas.md` |
 | ET-14 reposo | NFR-SEG-3 | No cumple | H12 confirmada en reposo | misma ficha |
-| ET-14 respaldo | NFR-SEG-7, NFR-DIS-2 | Cumple parcial. Restauración no ejecutada | H12 confirmada como semilla, no como política | misma ficha |
+| ET-14 respaldo | NFR-SEG-7, NFR-DIS-2 | Cumple parcial. El 9 de diciembre, 22:32, un pg_dump se restauró en otro volumen y las 8 tablas coincidieron. No hay copia diaria | H12 confirmada como semilla, no como política | `Evidencias/ET-14/restore-prueba.txt` |
 | ET-15 | NFR-DIS-1 y NFR-DIS-2 | Propuesta. Hoy el laboratorio es Docker a mano | — | `Entregables/ET-15-Plan-Mantenimiento.md` |
 | Tabla | Ley 19.628, 20.584, DS 41, ISO 27001, ISO 25010. Ley 21.719 solo como horizonte | Ver tabla | — | `Entregables/ET-Tabla-Normativa.md` |
 
@@ -26,7 +26,7 @@ La captura de Wireshark no está en esta carpeta. La conclusión única ya está
 
 **Reposo.** La ficha y el PDF (`documentos_examen.documento`, tipo bytea) están en PostgreSQL sin cifrado de columna ni de disco. Se propone cifrar el volumen y la columna del documento, con la clave fuera del repositorio. La comprobación es una lectura de prueba en la que el contenido clínico no se entienda en claro. Si la clave está hasheada lo dice ET-10, no esta ficha.
 
-**Respaldo.** `init-db.sh` solo carga el dump cuando el volumen nace (el 9 de diciembre dejó 8 tablas). No hay copia diaria ni prueba de restauración. Se propone copia diaria, retención de 30 días y un restore en otro volumen. La restauración de esta ET quedó no ejecutada para no borrar las pruebas de los demás.
+**Respaldo.** `init-db.sh` solo carga el dump cuando el volumen nace (el 9 de diciembre dejó 8 tablas). No hay copia diaria. A las 22:32 un `pg_dump` de la base en marcha se cargó en otro volumen: las 8 tablas volvieron con las mismas filas (pacientes 20). Se propone copia diaria, retención de 30 días y repetir ese restore. El volumen del laboratorio no se borró.
 
 **Sonar, CORS.** El análisis estático marca `app.use(cors())` como vulnerabilidad mayor (S5122). Se propone aceptar solo el origen del frontend. Ari repite su caso de cabeceras.
 
@@ -51,12 +51,12 @@ Calificación de seguridad: backend C, frontend A.
 
 ## Guion de dos minutos (6:30 a 8:30)
 
-SonarQube leyó este código, no el del otro repositorio. El backend queda en seguridad C: tres vulnerabilidades, la más clara es el CORS abierto. El frontend queda en seguridad A y en fiabilidad C, por quince bugs, casi todos promesas que nadie espera. Sonar no vio la glosa ni el JWT: la glosa la confirmé con una petición, y el 500 le devolvió al cliente el error de PostgreSQL. TLS no está: todo el laboratorio es HTTP. Los datos clínicos están en la base, en claro. El respaldo es solo el dump del primer arranque. Para mantener esto después de la entrega, 99,5 % son 3 horas y 36 minutos de caída al mes, medidos con un chequeo por minuto. Los cambios van en una ventana, con copia antes de migrar, y se vuelven a correr Sonar, ZAP y la suite. Hoy eso no existe: levantamos Docker a mano. El dibujo es la propuesta.
+SonarQube leyó este código, no el del otro repositorio. El backend queda en seguridad C: tres vulnerabilidades, la más clara es el CORS abierto. El frontend queda en seguridad A y en fiabilidad C, por quince bugs, casi todos promesas que nadie espera. Sonar no vio la glosa ni el JWT: la glosa la confirmé con una petición, y el 500 le devolvió al cliente el error de PostgreSQL. TLS no está: todo el laboratorio es HTTP. Los datos clínicos están en la base, en claro. No hay copia diaria: el 9 de diciembre restauré un pg_dump en otro volumen y las ocho tablas volvieron iguales. Para mantener esto después de la entrega, 99,5 % son 3 horas y 36 minutos de caída al mes, medidos con un chequeo por minuto. Los cambios van en una ventana, con copia antes de migrar, y se vuelven a correr Sonar, ZAP y la suite. Hoy eso no existe: levantamos Docker a mano. El dibujo es la propuesta.
 
 ## Qué no inventar si preguntan
 
 - No hay cifras de `cuidarte-mas`.
 - El quality gate en OK no significa “sin hallazgos”: no tenía condiciones.
-- La restauración no se hizo.
+- La restauración del 9 de diciembre, 22:32, sí se hizo: 8 tablas, mismas filas (pacientes 20, tipo_examen_medico 86, usuarios 3). No hay copia diaria ni retención. El archivo del dump no está en el repositorio.
 - La Ley 21.719 no se califica como incumplimiento.
 - `npm audit` del 9 de diciembre es un conteo del lockfile (backend 1 crítica y 7 altas; frontend 1 crítica y 17 altas). No se subió ninguna versión.

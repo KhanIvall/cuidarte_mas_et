@@ -105,18 +105,20 @@ El PDF clínico no se cifra. `documentos.js` inserta `file.buffer` en `documento
 ## 4. Respaldo — NFR-SEG-7 y NFR-DIS
 
 **Resultado: cumple parcial.**  
-**Prueba de restauración: no ejecutado.**
+**Prueba de restauración: ejecutada el 9 de diciembre de 2026, a las 22:32.**
 
 **Qué se revisó.** `docker-compose.yml` monta `BACKEND/sql/dump-cuidarteplus.sql` y `BACKEND/sql/init-db.sh` en el arranque de Postgres. La imagen oficial solo corre los scripts de `docker-entrypoint-initdb.d` cuando el directorio de datos está vacío. Ese script carga el dump una vez: es la semilla del laboratorio, no una política de respaldo.
 
 El 9 de diciembre de 2026, en un volumen nuevo, el contenedor ejecutó `init-db.sh` y dejó 8 tablas. Eso confirma la semilla. No demuestra una copia periódica.
 
-No hay frecuencia, retención, copia fuera del equipo ni un responsable. NFR-SEG-7 pide políticas de respaldo y recuperación definidas. NFR-DIS-2 pide migración segura: esta semilla no cubre ese paso.
+**Qué se restauró.** A las 22:32 se tomó un `pg_dump` de la base que ya estaba en marcha (`cuidarteplus-postgres-et`, puerto 15443, proyecto de la ET en `Duoc\Seguridad\cuidarte_mas_et`). La copia pesó 21904 bytes y tardó 649 ms. Se cargó en un Postgres nuevo (`cuidarteplus-restore-prueba`, puerto 15444, volumen propio). `psql` terminó en 317 ms con código 0. El volumen del laboratorio no se borró.
 
-**Por qué no se restauró aquí.** Borrar el volumen y volver a subir los contenedores solo demostraría que la semilla corre otra vez, y borraría los datos que el resto del equipo use en este Docker (Selenium, ZAP, JMeter). No existe una copia posterior que restaurar. Por eso la recuperación queda no ejecutada, no como un cumple.
+Las 8 tablas volvieron con las mismas filas: auditoria 0, documentos_examen 0, examen_medico 0, pacientes 20, roles 3, tipo_examen_medico 86, usuario_roles 3, usuarios 3. El detalle está en `restore-prueba.txt`.
+
+No hay frecuencia, retención, copia fuera del equipo ni un responsable. NFR-SEG-7 pide políticas de respaldo y recuperación definidas. NFR-DIS-2 pide migración segura: esta semilla no cubre ese paso. La prueba demuestra que una copia se puede volver a cargar. No crea la política.
 
 **Norma.** ISO/IEC 27001:2022, A.8.13 (copias de seguridad). ISO/IEC 25010, fiabilidad (disponibilidad).
 
 **Propuesta.** Copia diaria con retención, y una prueba de restauración en otro volumen, sin borrar el ambiente donde están las evidencias.
 
-**Qué repetir después.** Restaurar esa copia en un volumen distinto y comprobar que las tablas de pacientes y documentos vuelven. Anotar fecha, duración y quién lo hizo.
+**Qué repetir después.** La corrida del 9 de diciembre quedó en `restore-prueba.txt`. Hay que repetirla con la copia diaria, en un volumen distinto, y anotar fecha, duración, quién restauró y si pacientes y documentos volvieron.
