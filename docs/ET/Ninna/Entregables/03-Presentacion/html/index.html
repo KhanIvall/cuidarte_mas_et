@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1E3A5F">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("is-intro")</script>
+<title>ET · Cuidarte+ · Evaluar esta versión y proponer con evidencia</title>
+<link rel="preload" as="image" href="portada-hero-v2.jpg">
+<link rel="stylesheet" href="styles.css?v=21">
+</head>
+<body>
+<div class="intro" aria-hidden="true">
+  <div class="intro-in">
+    <img src="cuidarte-logo.svg" alt="">
+    <svg class="intro-rib" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg>
+    <p class="intro-k">ET · Cuidarte+</p>
+  </div>
+</div>
+<svg class="icon-sprite" aria-hidden="true">
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.6.3 5 2 5 4.8"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M8 7h7"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-notes" viewBox="0 0 24 24"><path d="M6 4h9l5 5v11a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M14 4v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-scope" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M9 12h6"/><path d="M8.5 8.5H7a3.5 3.5 0 000 7h1.5"/><path d="M15.5 8.5H17a3.5 3.5 0 010 7h-1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4.5 16.5a7.5 7.5 0 1115 0"/><path d="M12 16.5l3.6-3.6"/><path d="M12 16.2h.1"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 11-2.2-5.5"/><path d="M20 4.5V9h-4.5"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10"/><path d="M12 7l5.5 6H14"/><path d="M12 7L6.5 13H10"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a3.6 3.6 0 00-4.8 4.6L4.5 16.3 7.7 19.5l5.4-5.4a3.6 3.6 0 004.6-4.8L15.5 11l-2.5-2.5z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 2.8v5.7c0 4.6-3.1 7.2-7.5 8.7-4.4-1.5-7.5-4.1-7.5-8.7V5.8z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3.5v3.5M15 3.5v3.5M9 17v3.5M15 17v3.5M3.5 9h3.5M3.5 15h3.5M17 9h3.5M17 15h3.5"/></symbol>
+  <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.1"/><circle cx="6" cy="18" r="2.1"/><circle cx="18" cy="8" r="2.1"/><path d="M6 8.1V16M8 7.2c2 .9 6.2.8 8 .8"/></symbol>
+  <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M8.5 13V8.2a3.5 3.5 0 017 0V13"/><path d="M6 13h12v2.6H6z"/><path d="M5 20.5h14M8.2 15.6v4.9M15.8 15.6v4.9"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="3.4"/><path d="M11 13.2L20 5M16.2 8.2l2.4 2.4M14.2 6.4l2 2"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M10 7V5.5A1.5 1.5 0 0111.5 4H19v16h-7.5A1.5 1.5 0 0110 18.5V17"/><path d="M14 12H4M7 9L4 12l3 3"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M7.5 11.5L12 16l4.5-4.5"/><path d="M5 20h14"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><path d="M7 4.5h10a1.5 1.5 0 011.5 1.5V20l-6.5-3.2L5.5 20V6A1.5 1.5 0 017 4.5z"/><path d="M9 9.5h6M9 13h4"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3.5h7.5L19 8v12.2a1 1 0 01-1 1H7a1 1 0 01-1-1V4.5a1 1 0 011-1z"/><path d="M14.5 3.5V8H19"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-3.4-3.4"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l8.5 15H3.5z"/><path d="M12 10v4.2M12 16.8h.1"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.6"/><path d="M5 6v12c0 1.5 3.1 2.6 7 2.6s7-1.1 7-2.6V6"/><path d="M5 12c0 1.5 3.1 2.6 7 2.6s7-1.1 7-2.6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8.2V12l2.8 1.8"/></symbol>
+</svg>
+
+<div class="stage-wrap">
+<div class="stage">
+<div class="progress" aria-hidden="true"><span></span></div>
+<main class="slides">
+
+<section class="slide cover" id="lamina-1" data-section="Portada" data-presenter="Giannina Guerrero" data-say="Buenas tardes. Somos Ari Araya, Nicolás Barra, Skarlett Tropan y Giannina Guerrero, y evaluamos la calidad, la seguridad y el cumplimiento de Cuidarte+ 2.0. Nuestro hilo es una cadena que se repite en cada lámina, requisito, caso, evidencia con fecha y norma afectada.">
+  <div class="hero" aria-hidden="true"><img src="portada-hero-v2.jpg" alt=""></div>
+  <header class="c-top anim">
+    <img class="c-logo" src="cuidarte-logo.svg" alt="Cuidarte+">
+    <p class="c-course">Duoc UC · ISY1102<span>Seguridad y Calidad en el Desarrollo de Software</span></p>
+  </header>
+  <div class="c-main">
+    <p class="pill anim d1"><i></i><b>ET</b><span>Evaluación final transversal</span></p>
+    <h1 class="anim d2">Evaluar esta versión y proponer <em>con evidencia</em></h1>
+    <svg class="rib anim d3" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg>
+    <p class="c-case anim d3"><b>Caso B</b> · Sistema de exámenes médicos Cuidarte+</p>
+  </div>
+  <dl class="c-meta anim d4">
+    <div class="mi"><span class="ic"><svg class="ico"><use href="#i-users"/></svg></span><div><dt>Equipo · Sección 001V</dt><dd><div class="team"><span>Ari Arturo Araya Olate</span><span>Nicolás Gabriel Barra Barra</span><span>Giannina Francisca Guerrero Sánchez</span><span>Skarlett Victoria Tropan Herrera</span></div></dd></div></div>
+    <div class="mi"><span class="ic"><svg class="ico"><use href="#i-cap"/></svg></span><div><dt>Docente</dt><dd>Jose Sergio Collio Huennun</dd></div></div>
+    <div class="mi"><span class="ic"><svg class="ico"><use href="#i-cal"/></svg></span><div><dt>Fecha</dt><dd>9 de diciembre de 2026</dd></div></div>
+    <div class="mi"><span class="ic"><svg class="ico"><use href="#i-book"/></svg></span><div><dt>Asignatura</dt><dd>ISY1102 · Presentación grupal</dd></div></div>
+  </dl>
+</section>
+
+<section class="slide" id="lamina-2" data-section="Punto de partida y marco legal" data-presenter="Giannina Guerrero" data-say="Partimos de la especificación 2.0, con 42 requisitos clasificados en 18 funcionales, 9 de seguridad, 1 normativo, 11 no funcionales y 3 reglas de negocio. Como el sistema guarda fichas clínicas, cada requisito de seguridad responde a una norma. La Ley 19.628, en su artículo 11, obliga a cuidar los datos personales, y eso se prueba en la contraseña. La Ley 20.584 exige reserva de la ficha clínica, y eso se prueba en los roles. El Decreto 41 pide registrar quién accede a la ficha, y eso se prueba en la auditoría. La Ley 21.663 trata la salud como servicio esencial y fija una alerta temprana en tres horas, lo que llevamos al mantenimiento. La Ley 21.719 queda como horizonte, porque su vigencia es en octubre de 2027.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>02</b><span>Punto de partida</span></span></header>
+  <div class="head"><h2 class="anim d1">Cuarenta y dos requisitos, cada uno con su caso, su evidencia y su norma</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="base">
+    <article class="dossier anim d2">
+      <header class="dossier-top">
+        <p class="k">Corte</p>
+        <p class="dossier-date">9-12-2026</p>
+      </header>
+      <div class="cov">
+        <p class="cov-num"><b data-count="42">42</b><small>filas</small></p>
+        <p>códigos del ERS v2.0 en la matriz</p>
+      </div>
+      <div class="ers-field" role="img" aria-label="De 42 filas, una cumple. Tres no cumplen. Treinta siguen en ejecución.">
+        <span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <p class="cov-note">Una fila cumple. El resto del corte no se pinta como aprobado.</p>
+      <div class="base-pair">
+        <div>
+          <p class="k">No cumple</p>
+          <p class="base-fig"><b data-count="3">3</b></p>
+          <p class="legend">Clave, política de 12 caracteres y TLS</p>
+        </div>
+        <div>
+          <p class="k">Programado</p>
+          <p class="base-fig"><b data-count="26">26</b></p>
+          <p class="legend">Pruebas programadas del 10 al 12 de diciembre</p>
+        </div>
+      </div>
+      <footer class="base-seal">
+        <b>No certificable hoy</b>
+        <span>Treinta filas abiertas impiden cerrar la matriz.</span>
+      </footer>
+    </article>
+    <nav class="thread anim d3" aria-label="Hilo de esta defensa">
+      <p class="k">Hilo de esta defensa</p>
+      <p class="thread-lead">De esta versión al corte del 9 de diciembre.</p>
+      <ol class="thread-list">
+        <li><button type="button" data-goto="3"><span class="thread-node">01</span><span class="thread-card"><span><h3><svg class="ico" aria-hidden="true"><use href="#i-tool"/></svg>Herramientas</h3><p>Qué detecta cada una y qué deja sin ver</p></span><span class="who">Ari</span></span></button></li>
+        <li><button type="button" data-goto="4"><span class="thread-node">02</span><span class="thread-card"><span><h3><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg>Carga y clave</h3><p>200 usuarios, texto plano y ocho intentos</p></span><span class="who">Ari</span></span></button></li>
+        <li><button type="button" data-goto="6"><span class="thread-node">03</span><span class="thread-card"><span><h3><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>Sesión y roles</h3><p>Casos diseñados y programados</p></span><span class="who">Nicolás</span></span></button></li>
+        <li><button type="button" data-goto="8"><span class="thread-node">04</span><span class="thread-card"><span><h3><svg class="ico" aria-hidden="true"><use href="#i-branch"/></svg>Norma</h3><p>Controles propuestos, no un pipeline en marcha</p></span><span class="who">Skarlett</span></span></button></li>
+        <li><button type="button" data-goto="9"><span class="thread-node">05</span><span class="thread-card"><span><h3><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>Tráfico</h3><p>HTTP, sin TLS, en el escalón de 200</p></span><span class="who">Skarlett</span></span></button></li>
+        <li><button type="button" data-goto="12"><span class="thread-node">06</span><span class="thread-card"><span><h3><svg class="ico" aria-hidden="true"><use href="#i-stamp"/></svg>Corte</h3><p>Qué se puede afirmar hoy y qué no</p></span><span class="who">Giannina</span></span></button></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="slide" id="lamina-3" data-section="Reajuste del plan" data-presenter="Giannina Guerrero" data-say="Con esa base reajustamos el plan. Pasamos de mitigar incidentes a evaluar la versión entregada, y la carga bajó de 5000 usuarios a los 200 que fija la especificación. La estrategia es basada en riesgo, primero clave, sesión, roles y ficha. Combinamos análisis estático, pruebas dinámicas, carga, compatibilidad y usabilidad, porque cada herramienta detecta una parte. SonarQube encuentra un secreto en el código, pero no detecta que la API acepte el token de otro rol. Ari detalla ese reparto.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>03</b><span>Ajustes</span></span></header>
+  <div class="head"><h2 class="anim d1">El plan pasa de mitigar a evaluar, y la carga se ajusta a 200 usuarios</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="body">
+    <div class="grid g3">
+      <article class="delta anim d2"><header><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-scope"/></svg></span><p class="k">Alcance</p></header><p class="was"><b>Ciclo anterior</b>Corregir y retestear</p><p class="now"><b>Esta iteración</b>Evaluar la entrega y proponer</p></article>
+      <article class="delta anim d3"><header><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg></span><p class="k">Trazabilidad</p></header><p class="was"><b>Ciclo anterior</b>Matriz de 40 códigos</p><p class="now"><b>Esta iteración</b>Matriz de 42 requisitos del ERS 2.0</p></article>
+      <article class="delta anim d4"><header><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span><p class="k">Herramientas</p></header><p class="was"><b>Ciclo anterior</b>Verificar correcciones</p><p class="now"><b>Esta iteración</b>Cada herramienta detecta una parte del riesgo</p></article>
+      <article class="delta anim d5"><header><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg></span><p class="k">Rendimiento</p></header><p class="was"><b>Ciclo anterior</b>Estrés hasta 5000 usuarios</p><p class="now"><b>Esta iteración</b>200 usuarios, 300 ms y portada bajo 2 s</p></article>
+      <article class="delta anim d6"><header><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg></span><p class="k">Continuidad</p></header><p class="was"><b>Ciclo anterior</b>Correcciones aplicadas</p><p class="now"><b>Esta iteración</b>Mantenimiento con metas propuestas</p></article>
+      <article class="delta anim d7"><header><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg></span><p class="k">Norma</p></header><p class="was"><b>Ciclo anterior</b>Ley 21.719 como referencia</p><p class="now"><b>Esta iteración</b>Leyes 19.628, 20.584, 21.663 y DS 41 por caso</p></article>
+    </div>
+    <p class="note anim d8">El reajuste sale del ERS v2.0 del 24-06-2026. No de un informe anterior.</p>
+  </div>
+</section>
+
+<section class="slide" id="lamina-4" data-section="Herramientas" data-presenter="Ari Araya" data-say="Cada herramienta responde a un enfoque. SonarQube es análisis estático y revisa el código sin ejecutarlo. ZAP y SQLMap son análisis dinámico y atacan la aplicación en ejecución, ZAP con cabeceras y XSS, SQLMap con inyección en login y búsqueda. John the Ripper audita hashes, JMeter mide tiempos bajo carga, Wireshark muestra si el tráfico viaja cifrado y Selenium repite los flujos por rol. El 8 de diciembre ejecutamos JMeter, Wireshark, curl y las capturas de navegador. ZAP no se pudo levantar por falta de espacio en disco y quedó programado para el 10 y 11 de diciembre.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>04</b><span>Herramientas</span></span></header>
+  <div class="head"><h2 class="anim d1">Cada herramienta detecta una parte del riesgo y deja otra sin ver</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="body">
+    <table class="tools anim d3">
+      <thead><tr><th>Enfoque</th><th>Herramienta</th><th>Detecta</th><th>No alcanza a ver</th></tr></thead>
+      <tbody>
+        <tr><td><span class="tic"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></span>Estático</td><td><b>SonarQube</b></td><td>Secretos y defectos en el código</td><td>Lo que solo aparece al llamar la API. Aún no corre</td></tr>
+        <tr><td><span class="tic"><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg></span>Dinámico</td><td><b>OWASP ZAP</b></td><td>Cabeceras y hallazgos del recorrido</td><td>Código fuera de la exploración</td></tr>
+        <tr><td><span class="tic"><svg class="ico" aria-hidden="true"><use href="#i-db"/></svg></span>Inyección</td><td><b>SQLMap</b></td><td>Indicios en login y búsqueda</td><td>Un CORS abierto. Todavía no se ejecuta</td></tr>
+        <tr><td><span class="tic"><svg class="ico" aria-hidden="true"><use href="#i-key"/></svg></span>Credenciales</td><td><b>John the Ripper</b></td><td>Si hay hash y de qué tipo</td><td>Nada, si la clave está en claro</td></tr>
+        <tr><td><span class="tic"><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg></span>Carga y red</td><td><b>JMeter y Wireshark</b></td><td>Tiempo, error y si el tráfico va en claro</td><td>Si el archivo en disco está cifrado</td></tr>
+        <tr><td><span class="tic"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span>Funcional</td><td><b>Selenium</b></td><td>Si la pantalla completa el flujo</td><td>Si la API acepta la acción con otro token</td></tr>
+      </tbody>
+    </table>
+    <div class="callout anim d5"><span class="mark" aria-hidden="true"></span><p><b>ZAP no corrió el 8-12.</b> La imagen no terminó de bajar y el disco quedó sin espacio. John no aplica, porque no hay hash.</p></div>
+  </div>
+</section>
+
+<section class="slide" id="lamina-5" data-section="Rendimiento" data-presenter="Ari Araya" data-say="La prueba de carga subió por escalones de 20, 50, 100 y 200 usuarios. Con 200 usuarios, el percentil 95 del login fue 90 milisegundos, la lectura de pacientes 52 y la portada 4, con cero por ciento de error. El umbral de la especificación es 300 milisegundos, así que NFR-PERF-3 cumple. NFR-PERF-1 queda parcial porque falta medir alta, edición y baja bajo carga, y NFR-PERF-2 queda parcial porque la red local no reproduce una conexión móvil. La primera corrida sin pausa falló por agotamiento de puertos del cliente y la descartamos.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>05</b><span>Rendimiento</span></span></header>
+  <div class="head"><h2 class="anim d1">Con 200 usuarios, el login queda en 90 ms y la lectura de pacientes en 52 ms, sin errores</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="perf">
+    <div class="stack reads anim d3" aria-label="52 milisegundos frente a un umbral de 300">
+      <p class="k">JMeter · 8-12-2026 · pausa de 300 ms</p>
+      <article class="read now">
+        <header>
+          <span class="chip ok">GET /pacientes</span>
+          <span class="t">52 ms</span>
+        </header>
+        <p class="note">Percentil 95 a 200 usuarios. El umbral del ERS es 300 ms.</p>
+      </article>
+      <article class="read now">
+        <header>
+          <span class="chip ok">Portada</span>
+          <span class="t">4 ms</span>
+        </header>
+        <p class="note">El umbral es 2 s. La medición fue en red local, no en una conexión móvil.</p>
+      </article>
+      <div class="callout par"><span class="mark" aria-hidden="true"></span><p><b>La corrida que vale es la segunda.</b> La primera, sin pausa, falló por puertos del propio JMeter, no por la API. Wireshark vio HTTP, sin TLS, y 0 retransmisiones.</p></div>
+    </div>
+    <div class="chart-card anim d4">
+      <div class="row between"><p class="k">JMeter · p95 de GET /pacientes · 8-12-2026</p><span class="chip ok">0 % error HTTP</span></div>
+      <svg viewBox="0 0 560 214" role="img" aria-label="Percentil 95 en milisegundos, de 20 a 200 usuarios. Los cuatro escalones quedan bajo 300 milisegundos.">
+        <line x1="58" y1="168" x2="536" y2="168" stroke="rgba(30,58,95,.15)" stroke-width="1"/>
+        <line x1="58" y1="102" x2="536" y2="102" stroke="rgba(30,58,95,.08)" stroke-width="1"/>
+        <line x1="58" y1="36" x2="536" y2="36" stroke="#8B3A3A" stroke-width="1.4" stroke-dasharray="4 4"/>
+        <text x="54" y="171" text-anchor="end" fill="#5B6B7C" font-size="11" font-family="ui-monospace,Consolas,monospace">0</text>
+        <text x="54" y="106" text-anchor="end" fill="#5B6B7C" font-size="11" font-family="ui-monospace,Consolas,monospace">150</text>
+        <text x="54" y="40" text-anchor="end" fill="#5B6B7C" font-size="11" font-family="ui-monospace,Consolas,monospace">300</text>
+        <text x="470" y="28" text-anchor="end" fill="#8B3A3A" font-size="11" font-family="ui-monospace,Consolas,monospace">umbral 300 ms</text>
+        <polyline fill="none" stroke="#1E6B30" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="100,157 220,153 360,160 490,145"/>
+        <g font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">
+          <circle cx="100" cy="157" r="4.5" fill="#1E6B30" stroke="#fff" stroke-width="1.5"/><text x="100" y="146" text-anchor="middle" fill="#1E6B30">24</text>
+          <circle cx="220" cy="153" r="4.5" fill="#1E6B30" stroke="#fff" stroke-width="1.5"/><text x="220" y="142" text-anchor="middle" fill="#1E6B30">35</text>
+          <circle cx="360" cy="160" r="4.5" fill="#1E6B30" stroke="#fff" stroke-width="1.5"/><text x="360" y="149" text-anchor="middle" fill="#1E6B30">19</text>
+          <circle cx="490" cy="145" r="4.5" fill="#1E6B30" stroke="#fff" stroke-width="1.5"/><text x="490" y="134" text-anchor="middle" fill="#1E6B30">52</text>
+        </g>
+        <g fill="rgba(30,58,95,.62)" font-size="12" font-family="EP6 Inter Tight, Inter, sans-serif" text-anchor="middle">
+          <text x="100" y="190">20</text><text x="220" y="190">50</text><text x="360" y="190">100</text><text x="490" y="190">200</text>
+        </g>
+        <text x="294" y="208" text-anchor="middle" fill="rgba(30,58,95,.5)" font-size="11" letter-spacing="1.4">USUARIOS · MILISEGUNDOS</text>
+      </svg>
+      <p class="cap note">Los cuatro escalones quedan bajo 300 ms. No se midió alta, edición ni baja bajo carga, así que NFR-PERF-1 queda parcial y NFR-PERF-3 cumple.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="lamina-6" data-section="Credenciales y cabeceras" data-presenter="Ari Araya" data-say="Aquí está el hallazgo crítico. En el caso CP-25 revisamos cómo se guardan las contraseñas y ninguna tiene formato bcrypt. Las cuentas semilla tienen una clave igual a su nombre de usuario, y John the Ripper no aplica porque no hay hash que atacar. El registro acepta claves de 6 caracteres sin complejidad, cuando el punto 2.4 pide 12 con mayúscula, número y símbolo. Ocho intentos fallidos no bloquean la cuenta, CORS acepta cualquier origen y el login no envía cabeceras de protección. La cadena queda completa, NFR-SEG-2, caso CP-25, No cumple, y el deber de cuidado del artículo 11 de la Ley 19.628.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>06</b><span>Credenciales</span></span></header>
+  <div class="head"><h2 class="anim d1">La contraseña se guarda en texto plano y ocho intentos fallidos no bloquean la cuenta</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="cred">
+    <article class="read was anim d3">
+      <header><span class="chip"><svg class="ico" aria-hidden="true"><use href="#i-key"/></svg>Semillas · 8-12</span><span class="t">texto plano</span></header>
+      <div class="shot termshot"><pre>admin, medico y paciente
+<span>coinciden con el nombre de usuario</span></pre></div>
+    </article>
+    <article class="read anim d3">
+      <header><span class="k">Registro · 8-12</span><span class="chip no">Acepta 6</span></header>
+      <div class="shot termshot"><pre>5 caracteres · 400
+6 caracteres · 201
+<span>12 sin complejidad · 201</span></pre></div>
+    </article>
+    <article class="read was anim d4">
+      <header><span class="chip no">Ocho fallos</span><span class="t">sin bloqueo</span></header>
+      <div class="shot termshot"><ol class="tries"><li><span>1 a 8</span><b>401</b></li><li class="stop"><span>login correcto</span><b>200</b></li></ol></div>
+    </article>
+    <article class="read zap anim d4">
+      <header><span class="k">ZAP · 8-12</span><span class="chip">No ejecutado</span></header>
+      <div class="znums" aria-label="ZAP no se ejecutó"><div><b>10-11</b><span>diciembre</span></div></div>
+      <div class="shot termshot slim"><pre>programado con y sin sesión</pre></div>
+    </article>
+  </div>
+  <div class="callout anim d5"><span class="mark" aria-hidden="true"></span><p><b>NFR-SEG-2 no cumple.</b> La propuesta es bcrypt y clave de 12. No está aplicada.</p></div>
+</section>
+
+<section class="slide" id="lamina-7" data-section="Sesión, roles y auditoría" data-presenter="Nicolás Barra" data-say="Mi parte es la sesión, los roles y la auditoría. Antes de ejecutar leímos el código y registramos riesgos concretos. El cierre de sesión no revoca el token, la gestión de roles no exige administrador, cualquier token válido puede escribir en la auditoría y los documentos se publican sin revisar el rol. Cada riesgo tiene su caso. CP-02 verifica que el token deje de servir tras el cierre de sesión, CP-19 llama a la API con cada rol y espera 401 o 403 donde corresponde, y CP-18 verifica que cada acción crítica deje su fila de auditoría. Estas pruebas están programadas entre el 10 y el 12 de diciembre. Mientras no se ejecuten, los riesgos siguen siendo riesgos y no hallazgos. Si se confirman, afectan la reserva de la ficha que exige la Ley 20.584 y el registro de accesos del Decreto 41.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>07</b><span>Sesión y roles</span></span></header>
+  <div class="head"><h2 class="anim d1">Sesión, roles y auditoría tienen riesgos leídos en el código y pruebas programadas</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="body">
+    <div class="grid g3">
+      <article class="card soft inc anim d2">
+        <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></span>R-02 · CP-02</span><span class="chip">Programado</span></div>
+        <h3>Revocar el token</h3>
+        <div class="term"><p>CP-02</p><p>programado del 10 al 12 de diciembre</p></div>
+      </article>
+      <article class="card soft inc anim d3">
+        <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg></span>R-04 · CP-01</span><span class="chip">Programado</span></div>
+        <h3>Revisar el respaldo fijo</h3>
+        <div class="term"><p>CP-01</p><p>programado del 10 al 12 de diciembre</p></div>
+      </article>
+      <article class="card soft inc anim d4">
+        <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>R-07 · CP-19</span><span class="chip">Programado</span></div>
+        <h3>Exigir admin en la API</h3>
+        <div class="term"><p>CP-19</p><p>el guard de React no basta</p></div>
+      </article>
+      <article class="card soft inc anim d5">
+        <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg></span>R-08 · CP-18</span><span class="chip">Programado</span></div>
+        <h3>Quién puede escribir</h3>
+        <div class="term"><p>CP-18</p><p>programado del 10 al 12 de diciembre</p></div>
+      </article>
+      <article class="card soft inc anim d6">
+        <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg></span>R-11 · CP-17</span><span class="chip">Programado</span></div>
+        <h3>Si /files exige rol</h3>
+        <div class="term"><p>CP-17</p><p>programado del 10 al 12 de diciembre</p></div>
+      </article>
+      <article class="card soft inc anim d7">
+        <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg></span>R-09 · CP-13</span><span class="chip">Programado</span></div>
+        <h3>Baja lógica y confirmación</h3>
+        <div class="term"><p>CP-13</p><p>programado del 10 al 12 de diciembre</p></div>
+      </article>
+    </div>
+    <p class="note anim d8">Si se confirman, afectan la reserva de la ficha de la Ley 20.584 y el registro de accesos del Decreto 41. </p>
+  </div>
+</section>
+
+<section class="slide" id="lamina-8" data-section="Automatización" data-presenter="Nicolás Barra" data-say="La regresión se automatiza con Selenium sobre la versión 2.0. La suite tiene seis escenarios, login por rol, registro con la política de contraseña, alta de paciente, registro de examen desde la ficha, descarga solo por el titular y baja lógica con confirmación. Cada escenario tiene un criterio de aprobación verificable en pantalla y en la base. La suite cubre lo que la pantalla permite, pero no reemplaza la prueba de API, porque ocultar un botón no impide la llamada directa. Por eso se complementa con SQLMap en login y búsqueda, para detectar inyección. La ejecución está programada entre el 10 y el 12 de diciembre, y en el pipeline propuesto la suite corre en la etapa de pruebas automatizadas, antes de cada despliegue.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>08</b><span>Herramientas</span></span></header>
+  <div class="head"><h2 class="anim d1">La suite Selenium tiene seis escenarios y su ejecución está programada</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="suite2">
+    <article class="run-hero anim d3" tabindex="0" role="button" aria-label="Abrir evidencias de la corrida Selenium">
+      <div class="run-hero-top">
+        <p class="k">Suite Selenium</p>
+        <span class="chip">Programado</span>
+      </div>
+      <div class="run-score">
+        <div class="run-ring">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="track" cx="60" cy="60" r="52" pathLength="1"></circle>
+            <circle class="arc" cx="60" cy="60" r="52" pathLength="1"></circle>
+          </svg>
+          <div class="run-ring-val">
+            <b>6</b>
+            <small>escenarios</small>
+          </div>
+        </div>
+        <div class="run-score-copy">
+          <h3>Caso CP-21, del 10 al 12 de diciembre</h3>
+          <div class="stack-pills">
+            <span><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg>Selenium</span>
+            <span><svg class="ico" aria-hidden="true"><use href="#i-notes"/></svg>Gherkin</span>
+            <span><svg class="ico" aria-hidden="true"><use href="#i-scope"/></svg>Selenium 4</span>
+            <span><svg class="ico" aria-hidden="true"><use href="#i-cpu"/></svg>POM</span>
+          </div>
+        </div>
+      </div>
+      <ul class="run-facts">
+        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></span><span><b>10-12 dic</b><small>ejecución</small></span></li>
+        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg></span><span><b>6 de 6</b><small>criterio</small></span></li>
+        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-branch"/></svg></span><span><b>esta ET</b><small>versión 2.0</small></span></li>
+      </ul>
+      <div class="run-grow">
+        <div class="rg"><span>Plan</span><b>CP-21</b><span class="rg-track"><i style="--w:100%"></i></span></div>
+        <div class="rg"><span>Corrida</span><b>0</b><span class="rg-track"><i style="--w:0%"></i></span></div>
+      </div>
+      <div class="pips-row">
+        <div class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <span>sin corrida en este repositorio</span>
+      </div>
+    </article>
+    <ul class="scene-grid anim d4">
+      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de autenticación">
+        <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-key"/></svg></span>
+        <div>
+          <div class="row between"><h3>Autenticación</h3><span class="chip">Programado</span></div>
+          <p>CP-01 y CP-02</p>
+          <span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+      </li>
+      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de humo por rol">
+        <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>
+        <div>
+          <div class="row between"><h3>Login por rol</h3><span class="chip">Programado</span></div>
+          <p>médico, admin y paciente</p>
+          <span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+      </li>
+      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de exámenes">
+        <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg></span>
+        <div>
+          <div class="row between"><h3>Examen desde la ficha</h3><span class="chip">Programado</span></div>
+          <p>CP-11 a CP-13</p>
+          <span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+      </li>
+      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de pacientes">
+        <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg></span>
+        <div>
+          <div class="row between"><h3>Alta de paciente</h3><span class="chip">Programado</span></div>
+          <p>CP-05 a CP-07</p>
+          <span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+      </li>
+      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de roles">
+        <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span>
+        <div>
+          <div class="row between"><h3>Descarga del titular</h3><span class="chip">Programado</span></div>
+          <p>CP-19</p>
+          <span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+      </li>
+      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de registro y resultados">
+        <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-notes"/></svg></span>
+        <div>
+          <div class="row between"><h3>Baja lógica</h3><span class="chip">Programado</span></div>
+          <p>CP-03 y CP-14</p>
+          <span class="ticks" aria-hidden="true"><i></i><i></i></span>
+        </div>
+      </li>
+    </ul>
+    <article class="run-sheet anim d5" aria-label="Resumen de la corrida">
+      <div class="run-chrome">
+        <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <p class="k">Resumen de la corrida</p>
+        <span class="addr"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg>ambiente de laboratorio</span>
+        <span class="chip">programada</span>
+      </div>
+      <div class="run-page">
+        <dl class="run-dl">
+          <div><dt><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg>Escenarios</dt><dd>6</dd></div>
+          <div><dt><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Criterio</dt><dd>6 de 6</dd></div>
+          <div><dt><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>Si falla</dt><dd>retest</dd></div>
+          <div><dt><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg>Estado</dt><dd>programado</dd></div>
+          <div><dt><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Fecha</dt><dd>10-12 dic<small></small></dd></div>
+        </dl>
+        <p class="note">Cada escenario apunta a un código del ERS y su resultado actualiza la matriz.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="slide" id="lamina-9" data-section="Pipeline con controles" data-presenter="Skarlett Tropan" data-say="Hoy la versión se construye y despliega a mano. Proponemos un pipeline de ocho etapas con un control en cada una. En el commit se buscan secretos, en la construcción se revisan dependencias, después vienen SonarQube, la suite automatizada y el análisis dinámico con ZAP. La puerta de calidad detiene la promoción si un umbral falla y devuelve el cambio a corrección y retest del mismo caso. Recién entonces se despliega con TLS y se opera con auditoría y restauración probada. Cada control nombra la norma que protege.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>09</b><span>Pipeline y norma</span></span></header>
+  <div class="head"><h2 class="anim d1">Un pipeline de ocho etapas con un control de seguridad en cada una</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="body">
+    <img class="anim d3" src="pipeline.png" alt="Pipeline propuesto de ocho etapas con un control de seguridad y su norma en cada una, y una puerta de calidad que devuelve el cambio a corrección y retest" style="width:100%;max-height:62vh;object-fit:contain">
+    <div class="callout par anim d5"><span class="mark" aria-hidden="true"></span><p><b>Es una propuesta.</b> Hoy la versión se construye y despliega a mano, y las herramientas se ejecutan en forma manual.</p></div>
+  </div>
+</section>
+
+<section class="slide" id="lamina-10" data-section="Tráfico y reposo" data-presenter="Skarlett Tropan" data-say="Wireshark capturó 66.251 tramas en casi 30 segundos durante el escalón de 200 usuarios. Todo el tráfico circuló en HTTP, sin TLS y sin retransmisiones. NFR-SEG-1 no cumple. Eliminamos la captura después de leerla, porque contenía tokens de sesión. El cifrado en reposo se revisa en el caso CP-31.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>10</b><span>Tráfico</span></span></header>
+  <div class="head"><h2 class="anim d1">El escalón de 200 usuarios viajó en HTTP, y el reposo y el respaldo se verifican en CP-31</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="cfg">
+    <div class="stack anim d3">
+      <p class="k">Wireshark · 8-12-2026 · escalón de 200 usuarios</p>
+      <div class="shot termshot"><pre>66251 frames en 29,6 s
+HTTP, sin TLS
+<span>0 retransmisiones TCP</span></pre></div>
+      <p class="note">El pcap se borró porque la respuesta de login lleva el token.</p>
+      <div class="callout"><span class="mark" aria-hidden="true"></span><p><b>NFR-SEG-1 no cumple.</b> El cifrado del canal no está. La ficha de archivos públicos sigue con Skarlett.</p></div>
+    </div>
+    <div class="statlist anim d4">
+      <article class="stat"><div class="row between"><h3><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg></span>NFR-SEG-3 · reposo</h3><span class="chip">Programado</span></div><p>CP-31 revisa si la base y los documentos quedan cifrados en disco.</p></article>
+      <article class="stat"><div class="row between"><h3><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></span>SonarQube</h3><span class="chip">Programado</span></div><p>CP-30, análisis estático de frontend y backend.</p></article>
+      <article class="stat"><div class="row between"><h3><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-db"/></svg></span>NFR-SEG-7 · respaldo</h3><span class="chip">Programado</span></div><p>CP-31 prueba un respaldo con restauración real, como exige el Decreto 41.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="lamina-11" data-section="Errores, TLS y respaldo" data-presenter="Skarlett Tropan" data-say="El caso CP-31 reúne lo que falta de configuración. Provocamos errores 500 y la respuesta no debe mostrar el detalle interno. Revisamos si la base y los documentos quedan cifrados en disco. Y probamos un respaldo con restauración real, porque el Decreto 41 exige respaldo y barreras de acceso. Está programado entre el 10 y el 12 de diciembre, con el criterio de aceptación definido en el plan.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>11</b><span>Logs, TLS y respaldo</span></span></header>
+  <div class="head"><h2 class="anim d1">Errores, TLS y respaldo tienen criterio de aceptación definido en CP-31</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="body">
+    <div class="grid g3">
+      <article class="card soft anim d3">
+        <div class="row between"><h3>NFR-SEG-6 · logs</h3><span class="chip">Programado</span></div>
+        <p>R-06, el mensaje interno. CP-31 exige un mensaje genérico, sin traza ni consulta SQL.</p>
+      </article>
+      <article class="card soft anim d4">
+        <div class="row between"><h3>NFR-SEG-1 · TLS</h3><span class="chip no">No cumple</span></div>
+        <p>Frontend y API en HTTP, sin TLS. Wireshark del 8-12.</p>
+      </article>
+      <article class="card soft anim d5">
+        <div class="row between"><h3>NFR-SEG-7 · respaldo</h3><span class="chip">Programado</span></div>
+        <p>CP-31, del 10 al 12 de diciembre.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="lamina-12" data-section="Mantenimiento" data-presenter="Skarlett Tropan" data-say="El plan de mantenimiento tiene cuatro tipos. El correctivo atiende los hallazgos, partiendo por la contraseña. El adaptativo responde a cambios de norma, como la Ley 21.719. El perfectivo mejora la usabilidad y el desempeño, y el preventivo revisa dependencias y respaldos cada semana. Proponemos como metas un tiempo de recuperación de dos horas, una pérdida máxima de 15 minutos de datos y una corrección de 24 horas para lo crítico y 72 para lo alto, además de la alerta de tres horas de la Ley 21.663.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>12</b><span>Mantenimiento</span></span></header>
+  <div class="head"><h2 class="anim d1">El mantenimiento combina cuatro tipos y metas de continuidad propuestas</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="maint">
+    <div class="grid g2 anim d3">
+      <article class="card soft"><p class="k"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg></span>Preventivo</p><h3>Semanal</h3><p>Revisión semanal de dependencias y respaldos.</p></article>
+      <article class="card soft"><p class="k"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-tool"/></svg></span>Correctivo</p><h3>Con retest</h3><p>Un hallazgo se cierra solo con retest de esta versión.</p></article>
+      <article class="card soft"><p class="k"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg></span>Adaptativo</p><h3>TLS y reposo</h3><p>Si la ficha los deja en no cumple.</p></article>
+      <article class="card soft"><p class="k"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg></span>Evolutivo</p><h3>Regresión</h3><p>Cuando exista la suite de aquí.</p></article>
+    </div>
+    <div class="stack anim d4">
+      <div class="kpis">
+        <article class="kpi"><p class="k"><svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg>RTO</p><b>2 h</b><span>recuperación</span></article>
+        <article class="kpi"><p class="k"><svg class="ico" aria-hidden="true"><use href="#i-db"/></svg>RPO</p><b>15 min</b><span>pérdida de datos</span></article>
+        <article class="kpi"><p class="k"><svg class="ico" aria-hidden="true"><use href="#i-tool"/></svg>MTTR</p><b>24 h</b><span>crítica, 72 h alta</span></article>
+      </div>
+      <div class="legal">
+        <div><h3><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>Metas propuestas</h3><p>99,5 % permite unas 3,5 h de caída al mes. Alerta temprana en 3 h, Ley 21.663</p></div>
+        <div><h3><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg>Conservación</h3><p>Se cita cuando exista la ficha</p></div>
+      </div>
+    </div>
+  </div>
+  <ol class="tl anim d5">
+    <li class="now"><p class="d">12-12</p><h3>ZAP y SonarQube</h3><p>Skarlett</p></li>
+    <li><p class="d">12-12</p><h3>Sonar de esta versión</h3><p>Skarlett</p></li>
+    <li><p class="d">14-12</p><h3>Ficha de TLS y respaldo</h3><p>Skarlett</p></li>
+    <li><p class="d">16-12</p><h3>Informe</h3><p>Giannina integra</p></li>
+  </ol>
+</section>
+
+<section class="slide" id="lamina-13" data-section="Estado de la evaluación" data-presenter="Giannina Guerrero" data-say="Con lo medido al 9 de diciembre, la matriz tiene 1 requisito que cumple, 11 parciales, 3 que no cumplen, 26 programados y 1 no ejecutado. La cadena de CP-25 muestra por qué la versión no es certificable, con contraseña en texto plano, evidencia del 8 de diciembre y la Ley 19.628 afectada. La revisión de usabilidad dejó los cuatro requisitos como parciales.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>13</b><span>Corte</span></span></header>
+  <div class="head"><h2 class="anim d1">Con la evidencia al 9 de diciembre, la versión no es certificable</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="verd">
+    <div class="anim d3">
+      <div class="stamp" role="img" aria-label="Corte del 9 de diciembre de 2026, no certificable. Clave, política y TLS.">
+        <div class="s1">Corte · 9-12-2026</div>
+        <div class="s2">No certificable</div>
+        <div class="s3">Clave · política · TLS</div>
+      </div>
+      <ul class="checks">
+        <li><span class="chip ok">1</span><div><h3>Requisito NFR-SEG-2</h3><p>La contraseña se guarda con bcrypt</p></div></li>
+        <li><span class="chip no">2</span><div><h3>Caso CP-25, evidencia E-05</h3><p>Almacenamiento revisado el 8-12-2026</p></div></li>
+        <li><span class="chip no">3</span><div><h3>Resultado No cumple</h3><p>Ley 19.628 art. 11 e ISO/IEC 27001 A.8.24</p></div></li>
+      </ul>
+    </div>
+    <div class="anim d4">
+      <p class="k">42 requisitos · estado al 9-12-2026</p>
+      <div class="cmp-row" style="margin-top:8px">
+        <article class="cmp"><p class="k">Cumple</p><p class="nums">1</p><p class="note">NFR-PERF-3</p></article>
+        <article class="cmp"><p class="k">Parcial</p><p class="nums">11</p><p class="note">tiempo, CORS y usabilidad</p></article>
+        <article class="cmp"><p class="k">No cumple</p><p class="nums">3</p><p class="note">clave, política y TLS</p></article>
+        <article class="cmp"><p class="k">Programado</p><p class="nums">26</p><p class="note">y 1 no ejecutado</p></article>
+      </div>
+      <p class="note" style="margin-top:10px">La puerta de calidad del pipeline detendría esta versión hasta repetir CP-25 con bcrypt.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="lamina-14" data-section="Propuestas y ruta de cierre" data-presenter="Giannina Guerrero" data-say="Las propuestas siguen el orden de riesgo, bcrypt con la política de 12 caracteres, TLS en todo el canal y CORS con cabeceras. Entran como mantenimiento correctivo y cada una se verifica repitiendo su caso. Muchas gracias.">
+  <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>14</b><span>Lo que falta</span></span></header>
+  <div class="head"><h2 class="anim d1">Propuestas por hallazgo y una ruta de cierre con responsables y fechas</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
+  <div class="body close">
+    <ol class="close-rail anim d3">
+      <li class="is-done" data-n="1">
+        <h3><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg></span>Carga, claves y tráfico</h3>
+        <p>Corrida del 8 de diciembre</p>
+        <div class="close-foot"><span class="who">Ari</span><span class="chip ok">Hecho</span></div>
+      </li>
+      <li class="is-done" data-n="2">
+        <h3><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg></span>Matriz y plan</h3>
+        <p>Borrador del 9 de diciembre</p>
+        <div class="close-foot"><span class="who">Giannina</span><span class="chip ok">Hecho</span></div>
+      </li>
+      <li class="is-wait" data-n="3">
+        <h3><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span>Casos y Selenium</h3>
+        <p>CP-21 programado del 10 al 12 de diciembre</p>
+        <div class="close-foot"><span class="who">Nicolás</span></div>
+      </li>
+      <li class="is-later" data-n="4">
+        <h3><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></span>Sonar, TLS y respaldo</h3>
+        <p>Ficha de esta versión</p>
+        <div class="close-foot"><span class="who">Skarlett</span></div>
+      </li>
+    </ol>
+    <div class="close-mid anim d4">
+      <div class="close-checks">
+        <p class="k">Para cerrar el informe falta</p>
+        <ul>
+          <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span>Casos y Selenium de Nicolás</li>
+          <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></span>SonarQube de esta versión</li>
+          <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg></span>Ficha de reposo, logs y respaldo</li>
+          <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>Pauta heurística CP-32</li>
+        </ul>
+      </div>
+      <div class="close-later">
+        <p class="k">Ya está abierto</p>
+        <ol>
+          <li><span>Matriz de trazabilidad</span></li>
+          <li><span>Plan de pruebas</span></li>
+          <li><span>Informe y guion base</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="close-docs-wrap anim d5">
+      <p class="k">Documentación entregada</p>
+      <ul class="close-docs">
+        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg></span><b>9</b><h3>Informe base</h3><p>Apartados, corte abierto</p></li>
+        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg></span><b>42</b><h3>Matriz</h3><p>Filas al 9-12</p></li>
+        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg></span><b>32</b><h3>Casos</h3><p>CP-01 a CP-32</p></li>
+        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-notes"/></svg></span><b>15</b><h3>Láminas</h3><p>Este mazo HTML</p></li>
+        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg></span><b class="mark">Ley</b><h3>19.628</h3><p>Citada en la clave en claro</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="slide navy" id="lamina-15" data-section="Preguntas" data-presenter="Equipo" data-say="Quedamos atentos a sus preguntas.">
+  <div class="hero" aria-hidden="true"><img src="portada-hero-v2.jpg" alt=""></div>
+  <header class="c-top anim"><img class="c-logo" src="cuidarte-logo-white.svg" alt="Cuidarte+"><p class="c-course" style="color:#fff">Duoc UC · ISY1102<span>Seguridad y Calidad en el Desarrollo de Software</span></p></header>
+  <div class="qa-main">
+    <p class="pill anim d1"><i></i><b>ET</b><span>Cierre</span></p>
+    <h1 class="anim d2">Preguntas</h1>
+    <svg class="rib anim d3" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg>
+    <p class="sub anim d3">Hoy se sostienen la carga de 200 usuarios y la trazabilidad completa. La contraseña, la política y el canal requieren corrección antes de certificar.</p>
+  </div>
+  <dl class="c-meta anim d4">
+    <div class="mi"><span class="ic"><svg class="ico"><use href="#i-users"/></svg></span><div><dt>Equipo · Sección 001V</dt><dd><div class="team"><span>Ari Araya</span><span>Nicolás Barra</span><span>Giannina Guerrero</span><span>Skarlett Tropan</span></div></dd></div></div>
+    <div class="mi"><span class="ic"><svg class="ico"><use href="#i-cap"/></svg></span><div><dt>Docente</dt><dd>Jose Sergio Collio Huennun<small style="display:block;font-weight:500;opacity:.75">ISY1102 · 9 de diciembre de 2026</small></dd></div></div>
+  </dl>
+</section>
+
+</main>
+<aside class="speaker" aria-live="polite"><span>Notas del orador · N</span><p data-note-say></p></aside>
+<nav class="chrome" aria-label="Navegación de la presentación">
+  <div class="sec-label" data-section-label></div>
+  <div class="dots" data-dots></div>
+  <div class="nav">
+    <button type="button" data-prev aria-label="Lámina anterior"><svg class="ico"><use href="#i-prev"/></svg></button>
+    <div class="counter" data-counter>01 / 15</div>
+    <button type="button" class="pri" data-next aria-label="Lámina siguiente"><svg class="ico"><use href="#i-next"/></svg></button>
+    <button type="button" data-notes-toggle aria-label="Notas del orador, tecla N" aria-pressed="false"><svg class="ico"><use href="#i-notes"/></svg></button>
+    <button type="button" data-full aria-label="Pantalla completa, tecla F"><svg class="ico"><use href="#i-full"/></svg></button>
+  </div>
+</nav>
+</div>
+</div>
+<div class="lb" data-lb role="dialog" aria-modal="true" aria-label="Evidencia ampliada" aria-hidden="true">
+  <button type="button" data-lb-close aria-label="Cerrar">×</button>
+  <img alt="">
+  <p></p>
+</div>
+<div class="eg" data-eg-modal role="dialog" aria-modal="true" aria-label="Galería de evidencias del punto" aria-hidden="true">
+  <div class="eg-panel">
+    <header class="eg-head">
+      <div>
+        <p class="k" data-eg-k>Evidencias</p>
+        <h3 data-eg-title></h3>
+      </div>
+      <div class="eg-tools">
+        <span class="eg-count" data-eg-count></span>
+        <button type="button" data-eg-close aria-label="Cerrar galería">×</button>
+      </div>
+    </header>
+    <div class="eg-stage">
+      <button type="button" class="eg-nav prev" data-eg-prev aria-label="Evidencia anterior">‹</button>
+      <figure class="eg-figure">
+        <img data-eg-img alt="">
+        <figcaption>
+          <strong data-eg-label></strong>
+          <span data-eg-desc></span>
+        </figcaption>
+      </figure>
+      <button type="button" class="eg-nav next" data-eg-next aria-label="Evidencia siguiente">›</button>
+    </div>
+    <div class="eg-thumbs" data-eg-thumbs role="tablist" aria-label="Miniaturas del punto"></div>
+  </div>
+</div>
+<script src="deck.js"></script>
+</body>
+</html>
