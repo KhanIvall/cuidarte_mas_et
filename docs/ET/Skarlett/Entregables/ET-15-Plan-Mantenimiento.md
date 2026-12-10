@@ -54,13 +54,22 @@ Eso es la migración segura que pide NFR-DIS-2. La semilla del dump inicial no r
 | Prueba | Una restauración al mes, en otro volumen, sin borrar el ambiente de pruebas |
 | Registro | Fecha, duración, quién restauró y si los datos clínicos volvieron |
 
-ISO/IEC 27001:2022, A.8.13. Ley 19.628 y Ley 20.584: la ficha no puede depender de un único disco. El detalle del hueco actual está en la ficha de respaldo de ET-14.
+ISO/IEC 27001:2022, A.8.13. Ley 19.628 y Ley 20.584: la ficha no puede depender de un único disco. El 9 de diciembre, a las 22:32, se hizo una prueba de ese tipo en el laboratorio: un `pg_dump` volvió en otro volumen con las mismas 8 tablas (`Evidencias/ET-14/restore-prueba.txt`). La copia diaria y la retención de 30 días siguen sin existir. El detalle está en la ficha de respaldo de ET-14.
 
 ---
 
 ## 5. Parches de dependencias
 
 `npm audit` en `BACKEND` y en `FRONTEND` se corre una vez al mes y cuando aparezca un aviso de una librería que el proyecto usa. El informe de `npm audit` es un insumo para decidir si se sube la versión. No es el único control: no ve la glosa con `err.message`, ni la falta de TLS, ni un fallo de autorización.
+
+Corrida de esta versión, el 9 de diciembre de 2026, con `npm audit --package-lock-only` (no se aplicó ningún parche):
+
+| Árbol | Dependencias | Críticas | Altas | Moderadas | Bajas |
+|-------|--------------|----------|-------|-----------|-------|
+| Backend | 159 | 1 (`proxy-addr`, transitiva) | 7, entre ellas `express` | 2, entre ellas `morgan` | 0 |
+| Frontend | 396 | 1 (`cross-spawn`) | 17, entre ellas `axios`, `vite` y `react-router-dom` | 6 | 1 |
+
+El detalle está en `Evidencias/ET-15/npm-audit.txt`. Esas cifras no reemplazan el Sonar de ET-13.
 
 Después de subir una dependencia se repite el bloque de la sección 6.  
 ISO/IEC 27001:2022, A.8.8 (gestión de vulnerabilidades técnicas).
@@ -107,6 +116,8 @@ flowchart TD
 Texto equivalente, por si el informe va a Word y no dibuja Mermaid:
 
 commit → Sonar (backend y frontend) → build Docker → pruebas (suite, ZAP, logs) → ventana, con copia previa → despliegue con TLS.
+
+La misma figura, lista para insertar en Word o en la lámina, está en `ET-15-diagrama-controles.png` (y en `ET-15-diagrama-controles.svg`).
 
 ---
 

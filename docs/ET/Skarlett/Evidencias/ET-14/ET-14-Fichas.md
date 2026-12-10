@@ -42,7 +42,9 @@ En el 400 de validación la glosa es fija (“Los datos proporcionados no son v�
 | `GET /tipo-examen/no-es-numero` | 500 | `glosa`: `invalid input syntax for type bigint: "no-es-numero"` |
 | `GET /tipo-examen/999999` | 404 | `{"error":"No encontrado"}` |
 
-El id de `tipo_examen_medico` es `bigint`. Un valor que no es un número hace fallar la consulta y entra al `catch`. El 404 de un id numérico inexistente no lleva mensaje interno: el hallazgo está en el camino de la excepción. El mismo texto de PostgreSQL quedó en el log del contenedor de la base. El cliente sí recibió el detalle interno. Respuestas archivadas en `logs-error-500.json` y `logs-404.json`.
+El id de `tipo_examen_medico` es `bigint`. Un valor que no es un número hace fallar la consulta y entra al `catch`. El 404 de un id numérico inexistente no lleva mensaje interno: el hallazgo está en el camino de la excepción. El cliente sí recibió el detalle interno. Respuestas archivadas en `logs-error-500.json` y `logs-404.json`.
+
+**Log del servidor (misma noche, 21:52).** Se repitió `GET /tipo-examen/no-es-numero` contra el contenedor `cuidarteplus-backend-et`. Morgan, en modo `dev`, escribió `GET /tipo-examen/no-es-numero 500`. El `console.error` del `catch` imprimió el error de PostgreSQL (`22P02`, `pg_strtoint64`) y el stack apunta a `tipo-examen.js`. El contenedor de Postgres registró el mismo `ERROR` y la sentencia `SELECT * FROM tipo_examen_medico WHERE id = $1`. El texto de la `glosa` es el mismo de esos dos logs. Extracto en `logs-morgan-500.txt`. La respuesta también trae `X-Powered-By: Express`, que es la regla S5689 ya marcada en ET-13.
 
 **Norma.** ISO/IEC 27001:2022, control A.8.15 (registro). ISO/IEC 25010, característica de seguridad (confidencialidad). Un log seguro no entrega al cliente el texto interno del servidor ni de la base.
 
@@ -64,7 +66,15 @@ El id de `tipo_examen_medico` es `bigint`. Un valor que no es un número hace fa
 
 La URL del API que queda horneada en el frontend es `http://localhost` más el puerto de la API (`VITE_API_URL` en el compose). No hay certificados ni un proxy HTTPS en este paquete.
 
-**Conclusión de esta ficha.** En este laboratorio el tráfico del navegador, de la API y de Postgres va en claro. La conclusión única del equipo se cierra cuando estén la captura de sesión de Nicolás (ET-06) y la de la carga de Ari. La configuración ya alcanza para el resultado de esta ficha.
+**Conclusión de equipo.** En este laboratorio el tráfico va en claro. Tres lecturas coinciden y el resultado de NFR-SEG-1 queda en no cumple:
+
+| Lectura | Fecha | Qué muestra |
+|---------|-------|-------------|
+| Esta ficha | 9 de diciembre de 2026 | Frontend, API y Postgres se publican por HTTP. No hay certificados ni `ssl` en el `Pool` |
+| Nicolás, ET-06 | 9 de diciembre de 2026 | `POST /autenticacion/login` y el JWT de `GET /examenes` viajan en `http://127.0.0.1:4445`, sin TLS. Evidencia: `Evidencias/ET-06/hallazgo.txt` |
+| Ari, carga de 200 | 8 de diciembre de 2026 | tshark en loopback, puertos 4445 y 3334: jerarquía `ip/tcp/http`, 27.644 frames HTTP y ningún TLS. Evidencia: `docs/ET/Ari/Evidencias/ET-07/wireshark-200.txt` |
+
+Los pcap no están en el repositorio: el de Nicolás no se versiona y el de Ari se borró porque el login devuelve el token. La conclusión no depende de volver a pegar esos archivos.
 
 **Norma.** ISO/IEC 27001:2022, A.8.24 (criptografía) y A.8.20 (seguridad de redes). ISO/IEC 25010, confidencialidad. NFR-SEG-1 pide TLS en todas las comunicaciones.
 
@@ -95,18 +105,20 @@ El PDF clínico no se cifra. `documentos.js` inserta `file.buffer` en `documento
 ## 4. Respaldo — NFR-SEG-7 y NFR-DIS
 
 **Resultado: cumple parcial.**  
-**Prueba de restauración: no ejecutado.**
+**Prueba de restauración: ejecutada el 9 de diciembre de 2026, a las 22:32.**
 
 **Qué se revisó.** `docker-compose.yml` monta `BACKEND/sql/dump-cuidarteplus.sql` y `BACKEND/sql/init-db.sh` en el arranque de Postgres. La imagen oficial solo corre los scripts de `docker-entrypoint-initdb.d` cuando el directorio de datos está vacío. Ese script carga el dump una vez: es la semilla del laboratorio, no una política de respaldo.
 
 El 9 de diciembre de 2026, en un volumen nuevo, el contenedor ejecutó `init-db.sh` y dejó 8 tablas. Eso confirma la semilla. No demuestra una copia periódica.
 
-No hay frecuencia, retención, copia fuera del equipo ni un responsable. NFR-SEG-7 pide políticas de respaldo y recuperación definidas. NFR-DIS-2 pide migración segura: esta semilla no cubre ese paso.
+**Qué se restauró.** A las 22:32 se tomó un `pg_dump` de la base que ya estaba en marcha (`cuidarteplus-postgres-et`, puerto 15443, proyecto de la ET en `Duoc\Seguridad\cuidarte_mas_et`). La copia pesó 21904 bytes y tardó 649 ms. Se cargó en un Postgres nuevo (`cuidarteplus-restore-prueba`, puerto 15444, volumen propio). `psql` terminó en 317 ms con código 0. El volumen del laboratorio no se borró.
 
-**Por qué no se restauró aquí.** Borrar el volumen y volver a subir los contenedores solo demostraría que la semilla corre otra vez, y borraría los datos que el resto del equipo use en este Docker (Selenium, ZAP, JMeter). No existe una copia posterior que restaurar. Por eso la recuperación queda no ejecutada, no como un cumple.
+Las 8 tablas volvieron con las mismas filas: auditoria 0, documentos_examen 0, examen_medico 0, pacientes 20, roles 3, tipo_examen_medico 86, usuario_roles 3, usuarios 3. El detalle está en `restore-prueba.txt`.
+
+No hay frecuencia, retención, copia fuera del equipo ni un responsable. NFR-SEG-7 pide políticas de respaldo y recuperación definidas. NFR-DIS-2 pide migración segura: esta semilla no cubre ese paso. La prueba demuestra que una copia se puede volver a cargar. No crea la política.
 
 **Norma.** ISO/IEC 27001:2022, A.8.13 (copias de seguridad). ISO/IEC 25010, fiabilidad (disponibilidad).
 
 **Propuesta.** Copia diaria con retención, y una prueba de restauración en otro volumen, sin borrar el ambiente donde están las evidencias.
 
-**Qué repetir después.** Restaurar esa copia en un volumen distinto y comprobar que las tablas de pacientes y documentos vuelven. Anotar fecha, duración y quién lo hizo.
+**Qué repetir después.** La corrida del 9 de diciembre quedó en `restore-prueba.txt`. Hay que repetirla con la copia diaria, en un volumen distinto, y anotar fecha, duración, quién restauró y si pacientes y documentos volvieron.
