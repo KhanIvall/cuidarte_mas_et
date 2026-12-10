@@ -13,12 +13,12 @@ El guard de React no cuenta como autorización. La prueba de rol se hace contra 
 
 ## Checklist
 
-- [ ] ET-00 Baseline y humo por rol
-- [ ] ET-03 Casos funcionales y de acceso
-- [ ] ET-04 Selenium
-- [ ] ET-05 SQLMap
-- [ ] ET-06 Wireshark de sesión
-- [ ] Handoff a Ninna
+- [x] ET-00 Baseline y humo por rol
+- [x] ET-03 Casos funcionales y de acceso
+- [x] ET-04 Selenium
+- [x] ET-05 SQLMap
+- [x] ET-06 Wireshark de sesión
+- [x] Handoff a Ninna
 
 ---
 

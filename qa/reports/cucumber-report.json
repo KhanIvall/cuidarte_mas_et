@@ -1,0 +1,642 @@
+[
+  {
+    "description": "  Como evaluador de la ET\n  Quiero automatizar los flujos ya descritos en ET-03\n  Para evidenciar ejecución ordenada y trazabilidad requisito → caso → resultado",
+    "elements": [
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);login-de-paciente-y-llegada-a-sus-resultados",
+        "keyword": "Escenario",
+        "line": 11,
+        "name": "Login de paciente y llegada a sus resultados",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 520199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3089446099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 12,
+            "name": "inicio sesión UI como \"paciente\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 455841699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 13,
+            "name": "navego a \"/mis-resultados\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 847327699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 14,
+            "name": "la URL actual debe contener \"/mis-resultados\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:101"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2854900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 15,
+            "name": "guardo captura \"paciente_mis_resultados\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28291000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 109620799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);login-de-médico,-listado-de-pacientes-y-exámenes",
+        "keyword": "Escenario",
+        "line": 17,
+        "name": "Login de médico, listado de pacientes y exámenes",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 194199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 756577800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 18,
+            "name": "inicio sesión UI como \"medico\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 513325300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 19,
+            "name": "navego a \"/pacientes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 880081900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 20,
+            "name": "la URL actual debe contener \"/pacientes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:101"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5463099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 21,
+            "name": "guardo captura \"medico_pacientes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34187300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 22,
+            "name": "navego a \"/examenes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 876265200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 23,
+            "name": "la URL actual debe contener \"/examenes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:101"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4289500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 24,
+            "name": "guardo captura \"medico_examenes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 39641299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 90285499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);login-de-admin-y-apertura-de-usuarios-y-auditoría",
+        "keyword": "Escenario",
+        "line": 26,
+        "name": "Login de admin y apertura de usuarios y auditoría",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 104100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 773695700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 27,
+            "name": "inicio sesión UI como \"admin\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 528101099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 28,
+            "name": "navego a \"/usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 929179799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 29,
+            "name": "la URL actual debe contener \"/usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:101"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3840599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 30,
+            "name": "guardo captura \"admin_usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 39928100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 31,
+            "name": "navego a \"/auditoria\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 891010900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 32,
+            "name": "la URL actual debe contener \"/auditoria\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:101"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6552099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 33,
+            "name": "guardo captura \"admin_auditoria\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 67717399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 103449399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);caso-negativo-de-rol-paciente-en-ruta-admin",
+        "keyword": "Escenario",
+        "line": 35,
+        "name": "Caso negativo de rol paciente en ruta admin",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 73300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 786194600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 36,
+            "name": "inicio sesión UI como \"paciente\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 515321799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 37,
+            "name": "navego a \"/usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 866356099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 38,
+            "name": "no debo permanecer autorizado en \"/usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:106"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32405899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 39,
+            "name": "guardo captura \"paciente_bloqueado_usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 39529800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 121305399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);logout-de-interfaz-no-revoca-el-token-en-api",
+        "keyword": "Escenario",
+        "line": 41,
+        "name": "Logout de interfaz no revoca el token en API",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 187200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 907510499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 42,
+            "name": "inicio sesión UI como \"admin\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 628019600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 43,
+            "name": "guardo el token de sesión local",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7539199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 44,
+            "name": "cierro sesión desde la interfaz",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:71"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1090461400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 45,
+            "name": "el token guardado sigue siendo aceptado por \"GET\" \"/auditoria\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 71182600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 46,
+            "name": "guardo captura \"logout_sin_revocacion\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 153060100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 202747199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "flujos-críticos-ui-por-rol-(et-04-selenium)",
+    "line": 3,
+    "keyword": "Característica",
+    "name": "Flujos críticos UI por rol (ET-04 Selenium)",
+    "tags": [
+      {
+        "name": "@ui",
+        "line": 2
+      },
+      {
+        "name": "@et04",
+        "line": 2
+      },
+      {
+        "name": "@selenium",
+        "line": 2
+      }
+    ],
+    "uri": "features\\et04_flujos_ui.feature"
+  }
+]
