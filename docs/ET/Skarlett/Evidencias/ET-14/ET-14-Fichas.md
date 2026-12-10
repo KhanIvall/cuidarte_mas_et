@@ -71,7 +71,7 @@ La URL del API que queda horneada en el frontend es `http://localhost` más el p
 | Lectura | Fecha | Qué muestra |
 |---------|-------|-------------|
 | Esta ficha | 9 de diciembre de 2026 | Frontend, API y Postgres se publican por HTTP. No hay certificados ni `ssl` en el `Pool` |
-| Nicolás, ET-06 | 9 de diciembre de 2026 | `POST /autenticacion/login` y el JWT de `GET /examenes` viajan en `http://127.0.0.1:4445`, sin TLS. Evidencia: `Evidencias/ET-06/hallazgo.txt` en `dev` |
+| Nicolás, ET-06 | 9 de diciembre de 2026 | `POST /autenticacion/login` y el JWT de `GET /examenes` viajan en `http://127.0.0.1:4445`, sin TLS. Evidencia: `Evidencias/ET-06/hallazgo.txt` |
 | Ari, carga de 200 | 8 de diciembre de 2026 | tshark en loopback, puertos 4445 y 3334: jerarquía `ip/tcp/http`, 27.644 frames HTTP y ningún TLS. Evidencia: `docs/ET/Ari/Evidencias/ET-07/wireshark-200.txt` |
 
 Los pcap no están en el repositorio: el de Nicolás no se versiona y el de Ari se borró porque el login devuelve el token. La conclusión no depende de volver a pegar esos archivos.

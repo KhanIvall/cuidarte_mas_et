@@ -31,4 +31,4 @@
 
 ## Limitación
 
-No hay pcap en esta carpeta. La conclusión única de tránsito quedó escrita en la ficha TLS el 9 de diciembre, cruzando esta configuración con `Evidencias/ET-06/hallazgo.txt` (Nicolás: clave y JWT en HTTP) y `docs/ET/Ari/Evidencias/ET-07/wireshark-200.txt` (carga de 200, sin TLS). Esas dos rutas están en `dev`. No se pegaron credenciales ni filas de pacientes. El `pg_dump` de la prueba tampoco se versionó: en la carpeta solo quedó el conteo.
+No hay pcap en esta carpeta. La conclusión única de tránsito quedó escrita en la ficha TLS el 9 de diciembre, cruzando esta configuración con `Evidencias/ET-06/hallazgo.txt` (Nicolás: clave y JWT en HTTP) y `docs/ET/Ari/Evidencias/ET-07/wireshark-200.txt` (carga de 200, sin TLS). Esas dos rutas están en esta rama. No se pegaron credenciales ni filas de pacientes. El `pg_dump` de la prueba tampoco se versionó: en la carpeta solo quedó el conteo.
