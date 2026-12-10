@@ -1,0 +1,3 @@
+UI: /pacientes accesible para rol paciente.
+API: POST /pacientes con token paciente → HTTP 403 (rechazado).
+H14: la autorización efectiva está en la API.
