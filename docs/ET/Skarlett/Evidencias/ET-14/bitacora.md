@@ -14,6 +14,7 @@
 ## Qué salió
 
 - El 500 devolvió `glosa` con `invalid input syntax for type bigint: "no-es-numero"`. El cliente recibe el detalle interno. H6 queda confirmada.
+- A las 21:52 se repitió esa petición. Morgan en modo `dev` registró el 500, el `console.error` imprimió el error `22P02` y Postgres escribió la misma sentencia. Extracto en `logs-morgan-500.txt`.
 - El 404 de un id inexistente responde “No encontrado”, sin ese detalle.
 - No hay TLS en los puertos publicados. H12 queda confirmada en la parte de tránsito.
 - No hay cifrado de columna ni de disco. El PDF queda en `documentos_examen.documento` (`bytea`). Reposo: no cumple.
@@ -28,4 +29,4 @@
 
 ## Limitación
 
-No hay captura de Wireshark en esta carpeta. Nicolás (ET-06) y Ari (carga) cierran la conclusión de tráfico del equipo. Esta ficha ya deja el resultado de configuración. No se pegaron credenciales ni filas de pacientes.
+No hay pcap en esta carpeta. La conclusión única de tránsito quedó escrita en la ficha TLS el 9 de diciembre, cruzando esta configuración con `Evidencias/ET-06/hallazgo.txt` (Nicolás: clave y JWT en HTTP) y `docs/ET/Ari/Evidencias/ET-07/wireshark-200.txt` (carga de 200, sin TLS). Esas dos rutas están en `dev`. No se pegaron credenciales ni filas de pacientes.

@@ -1,22 +1,22 @@
 # Handoff — Skarlett Tropan
 
 **Fecha:** 9 de diciembre de 2026  
-**Rama:** `skarlett/et-sast` (sin push)  
+**Rama:** `skarlett/et-sast`, para merge a `dev`  
 **Para:** Ninna, apartados 6, 7 y 9, y el tramo 6:30–8:30 de la defensa
 
 ## Resultados
 
 | Ítem | Requisito | Resultado | Hipótesis | Evidencia |
 |------|-----------|-----------|-----------|-----------|
-| ET-13 | NFR-SEG-5 y NFR-USAB-3, más la calificación de seguridad | Backend: seguridad C, 3 vulnerabilidades, 0 bugs. Frontend: seguridad A, 15 bugs, 0 vulnerabilidades | H4 no la marca Sonar. H5 sí aparece como CORS (S5122); la prueba dinámica la cierra Ari | `Evidencias/ET-13/` |
-| ET-14 logs | NFR-SEG-6 | No cumple | H6 confirmada | `Evidencias/ET-14/logs-error-500.json` |
-| ET-14 TLS | NFR-SEG-1 | No cumple | H12 confirmada en configuración | `Evidencias/ET-14/ET-14-Fichas.md` |
+| ET-13 | NFR-SEG-5 y NFR-USAB-3, más la calificación de seguridad | Backend: seguridad C, 3 vulnerabilidades, 0 bugs. Frontend: seguridad A, 15 bugs, 0 vulnerabilidades. Las pantallas están en la misma carpeta y no piden clave | H4 no la marca Sonar. H5 sí aparece como CORS (S5122); la prueba dinámica la cierra Ari | `Evidencias/ET-13/` |
+| ET-14 logs | NFR-SEG-6 | No cumple. El cliente y el log del servidor reciben el mismo texto de PostgreSQL | H6 confirmada | `Evidencias/ET-14/logs-error-500.json` y `logs-morgan-500.txt` |
+| ET-14 TLS | NFR-SEG-1 | No cumple. Conclusión de equipo cerrada con ET-06 y la carga de Ari | H12 confirmada en configuración y en tráfico | `Evidencias/ET-14/ET-14-Fichas.md` |
 | ET-14 reposo | NFR-SEG-3 | No cumple | H12 confirmada en reposo | misma ficha |
 | ET-14 respaldo | NFR-SEG-7, NFR-DIS-2 | Cumple parcial. Restauración no ejecutada | H12 confirmada como semilla, no como política | misma ficha |
 | ET-15 | NFR-DIS-1 y NFR-DIS-2 | Propuesta. Hoy el laboratorio es Docker a mano | — | `Entregables/ET-15-Plan-Mantenimiento.md` |
 | Tabla | Ley 19.628, 20.584, DS 41, ISO 27001, ISO 25010. Ley 21.719 solo como horizonte | Ver tabla | — | `Entregables/ET-Tabla-Normativa.md` |
 
-La captura de Wireshark no está en esta carpeta. La conclusión de tráfico del equipo se cierra con ET-06 (Nicolás) y la carga de Ari. La configuración ya basta para “no cumple” en TLS.
+La captura de Wireshark no está en esta carpeta. La conclusión única ya está en la ficha TLS: configuración HTTP, sesión de Nicolás (`Evidencias/ET-06/hallazgo.txt`) y carga de Ari (`docs/ET/Ari/Evidencias/ET-07/wireshark-200.txt`). Las tres dicen que el laboratorio va en claro. El diagrama para pegar está en `Entregables/ET-15-diagrama-controles.svg`.
 
 ## Frases para el apartado 7
 
@@ -36,7 +36,7 @@ La captura de Wireshark no está en esta carpeta. La conclusión de tráfico del
 
 ## Diagrama para pegar
 
-Está en `Entregables/ET-15-Plan-Mantenimiento.md`, en Mermaid y en una línea de texto:
+Está en `Entregables/ET-15-diagrama-controles.png` (para Word o la lámina) y, en el mismo plan, en Mermaid y en una línea de texto:
 
 commit → Sonar (backend y frontend) → build Docker → pruebas (suite, ZAP, logs) → ventana, con copia previa → despliegue con TLS.
 
@@ -59,3 +59,4 @@ SonarQube leyó este código, no el del otro repositorio. El backend queda en se
 - El quality gate en OK no significa “sin hallazgos”: no tenía condiciones.
 - La restauración no se hizo.
 - La Ley 21.719 no se califica como incumplimiento.
+- `npm audit` del 9 de diciembre es un conteo del lockfile (backend 1 crítica y 7 altas; frontend 1 crítica y 17 altas). No se subió ninguna versión.

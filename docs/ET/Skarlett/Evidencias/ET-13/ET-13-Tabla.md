@@ -1,8 +1,8 @@
 # ET-13 — SonarQube, backend y frontend
 
 **Fecha:** 9 de diciembre de 2026  
-**Servidor:** SonarQube Community Build 26.12.0, en este equipo (`http://localhost:9000`)  
-**Escáner:** SonarScanner CLI 8.5.0  
+**Servidor de las capturas:** SonarQube Community Build 26.10.0.133078, en `http://127.0.0.1:9001`, sin clave para ver los proyectos  
+**Escáner de las capturas:** SonarScanner CLI 7.3.0  
 **Código:** `BACKEND/src` y `FRONTEND/src` de este repositorio. No se reutilizaron cifras de `cuidarte-mas`.
 
 La letra de calificación sale del número que devuelve Sonar: 1 es A, 2 es B, 3 es C, 4 es D y 5 es E.
@@ -16,7 +16,9 @@ El quality gate respondió OK en los dos proyectos, sin condiciones cargadas. Es
 | Backend | 2.277 | 0 | 3 | 2 | C | A | A |
 | Frontend | 8.234 | 15 | 0 | 3 | A | C | A |
 
-Salida cruda en `medidas-*.json` e `issues-*.json`, en esta carpeta.
+Salida cruda en `medidas-*.json` e `issues-*.json`, en esta carpeta. Las pantallas de la misma corrida, tomadas sin clave en `http://127.0.0.1:9001`, están en `01-backend-resumen.png`, `02-backend-issues.png`, `02b-backend-issues-resto.png`, `03-frontend-resumen.png` y `04-frontend-issues.png`.
+
+El resumen de Sonar está en modo MQR. La letra de seguridad coincide con esta tabla: backend C, frontend A. En el backend la fiabilidad de la pantalla sale C por el impacto de los dos `S7773`, y la calificación clásica sigue en A porque hay 0 bugs. En el frontend la pantalla cuenta 18 issues de fiabilidad: los 15 bugs más los 3 code smells. La letra sigue siendo C.
 
 Sonar no marcó en esta corrida el secreto de respaldo del JWT ni las 35 glosas. Esos puntos siguen en Nicolás (H4) y en ET-14 (H6). Aquí solo entra lo que esta corrida marcó.
 
