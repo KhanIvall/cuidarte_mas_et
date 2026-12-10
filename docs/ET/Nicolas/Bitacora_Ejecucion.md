@@ -31,9 +31,9 @@ Hipótesis: H2, H4, H7, H8, H9, H10, H11, H13 confirmadas; H1 confirmada (claro)
 
 ## ET-04 — Selenium / Cucumber — Hecho
 
-Features Gherkin en `qa/features/et04_flujos_ui.feature`.  
-Cucumber `@ui`: **5/5 escenarios, 32/32 steps (~16,5 s)**.  
-Playwright evidencia: **5/5 (~16,3 s)** en `Evidencias/ET-04/`.  
+Features Gherkin: `et04_flujos_ui.feature` + `et04_alta_edicion_rol.feature`.  
+Cucumber `@ui`: **5/5**. Cucumber `@alta-edicion`: **5/5** (alta/edición médico-admin; paciente API 403).  
+Playwright: flujos **5/5** + alta/edición **6/6** (`reporte_alta_edicion.md`).  
 Reporte: `qa/reports/cucumber-report.html`.
 
 ---

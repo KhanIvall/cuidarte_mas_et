@@ -13,7 +13,7 @@
 |------|--------|---------------------------|
 | ET-00 | Hecho | Docker usable; humo 3 roles OK |
 | ET-03 | Hecho | Matriz casos + hallazgos de acceso |
-| ET-04 | Hecho | Cucumber UI 5/5; Playwright 5/5 (~16 s) |
+| ET-04 | Hecho | Cucumber UI base 5/5 + alta/edición por rol 5/5; Playwright evidencias (flujos + alta/edición 6/6) |
 | ET-05 | Hecho | SQLMap level 1 boolean: login y RUT no inyectables en el alcance ejecutado (NFR-SEG-5) |
 | ET-06 | Hecho | HTTP en claro: clave y JWT viajan sin TLS |
 
@@ -111,7 +111,12 @@ Fuente completa: [`Evidencias/ET-03/resultados_ET03.md`](../../../Evidencias/ET-
 | NFR-SEG-1 | ET-06 | no cumple (HTTP claro) | hallazgo.txt |
 | RB-1 | ET03-09 + ET-04 negativo | API cumple / UI bloquea ruta admin | capturas ET-04 |
 
-**Suite UI (avisar tasa):** Cucumber `@ui` **5/5 escenarios, 32/32 steps** (~16,5 s). Playwright evidencia **5/5** (~16,3 s).
+**Suite UI (avisar tasa):**  
+- Cucumber `@ui` flujos críticos: **5/5**  
+- Cucumber `@alta-edicion` (alta/edición por rol): **5/5** (API con sesión UI + verificación/captura de pantallas)  
+- Playwright evidencias flujos: **5/5**; alta/edición: **6/6** (`Evidencias/ET-04/reporte_alta_edicion.md`)
+
+**Alta y edición por rol (para lámina):** médico alta/edita paciente y examen; admin edita paciente; paciente **no** crea pacientes por API (HTTP 403) aunque la ruta `/pacientes` sea visible (H14).
 
 ---
 
@@ -120,4 +125,4 @@ Fuente completa: [`Evidencias/ET-03/resultados_ET03.md`](../../../Evidencias/ET-
 - Credenciales de laboratorio no se documentan en markdown públicos.  
 - tshark/Wireshark no estaba en PATH; evidencia de tráfico vía cliente HTTP al puerto real (equivalente loopback HTTP).  
 - SQLMap con `--level=1 --risk=1 --technique=B` (ventana corta); profundizar si el docente exige mayor cobertura.  
-- Alta de paciente+examen en UI Selenium se evidenció con listados (flujos críticos); alta completa puede ampliarse si Ninna lo pide para G3.
+- En `@alta-edicion`, la escritura de paciente/examen se ejecuta por API autenticada desde la sesión UI (más estable con MUI); las capturas Playwright/Selenium muestran formularios y fichas.

@@ -9,6 +9,7 @@
     "test:ui": "cucumber-js --tags \"@ui\"",
     "evidence:et00": "node scripts/playwright-et00-smoke.mjs",
     "evidence:et04": "node scripts/playwright-et04-evidence.mjs",
+    "evidence:alta": "node scripts/playwright-et04-alta-edicion.mjs",
     "et03:api": "node scripts/run-et03-api.mjs",
     "et05:sqlmap": "node scripts/run-et05-sqlmap.mjs",
     "et06:trafico": "node scripts/run-et06-trafico.mjs"
