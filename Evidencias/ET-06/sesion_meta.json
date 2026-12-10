@@ -1,0 +1,9 @@
+{
+  "esquema": "http",
+  "host": "127.0.0.1",
+  "port": 4445,
+  "loginStatus": 200,
+  "examenesStatus": 200,
+  "passwordInCleartextOverHttp": true,
+  "tokenInCleartextOverHttp": true
+}

@@ -1,0 +1,22 @@
+{
+  "name": "cuidarteplus-et-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pruebas ET Nicolás: Cucumber + Gherkin + Selenium + Playwright evidencias",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:api": "cucumber-js --tags \"@api\"",
+    "test:ui": "cucumber-js --tags \"@ui\"",
+    "evidence:et00": "node scripts/playwright-et00-smoke.mjs",
+    "evidence:et04": "node scripts/playwright-et04-evidence.mjs",
+    "et03:api": "node scripts/run-et03-api.mjs",
+    "et05:sqlmap": "node scripts/run-et05-sqlmap.mjs",
+    "et06:trafico": "node scripts/run-et06-trafico.mjs"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^11.2.0",
+    "chromedriver": "^131.0.0",
+    "playwright": "^1.49.0",
+    "selenium-webdriver": "^4.27.0"
+  }
+}

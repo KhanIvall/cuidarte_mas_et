@@ -1,0 +1,24 @@
+Fecha: 2026-12-08.
+
+CORS (H5)
+- GET / con Origin http://localhost:3334 responde Access-Control-Allow-Origin: *.
+- El mismo GET con Origin http://evil.example también responde Access-Control-Allow-Origin: *.
+- OPTIONS /autenticacion/login desde http://evil.example responde 204 y Access-Control-Allow-Methods: GET, HEAD, PUT, PATCH, POST, DELETE.
+El origen no queda restringido al frontend.
+
+Cabeceras de un login correcto (HTTP 200)
+Presentes: X-Powered-By: Express, Access-Control-Allow-Origin: *.
+Ausentes en esa respuesta: X-Content-Type-Options, X-Frame-Options, Content-Security-Policy.
+Un POST con cuerpo mal formado devolvió 400 y, solo en ese error, aparecieron Content-Security-Policy: default-src 'none' y X-Content-Type-Options: nosniff. No forman parte de la respuesta exitosa.
+
+Compatibilidad (NFR-COMPAT)
+Ejecutado en este equipo, una sola versión instalada de cada navegador:
+- Google Chrome 158.0.8127.108
+- Microsoft Edge 158.0.4370.61
+Firefox y Safari no están instalados: no ejecutado.
+No se probaron las dos últimas versiones de cada navegador, solo la que está en la máquina.
+
+Anchos:
+- 1440x900 (chrome-desktop-1440.png y edge-desktop-1440.png): login en dos columnas, formulario usable.
+- 768x1024 (chrome-tablet-768.png): se mantiene el formulario.
+- 390x844 (chrome-mobile-390.png): el layout no pasa a una sola columna. El formulario queda a la izquierda y la foto se recorta a la derecha. Los campos y el botón siguen visibles.

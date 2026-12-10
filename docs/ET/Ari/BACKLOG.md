@@ -13,14 +13,14 @@ El criterio de carga de esta ET sale del ERS v2.0: **200 usuarios concurrentes**
 
 ## Checklist
 
-- [ ] ET-07 JMeter hasta 200
-- [ ] ET-08 Subida y descarga
-- [ ] ET-09 ZAP
-- [ ] ET-10 John y política de clave
-- [ ] ET-11 Fuerza bruta
-- [ ] ET-12 CORS, cabeceras y compatibilidad
-- [ ] Wireshark durante el escalón de 200
-- [ ] Handoff a Ninna
+- [x] ET-07 JMeter hasta 200 *(2026-12-08, segunda corrida con pausa de 300 ms)*
+- [x] ET-08 Subida y descarga *(2026-12-08)*
+- [ ] ET-09 ZAP *(no ejecutado: el pull de la imagen falló por disco lleno)*
+- [x] ET-10 Política de clave y almacenamiento *(2026-12-08; John no aplica, no hay hash)*
+- [x] ET-11 Fuerza bruta *(2026-12-08)*
+- [x] ET-12 CORS, cabeceras y compatibilidad *(2026-12-08; Firefox y Safari no instalados)*
+- [x] Wireshark durante el escalón de 200 *(2026-12-08; pcap borrado por tokens)*
+- [x] Handoff a Ninna
 
 ---
 

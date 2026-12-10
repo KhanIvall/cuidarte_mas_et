@@ -1,0 +1,18 @@
+ET-06 — Tráfico de una sesión (laboratorio local)
+Fecha: 2026-12-09T23:25:51.313Z
+
+Método de evidencia: cliente HTTP nativo (Node http) contra el puerto real de la API,
+equivalente a inspeccionar Wireshark en loopback: esquema http:// sin TLS.
+pcap no se versiona (.gitignore). Si se captura con Wireshark/tshark, guardar fuera de git.
+
+Destino: http://127.0.0.1:4445
+1) POST /autenticacion/login  → HTTP 200
+   Cuerpo (redactado): {"nombre_usuario":"medico","password":"***"}
+   Observación: usuario y contraseña viajan en claro sobre HTTP (NFR-SEG-1).
+2) GET /examenes con Authorization Bearer → HTTP 200
+   JWT presente (3 segmentos); valor NO se pega aquí
+   Observación: el token JWT viaja en claro en la cabecera Authorization sobre HTTP.
+
+Conclusión: el tráfico de esta versión en laboratorio NO cumple cifrado en tránsito
+(HTTP en claro). Cruzar con ficha TLS de Skarlett (ET-14) para el dictamen de equipo.
+Norma: ISO/IEC 27001 (comunicaciones), NFR-SEG-1, Ley 19.628 (protección de datos).
