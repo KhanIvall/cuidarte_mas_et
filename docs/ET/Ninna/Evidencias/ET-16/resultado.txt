@@ -1,0 +1,54 @@
+Fecha: 2026-12-09.
+Caso: CP-32. Requisitos: NFR-USAB-1, NFR-USAB-2, NFR-USAB-3, NFR-USAB-4.
+Ambiente: frontend http://localhost:3334, Docker de esta ET. Google Chrome de este equipo.
+Revisión heurística de pantalla. No participaron usuarios.
+
+Figuras
+01-login-campos-vacios.png
+02-login-credenciales-invalidas.png
+03-inicio-paciente.png
+04-mis-resultados.png
+05-examenes-paciente.png
+06-ayuda-paciente.png
+07-inicio-medico.png
+08-pacientes-buscar-rut.png
+09-examenes-medico.png
+10-movil-inicio-medico.png
+11-movil-login.png
+12-letra-14px.png
+13-tab-contrasena.png
+14-paciente-juan-perez.png
+
+Se dejaron fuera tres capturas. El login en reposo repite la pantalla de 01 y 02. Otra abre las herramientas del navegador con un aviso que tapa la página; de esa vista solo se usa el dato de ancho. La tercera muestra a Juan Pérez, pero corta la tabla de exámenes y no trae la dirección; la figura 14 la reemplaza.
+
+NFR-USAB-2. Mensajes
+01: al apretar Entrar con los campos vacíos, el texto rojo dice "El nombre de usuario es requerido" y "La contraseña es requerida".
+02: con el usuario paciente y una clave incorrecta, el aviso dice "Credenciales inválidas".
+04: Mis Resultados, sin filas, dice "No tienes exámenes médicos registrados".
+05 y 09: la tabla de exámenes dice "No hay registros para mostrar".
+Los cuatro textos están en español y dicen qué ocurrió.
+Resultado: cumple en el login y en las listas vacías. No hay un examen con documento en esta base, así que no se vio el mensaje de una descarga.
+
+NFR-USAB-3. Ayuda
+06: ruta /ayuda, sesión paciente. Se leen "Preguntas Frecuentes para Pacientes", una respuesta abierta y el bloque de contacto: contacto@cuidarteplus.cl, +56 9 1234 5678, lunes a viernes de 9:00 a 18:00.
+La captura no incluye el título superior ni preguntas del médico.
+Resultado: parcial.
+
+NFR-USAB-4. Llegar al examen pasando por el paciente
+03 y 05: el paciente abre Exámenes Médicos desde el menú. También tiene Mis Resultados. No hay una ficha previa.
+07: el inicio del médico cuenta 0 exámenes y 20 pacientes totales. "Últimos pacientes atendidos" dice "No hay pacientes atendidos aún".
+08: Pacientes pide un RUT y no muestra la lista de los 20.
+14: el médico buscó 11.111.111-1. Aparece Juan Pérez Gómez, con RUT, correo, teléfono y fecha de nacimiento. Debajo, en la misma pantalla, Listar exámenes dice "No hay registros para mostrar".
+09: el médico también abre Exámenes Médicos desde el menú, sin elegir un paciente. Esa tabla está vacía.
+Resultado: parcial. El camino paciente y después sus exámenes sí se recorre. El menú igual deja entrar a los exámenes sin elegir a nadie. Este paciente no tiene exámenes en la base.
+
+NFR-USAB-1. Letra, ancho y foco
+10: inicio del médico en columna angosta. El menú queda en el ícono de tres líneas. Las tarjetas bajan una bajo otra. El texto del botón "Cargar Nuevo Examen" se parte en dos líneas. El encabezado medido en esa vista ocupa 361 px de ancho.
+11: login en el mismo ancho. Se leen las etiquetas Nombre de usuario y Contraseña, y el botón Entrar queda entero. La foto sigue a la derecha: la página no pasa a una sola columna.
+12: el recuadro medido hereda font-size 14px (1rem, regla del body). No se marcó el título, así que 14px no es el tamaño del encabezado. En ese recuadro no aparece el 12 px que nombra el ERS.
+13: en el login, Tab deja el borde azul y el cursor dentro de Contraseña. El campo Nombre de usuario, que quedó vacío, muestra "El nombre de usuario es requerido". La etiqueta Contraseña se lee junto al campo marcado.
+No se midió el contraste ni el alto del botón.
+Resultado: parcial.
+
+Limitación
+No se hizo el estudio con 5 adultos mayores que pide el criterio del ERS. Esta revisión no lo reemplaza.

@@ -13,19 +13,19 @@ El informe es grupal (8%). La presentación es individual (32%). Este backlog ex
 
 ## Checklist
 
-- [ ] ET-01 Clasificación y matriz
-- [ ] ET-02 Plan de pruebas
-- [ ] ET-16 Usabilidad heurística
-- [ ] ET-19 Integrar propuestas
-- [ ] ET-17 Informe apartados 1 a 9
-- [ ] ET-18 Guion, PPT y ensayo
+- [x] ET-01 Clasificación y matriz — borrador del 9 de diciembre, con NFR-USAB-1 a 4 en Parcial: [`Entregables/01-Matriz-y-plan/ET-01-Matriz-trazabilidad.docx`](./Entregables/01-Matriz-y-plan/ET-01-Matriz-trazabilidad.docx). Las filas de Nicolás y Skarlett siguen en Programado.
+- [x] ET-02 Plan de pruebas — borrador del 9 de diciembre. CP-32 quedó en Parcial: [`Entregables/01-Matriz-y-plan/ET-02-Plan-de-pruebas.docx`](./Entregables/01-Matriz-y-plan/ET-02-Plan-de-pruebas.docx)
+- [x] ET-16 Usabilidad heurística — 9 de diciembre: [`Evidencias/ET-16/resultado.txt`](./Evidencias/ET-16/resultado.txt). Limitación escrita: no hubo estudio con 5 adultos mayores.
+- [ ] ET-19 Integrar propuestas — las cinco de Ari ya están en el apartado 7 del informe. Faltan las de Nicolás y Skarlett.
+- [ ] ET-17 Informe apartados 1 a 9 — base: [`Entregables/02-Informe/ET-Informe-base.docx`](./Entregables/02-Informe/ET-Informe-base.docx). El PDF espera los handoffs.
+- [ ] ET-18 Guion, PPT y ensayo — base: [`Entregables/03-Presentacion/`](./Entregables/03-Presentacion/), mazo HTML en `html/index.html`. Falta el ensayo.
 - [ ] Confirmar con el docente el tope de 3 integrantes que marca la pauta
 
 ---
 
 ## ET-01 — Clasificación y matriz
 
-Partir del ERS v2.0 (`docs/1. ETF_Estudiante_ERS_B.pdf`), no de la matriz de 40 filas del otro proyecto. Esa matriz era de otro alcance.
+Partir del ERS v2.0 ([`docs/material-docente/1. ETF_Estudiante_ERS_B.pdf`](../../material-docente/1.%20ETF_Estudiante_ERS_B.pdf)). La matriz de 40 filas del otro proyecto era de otro alcance.
 
 Columnas: código ERS, descripción breve, tipo (funcional, no funcional, seguridad, normativo), caso de prueba, riesgo, módulo, quién ejecuta, resultado, ruta de evidencia.
 
@@ -82,13 +82,15 @@ Pauta heurística sobre el flujo de paciente y el de médico, en el frontend de 
 
 En el informe, una limitación explícita: no se hicieron las pruebas con 5 adultos mayores que pide el criterio de aceptación del ERS.
 
+Hecho el 9 de diciembre. Lectura y figuras en [`Evidencias/ET-16/`](./Evidencias/ET-16/).
+
 **Listo cuando:** la pauta está llena y la limitación está redactada.
 
 ---
 
 ## ET-17 — Informe
 
-Archivo con formato del encargo: títulos Arial 14, cuerpo Arial 11, interlineado 1,5, márgenes normales, portada completa. Nombre final `ET_SECCION_GRUPO_X.pdf` cuando sección y grupo estén confirmados.
+Base abierta, corte del 9 de diciembre: [`Entregables/02-Informe/ET-Informe-base.docx`](./Entregables/02-Informe/ET-Informe-base.docx). El PDF final lleva el formato del encargo: títulos Arial 14, cuerpo Arial 11, interlineado 1,5, márgenes normales, portada completa. Nombre final `ET_SECCION_GRUPO_X.pdf` cuando sección y grupo estén confirmados.
 
 | Apartado | Fuente |
 |----------|--------|
@@ -118,7 +120,7 @@ Gráficos mínimos, con datos de esta corrida:
 
 ## ET-18 — Defensa
 
-Guion de 10 minutos, en [`../00_Analisis_Encargo.md`](../00_Analisis_Encargo.md) sección 10.
+Guion de 10 minutos, en [`../00_Analisis_Encargo.md`](../00_Analisis_Encargo.md) sección 10. Base del 9 de diciembre: [`Entregables/03-Presentacion/ET-Guion-base.docx`](./Entregables/03-Presentacion/ET-Guion-base.docx) y [`Entregables/03-Presentacion/ET-Presentacion-base.pptx`](./Entregables/03-Presentacion/ET-Presentacion-base.pptx). El formato visual sale de la presentación EP6, guardada en [`Referencia/EV5-6/`](./Referencia/EV5-6/). El texto es de esta ET.
 
 - Tú abres (calidad y marco legal, IE2) y cierras (propuestas y conclusión).
 - Ari sostiene estrategia, rendimiento y ZAP.
