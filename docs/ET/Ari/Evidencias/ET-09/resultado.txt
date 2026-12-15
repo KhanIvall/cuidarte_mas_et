@@ -1,0 +1,49 @@
+ET-09 — Análisis dinámico con OWASP ZAP
+Fecha: 2026-12-15, entre 14:54 y 15:09 (hora de Chile). Los HTML/JSON muestran la hora en UTC (17:55 a 18:09) porque el contenedor corre en UTC.
+Herramienta: OWASP ZAP 2.17.0, imagen ghcr.io/zaproxy/zaproxy:stable (Docker Desktop 29.10, Windows 11).
+Objetivo: esta versión del repo levantada con docker compose (frontend http://localhost:3334, API http://localhost:4445). Desde el contenedor se usó host.docker.internal.
+
+Comandos (la carpeta ET-09 se montó como /zap/wrk):
+1) Anónimo, frontend (pasivo + spider):
+   docker run --rm -v "<ET-09>:/zap/wrk:rw" ghcr.io/zaproxy/zaproxy:stable zap-baseline.py -t http://host.docker.internal:3334 -r zap-anon-frontend.html -J zap-anon-frontend.json -I
+2) Anónimo, API (importa BACKEND/src/openapi.json, con el server cambiado a host.docker.internal; pasivo + escaneo activo, máx. 10 min):
+   docker run --rm -v "<ET-09>:/zap/wrk:rw" ghcr.io/zaproxy/zaproxy:stable zap-api-scan.py -t /zap/wrk/openapi-zap.json -f openapi -r zap-anon-api.html -J zap-anon-api.json -I -T 10
+3) y 4) Con sesión de médico y con sesión de paciente: el mismo comando 2, más
+   -z "-config replacer.full_list(0).description=auth -config replacer.full_list(0).enabled=true -config replacer.full_list(0).matchtype=REQ_HEADER -config replacer.full_list(0).matchstr=Authorization -config replacer.full_list(0).regex=false -config replacer.full_list(0).replacement=Bearer <TOKEN>"
+   El JWT se sacó con POST /autenticacion/login usando el usuario médico de laboratorio y el usuario paciente de laboratorio. El token no quedó guardado: se revisaron todos los archivos de ET-09 buscando "eyJ" y no aparece.
+   Reportes: zap-medico-api.html/.json y zap-paciente-api.html/.json.
+
+Antes de correr se respaldó la base (pg_dump) fuera del repo, porque el escaneo activo manda datos a la API.
+
+Resumen por pasada (tipos de alerta distintos)
+| Pasada            | URLs | Alta | Media | Baja | Info | Reglas PASS | FAIL |
+|-------------------|------|------|-------|------|------|-------------|------|
+| Anónimo frontend  | 7    | 0    | 3     | 7    | 2    | 58          | 0    |
+| Anónimo API       | 47   | 0    | 1     | 3    | 2    | 116         | 0    |
+| Médico API        | 66   | 0    | 1     | 3    | 2    | 116         | 0    |
+| Paciente API      | 66   | 0    | 1     | 3    | 2    | 116         | 0    |
+
+Con sesión ZAP llegó a más URLs (66 contra 47), así que el header de autorización sí se aplicó.
+Las reglas activas de inyección SQL (incluida PostgreSQL por tiempo), XSS reflejado, persistente y DOM, e inyección de comandos quedaron en PASS en las tres pasadas de API.
+
+Tabla de alertas
+| Alerta | Severidad (confianza) | Dónde | Requisito ERS | Estado |
+|---|---|---|---|---|
+| Content Security Policy (CSP) Header Not Set | Media (Alta) | Frontend (3 URLs) | NFR-SEG-5 cabeceras | Abierto. Coincide con ET-12 (sin CSP en respuestas OK) |
+| Missing Anti-clickjacking Header (X-Frame-Options / frame-ancestors) | Media (Media) | Frontend (2) | NFR-SEG-5 cabeceras | Abierto. Coincide con ET-12 |
+| Sub Resource Integrity Attribute Missing | Media (Alta) | Frontend (5) | NFR-SEG-5 (integridad de recursos externos) | Abierto |
+| Cross-Domain Misconfiguration (Access-Control-Allow-Origin: *) | Media (Media) | API (5 URLs, las 3 pasadas) | NFR-SEG-5 CORS | Abierto. Confirma H5 de ET-12: cors() sin lista de orígenes |
+| X-Content-Type-Options Header Missing | Baja (Media) | Frontend (5) y API (3) | NFR-SEG-5 cabeceras | Abierto. Coincide con ET-12 |
+| Server Leaks Information via "X-Powered-By" | Baja (Media) | API (5) | NFR-SEG-5 cabeceras / hardening | Abierto. Coincide con ET-12 (X-Powered-By: Express) |
+| Server Leaks Version Information via "Server" | Baja (Alta) | Frontend (5) | NFR-SEG-5 hardening | Abierto (el servidor del frontend publica su versión) |
+| Cross-Origin-Embedder/Opener/Resource-Policy Missing (3 alertas) | Baja (Media) | Frontend (3 c/u) | NFR-SEG-5 cabeceras | Abierto, mejora recomendada |
+| Permissions Policy Header Not Set | Baja (Media) | Frontend (4) | NFR-SEG-5 cabeceras | Abierto, mejora recomendada |
+| Timestamp Disclosure - Unix | Baja (Baja) | Frontend (1) | — | Probable falso positivo (número dentro del bundle JS) |
+| Unexpected Content-Type was returned | Baja (Alta) | API (7 anónimo, 14 con sesión) | Calidad de la API | Abierto: algunas rutas responden con un tipo distinto a JSON (por ejemplo páginas de error) |
+| A Client Error response code was returned | Info | API (67 anónimo, 74 con sesión) | NFR-SEG (control de acceso) | Esperado: 400/401/403/404 ante datos inválidos o sin permiso |
+| Modern Web Application / Storable-Non Storable Content | Info | Frontend y API | — | Informativo |
+
+NFR-SEG-1 (TLS): ZAP no levanta alerta propia porque el ambiente local corre en http. Igual, todo el tráfico del escaneo fue en claro, igual que lo que mostró Wireshark en ET-07. Sigue sin cumplir.
+
+Lectura para el informe: no aparecieron alertas altas ni inyecciones. Lo que ZAP sí confirma, con o sin sesión, es lo mismo que ET-12 encontró a mano: faltan cabeceras de seguridad (CSP, X-Frame-Options, X-Content-Type-Options), se expone X-Powered-By y el CORS acepta cualquier origen. Por eso NFR-SEG-5 queda como no cumple.
+Límite: ZAP no prueba control de acceso entre roles (por ejemplo, si un paciente puede ver datos de otro). Eso queda cubierto por las pruebas funcionales del equipo.

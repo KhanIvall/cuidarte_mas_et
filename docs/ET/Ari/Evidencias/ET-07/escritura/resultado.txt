@@ -1,0 +1,49 @@
+ET-07 — Escritura bajo carga (NFR-PERF-1, RF-4, NFR-PERF-3)
+Fecha: 2026-12-15, de 15:40 a 15:43 (hora de Chile).
+Herramienta: Apache JMeter 5.6.3 local (C:\Apache\apache-jmeter-5.6.3), modo no gráfico, igual que la corrida de lectura del 08-12.
+Plan: ET-07-escritura.jmx (en esta carpeta). Usuarios y claves se pasaron con un archivo -q temporal fuera del repo, que se borró al terminar.
+
+Flujo de cada usuario virtual (en bucle, con pausa de 300 ms como en la corrida válida):
+1. login del usuario médico de laboratorio (POST /autenticacion/login)
+2. alta de examen (POST /examenes, notas "LAB-ET07-carga ...", paciente 1)
+3. edición del mismo examen (PUT /examenes/{id})
+4. subida de documento (POST /documentos, multipart, PDF de laboratorio de 248009 bytes)
+5. baja del documento (DELETE /documentos/{id}) y baja del examen (DELETE /examenes/{id}), con el usuario admin de laboratorio, porque la API solo deja borrar al rol admin.
+El login admin se hace una sola vez por hilo ("login admin (setup)") y no cuenta como operación de escritura.
+Escalones: 20, 50, 100 y 200 usuarios; rampa de 15 s y 30 s por escalón (mismos parámetros que la corrida de lectura).
+Datos: todos los registros se marcaron con "LAB-ET07". Al final quedaron 247 exámenes de laboratorio a medio ciclo (hilos cortados al terminar los 30 s); se borraron con un DELETE por esa marca. La base quedó con los mismos exámenes y documentos que antes de la prueba.
+
+Resultados (archivos fase-20/50/100/200.jtl; dashboard HTML del escalón 200 en dashboard-200/index.html)
+| Usuarios | Operación | Muestras | Prom. ms | p95 ms | Error % | Throughput /s |
+|---|---|---|---|---|---|---|
+| 20  | alta (POST)      | 235  | 12,2  | 24  | 0 | 7,8  |
+| 20  | edición (PUT)    | 233  | 14,6  | 29  | 0 | 7,8  |
+| 20  | subida PDF       | 229  | 23,9  | 51  | 0 | 7,6  |
+| 20  | baja documento   | 226  | 19,0  | 34  | 0 | 7,5  |
+| 20  | baja examen      | 224  | 12,2  | 24  | 0 | 7,5  |
+| 20  | login            | 240  | 10,1  | 19  | 0 | 8,0  |
+| 50  | alta (POST)      | 586  | 15,5  | 34  | 0 | 19,5 |
+| 50  | edición (PUT)    | 578  | 15,6  | 35  | 0 | 19,3 |
+| 50  | subida PDF       | 570  | 22,4  | 43  | 0 | 19,0 |
+| 50  | baja documento   | 560  | 19,3  | 37  | 0 | 18,7 |
+| 50  | baja examen      | 553  | 14,8  | 35  | 0 | 18,4 |
+| 50  | login            | 593  | 14,1  | 32  | 0 | 19,8 |
+| 100 | alta (POST)      | 875  | 134,9 | 388 | 0 | 29,2 |
+| 100 | edición (PUT)    | 857  | 151,5 | 395 | 0 | 28,6 |
+| 100 | subida PDF       | 837  | 154,6 | 401 | 0 | 27,9 |
+| 100 | baja documento   | 823  | 129,4 | 383 | 0 | 27,4 |
+| 100 | baja examen      | 809  | 93,4  | 321 | 0 | 27,0 |
+| 100 | login            | 896  | 105,1 | 343 | 0 | 29,9 |
+| 200 | alta (POST)      | 1223 | 335,5 | 597 | 0 | 40,8 |
+| 200 | edición (PUT)    | 1194 | 378,9 | 608 | 0 | 39,8 |
+| 200 | subida PDF       | 1156 | 404,7 | 618 | 0 | 38,5 |
+| 200 | baja documento   | 1107 | 355,1 | 605 | 0 | 36,9 |
+| 200 | baja examen      | 1087 | 222,8 | 577 | 0 | 36,2 |
+| 200 | login            | 1272 | 243,3 | 613 | 0 | 42,4 |
+
+Lectura contra el ERS
+- NFR-PERF-1 (CRUD bajo 300 ms, p95): la escritura cumple con 20 y 50 usuarios (p95 entre 24 y 35 ms). Desde 100 usuarios ya no cumple (p95 de 321 a 395 ms) y con 200 usuarios tampoco (p95 de 577 a 608 ms en alta, edición y bajas). La lectura (GET /pacientes, 08-12) sí cumplía a 200 con p95 de 52 ms. Conclusión: NFR-PERF-1 cumple para lectura y NO cumple para escritura a 200 usuarios.
+- RF-4 (subida bajo 10 s): cumple en todos los escalones. Con 200 usuarios la subida del PDF de 248 KB tuvo p95 de 618 ms.
+- NFR-PERF-3 (200 usuarios): el sistema aguanta 200 usuarios escribiendo sin errores (0 % en todas las operaciones), pero más lento que el umbral de CRUD.
+- No hubo errores HTTP ni de puertos (la pausa de 300 ms evitó el BindException de la primera corrida del 08-12).
+Límite: JMeter, la API, la base y el frontend corren en el mismo equipo, así que JMeter también le quita CPU a la API. Igual es la misma condición de la corrida de lectura, así que se pueden comparar.

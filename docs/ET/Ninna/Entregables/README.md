@@ -1,6 +1,6 @@
 # Entregables de Ninna
 
-Borradores de esta ET, corte del 9 de diciembre de 2026. El dato con fecha sale de la corrida de Ari del 8 de diciembre. Lo de Nicolás y Skarlett queda en ejecución.
+Entregables de esta ET. El informe y la presentación incorporan el cierre de Ari del 15 de diciembre de 2026: ZAP, navegadores, escritura bajo carga y portada en red móvil emulada. La edición y la baja de usuarios (RF-2.7 y RF-2.8) siguen sin ejecutarse.
 
 | Carpeta | Archivo | Estado |
 |---|---|---|

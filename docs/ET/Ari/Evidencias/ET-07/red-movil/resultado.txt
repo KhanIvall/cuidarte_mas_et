@@ -1,0 +1,27 @@
+ET-07 — Portada en red móvil emulada (NFR-PERF-2)
+Fecha: 2026-12-15, 15:46 a 15:47 (hora de Chile).
+Herramienta: Lighthouse 13.8.0 con el Chromium 160 de Playwright, modo móvil (pantalla de teléfono emulada) y solo la categoría de rendimiento.
+URL: http://localhost:3334/ (portada/login del frontend de esta ET).
+
+Importante: esto es una EMULACIÓN de red celular, no una red móvil real. Lighthouse aplica su perfil móvil por defecto ("Slow 4G"): 150 ms de latencia, 1,6 Mbps de bajada, 675 kbps de subida y CPU 4 veces más lenta.
+
+Comandos:
+npx lighthouse http://localhost:3334/ --only-categories=performance --form-factor=mobile --screenEmulation.mobile --throttling-method=devtools --output=json --output=html --output-path=lh-devtools-N   (3 veces)
+npx lighthouse http://localhost:3334/ --only-categories=performance --form-factor=mobile --screenEmulation.mobile --throttling-method=simulate --output=json --output=html --output-path=lh-simulate
+
+Con throttling devtools (el navegador de verdad carga la página con la red y CPU frenadas):
+| Corrida | FCP | LCP | Speed Index | Load (observado) | Puntaje |
+|---|---|---|---|---|---|
+| 1 | 5,28 s | 5,28 s | 6,42 s | 4,58 s | 65 |
+| 2 | 5,27 s | 5,27 s | 6,45 s | 4,64 s | 65 |
+| 3 | 5,01 s | 5,01 s | 6,20 s | 4,48 s | 67 |
+Peso total de la página: 825524 bytes (unos 806 KB, casi todo el bundle JS e imágenes).
+
+Con throttling simulado (Lighthouse calcula los tiempos a partir de una carga rápida): FCP 1,37 s, LCP 1,37 s, Speed Index 2,54 s, Time to Interactive 5,36 s, puntaje 84.
+
+Lectura contra el ERS (portada bajo 2 s):
+- En red local (08-12) la portada responde en 4 ms de p95, así que cumple.
+- En red celular emulada, con la carga real frenada (devtools), la portada tarda unos 5 s en mostrar contenido (FCP/LCP entre 5,0 y 5,3 s) y unos 4,5 s en terminar de cargar. No cumple los 2 s.
+- El modo simulado da un LCP de 1,37 s, pero la página recién queda interactiva a los 5,4 s. Se informa la corrida devtools como la principal porque es una carga medida de verdad y no una estimación.
+Conclusión: NFR-PERF-2 cumple en red local y NO cumple en red móvil emulada (Slow 4G). La causa principal es el peso del bundle (unos 806 KB). Propuesta: dividir el código (lazy loading), comprimir con gzip/brotli en el servidor del frontend y achicar la imagen del login.
+Archivos: lh-devtools-1/2/3.report.html/.json y lh-simulate.report.html/.json.

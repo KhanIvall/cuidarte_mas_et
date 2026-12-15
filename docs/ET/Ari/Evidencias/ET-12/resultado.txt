@@ -1,10 +1,10 @@
-Fecha: 2026-12-08.
+Fecha: 2026-12-08 (CORS, cabeceras, Chrome y Edge). Actualizado 2026-12-15 (Firefox, WebKit y segunda versión de Chromium).
 
 CORS (H5)
 - GET / con Origin http://localhost:3334 responde Access-Control-Allow-Origin: *.
 - El mismo GET con Origin http://evil.example también responde Access-Control-Allow-Origin: *.
 - OPTIONS /autenticacion/login desde http://evil.example responde 204 y Access-Control-Allow-Methods: GET, HEAD, PUT, PATCH, POST, DELETE.
-El origen no queda restringido al frontend.
+El origen no queda restringido al frontend. ZAP (ET-09, 15-12) lo confirma como "Cross-Domain Misconfiguration" en las tres pasadas de API.
 
 Cabeceras de un login correcto (HTTP 200)
 Presentes: X-Powered-By: Express, Access-Control-Allow-Origin: *.
@@ -12,13 +12,25 @@ Ausentes en esa respuesta: X-Content-Type-Options, X-Frame-Options, Content-Secu
 Un POST con cuerpo mal formado devolvió 400 y, solo en ese error, aparecieron Content-Security-Policy: default-src 'none' y X-Content-Type-Options: nosniff. No forman parte de la respuesta exitosa.
 
 Compatibilidad (NFR-COMPAT)
-Ejecutado en este equipo, una sola versión instalada de cada navegador:
-- Google Chrome 158.0.8127.108
-- Microsoft Edge 158.0.4370.61
-Firefox y Safari no están instalados: no ejecutado.
-No se probaron las dos últimas versiones de cada navegador, solo la que está en la máquina.
+08-12: navegadores instalados en el equipo, captura manual del login.
+15-12: Playwright 1.66.0 (carpeta temporal C:\Users\holyy\pw-et, fuera del repo). Para cada navegador y ancho se abrió el login, se entró con el usuario médico de laboratorio y se capturó la portada (/home). Los resultados en bruto están en playwright-matriz.json y playwright-matriz-webkit.json.
 
-Anchos:
-- 1440x900 (chrome-desktop-1440.png y edge-desktop-1440.png): login en dos columnas, formulario usable.
-- 768x1024 (chrome-tablet-768.png): se mantiene el formulario.
-- 390x844 (chrome-mobile-390.png): el layout no pasa a una sola columna. El formulario queda a la izquierda y la foto se recorta a la derecha. Los campos y el botón siguen visibles.
+| Navegador | Versión | Motor | 1440 | 768 | 390 | Login entra a /home | Archivos |
+|---|---|---|---|---|---|---|---|
+| Google Chrome (instalado) | 158.0.8127.108 | Blink | Sí | Sí | Sí | (solo login, 08-12) | chrome-*.png |
+| Microsoft Edge (instalado) | 158.0.4370.61 | Blink | Sí | No | No | (solo login, 08-12) | edge-desktop-1440.png |
+| Chromium de Playwright | 160.0.8195.19 | Blink | Sí | Sí | Sí | Sí, en los 3 anchos | chromium-pw-*.png |
+| Firefox de Playwright | 162.0 | Gecko | Sí | Sí | Sí | Sí, en los 3 anchos | firefox-*.png |
+| WebKit de Playwright | 27.2 | WebKit (motor de Safari) | Sí | Sí | Sí | Sí, en los 3 anchos | webkit-*.png |
+
+Notas:
+- Segunda versión de Chromium: Chromium 160 (Playwright) contra Chrome/Edge 158 (instalados). Son dos versiones distintas del mismo motor.
+- Safari real no existe para Windows. Se usó WebKit, que es el motor de Safari, así que es una aproximación y no reemplaza una prueba en un Mac o iPhone.
+- WebKit para Windows no partió en este equipo (falta la librería lcms2-2.dll). Por eso WebKit se corrió en el contenedor oficial mcr.microsoft.com/playwright:v1.66.0-noble (Linux), apuntando al mismo frontend y API del equipo.
+- En ningún navegador ni ancho hubo scroll horizontal (scrollWidth no supera el ancho de la ventana).
+- Carga del login (networkidle): Chromium 749-888 ms, WebKit 854-956 ms, Firefox 1113-1118 ms (la primera carga de Firefox a 1440 tardó 6012 ms porque el navegador recién partía).
+
+Anchos (igual en los 3 motores):
+- 1440: login en dos columnas y portada con las 4 tarjetas, la lista de pacientes y los paneles de la derecha. Todo usable.
+- 768: login y portada usables.
+- 390: el login no pasa a una sola columna (formulario a la izquierda, foto recortada a la derecha), igual que en Chrome el 08-12. En la portada las 4 tarjetas siguen en una fila y los textos quedan apretados o cortados ("Exámenes Cargados" se corta en WebKit); los paneles "Nuevo Examen" y "Editar Cuenta" quedan muy angostos. Se puede usar, pero el diseño no es responsive en móvil (NFR-COMPAT-2 parcial).
