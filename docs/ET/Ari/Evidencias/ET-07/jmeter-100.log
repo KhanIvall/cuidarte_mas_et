@@ -5,7 +5,7 @@
 2026-12-08 13:36:01,285 INFO o.a.j.JMeter: Setting JMeter property: ramp=10
 2026-12-08 13:36:01,285 INFO o.a.j.JMeter: Setting JMeter property: duration=25
 2026-12-08 13:36:01,285 INFO o.a.j.JMeter: Setting JMeter property: user=medico
-2026-12-08 13:36:01,285 INFO o.a.j.JMeter: Setting JMeter property: pass=medico
+2026-12-08 13:36:01,285 INFO o.a.j.JMeter: Setting JMeter property: pass=[REDACTADO]
 2026-12-08 13:36:01,285 INFO o.a.j.JMeter: Setting JMeter property: jmeterengine.nongui.port=4450
 2026-12-08 13:36:01,293 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
 2026-12-08 13:36:01,294 INFO o.a.j.JMeter: Version 5.6.3
