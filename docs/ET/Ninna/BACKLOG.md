@@ -13,7 +13,7 @@ El informe es grupal (8%). La presentación es individual (32%). Este backlog ex
 
 ## Checklist
 
-- [x] ET-01 Clasificación y matriz — borrador del 9 de diciembre, con NFR-USAB-1 a 4 en Parcial: [`Entregables/01-Matriz-y-plan/ET-01-Matriz-trazabilidad.docx`](./Entregables/01-Matriz-y-plan/ET-01-Matriz-trazabilidad.docx). Las filas de Nicolás y Skarlett siguen en Programado.
+- [x] ET-01 Clasificación y matriz — borrador del 9 de diciembre, con NFR-USAB-1 a 4 en Parcial: [`Entregables/01-Matriz-y-plan/ET-01-Matriz-trazabilidad.docx`](./Entregables/01-Matriz-y-plan/ET-01-Matriz-trazabilidad.docx). El alta y la edición de paciente y examen y la restauración del 9 de diciembre ya están en la matriz. Siguen en Programado la edición de usuarios y la baja.
 - [x] ET-02 Plan de pruebas — borrador del 9 de diciembre. CP-32 quedó en Parcial: [`Entregables/01-Matriz-y-plan/ET-02-Plan-de-pruebas.docx`](./Entregables/01-Matriz-y-plan/ET-02-Plan-de-pruebas.docx)
 - [x] ET-16 Usabilidad heurística — 9 de diciembre: [`Evidencias/ET-16/resultado.txt`](./Evidencias/ET-16/resultado.txt). Limitación escrita: no hubo estudio con 5 adultos mayores.
 - [ ] ET-19 Integrar propuestas — las cinco de Ari ya están en el apartado 7 del informe. Faltan las de Nicolás y Skarlett.
@@ -82,7 +82,7 @@ Pauta heurística sobre el flujo de paciente y el de médico, en el frontend de 
 
 En el informe, una limitación explícita: no se hicieron las pruebas con 5 adultos mayores que pide el criterio de aceptación del ERS.
 
-Hecho el 9 de diciembre. Lectura y figuras en [`Evidencias/ET-16/`](./Evidencias/ET-16/).
+Hecho el 9 de diciembre. Lectura y figuras en [`Evidencias/ET-16/`](./Evidencias/ET-16/). Las figuras 16 y 17 miden el login y el botón a 390 px. NFR-USAB-1 sigue en Parcial: el login no baja a una columna y los íconos del menú miden 37 px.
 
 **Listo cuando:** la pauta está llena y la limitación está redactada.
 
