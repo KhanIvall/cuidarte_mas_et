@@ -118,3 +118,18 @@ Al cerrar un ítem, un markdown corto con:
 - [Ari](./Ari/BACKLOG.md)
 - [Skarlett](./Skarlett/BACKLOG.md)
 - [Ninna](./Ninna/BACKLOG.md)
+
+
+---
+
+## 8. Registro de cambios
+
+| Fecha | Cambio |
+|-------|--------|
+| 15-12-2026 | Informe final, versión de 51 páginas. Se consolidó el plan de pruebas con objetivos, alcance y criterios de entrada, salida, suspensión y reanudación. Se completaron las fichas de casos y se separaron CP-05 a CP-10 en casos individuales. Se agregaron a la tabla de tipos de prueba las pruebas unitarias, de integración y de accesibilidad según WCAG, con su estado. La Fig. 3 y la Fig. 5 se reemplazaron por capturas originales y el Anexo B incorporó las capturas originales de las Fig. 9 a 21. Se sumaron el Anexo D con los escenarios de Cucumber y el Anexo E con las salidas de SQLMap. Se aclaró que la suite de Cucumber se ejecutó en dos bloques, usando el material de Nicolás. El reporte del primer bloque se recuperó del historial de versiones (Fig. 21), con lo que el 10/10 queda respaldado. Se renumeraron las tablas: la 31 pasa a 40, la 25 a 34 y la 23 a 32. |
+
+## 9. Pendientes
+
+| ID | Título | Estado | Dueño | Nota |
+|----|--------|--------|-------|------|
+| ET-20 | Pruebas de RF-2.7 (edición de usuarios) y RF-2.8 (baja de usuarios) | No ejecutado | Nicolás | Ya están declaradas y justificadas en el informe (5.11 y Anexo C), por lo que no bloquean la entrega. Si Nicolás las ejecuta o completa, debe actualizar los entregables (en el informe, las tablas de ejecución, el catálogo de casos, la matriz de trazabilidad, 5.11, el Anexo C y las conclusiones; y la presentación) y sus anexos de evidencia donde corresponda, y avisar al equipo. |
