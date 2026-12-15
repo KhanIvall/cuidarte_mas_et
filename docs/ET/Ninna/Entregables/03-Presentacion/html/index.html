@@ -78,7 +78,7 @@
   </dl>
 </section>
 
-  <section class="slide" id="lamina-2" data-section="Punto de partida y marco legal" data-presenter="Giannina Guerrero" data-say="El enunciado afirma que esta versión corrigió vulnerabilidades y reforzó el control por roles. El equipo lo contrastó con los 42 requisitos de la especificación 2.0, cada uno con su caso, su evidencia fechada y su norma. Medimos 41. Siete cumplen, veintiuno cumplen en parte y trece no cumplen. Uno no se ejecutó, y el informe explica por qué. Los dos que pasaron de parcial a no cumple son la escritura bajo carga y la portada en red móvil emulada, medidas el 15 de diciembre. Ese día también se midieron la edición de usuarios, que cumple, y la baja, que no cumple.">
+  <section class="slide" id="lamina-2" data-section="Punto de partida y marco legal" data-presenter="Giannina Guerrero" data-say="El enunciado afirma que esta versión corrigió vulnerabilidades y reforzó el control por roles. El equipo lo contrastó con los 42 requisitos de la especificación 2.0, cada uno con su caso, su evidencia fechada y su norma. Medimos 41. Siete cumplen, veintiuno cumplen en parte y trece no cumplen. Uno no se ejecutó, y el informe explica por qué. Los dos que pasaron de parcial a no cumple son la escritura bajo carga y la portada en red móvil emulada, medidas el 15 de diciembre. Ese día también se midieron la edición de usuarios, que cumple en lo probado, y la baja, que no cumple.">
   <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>02</b><span>Punto de partida</span></span></header>
   <div class="head"><h2 class="anim d1">Cuarenta y dos requisitos, cada uno con su caso, su evidencia y su norma</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
   <div class="base">
@@ -240,7 +240,7 @@
   <div class="callout anim d5"><span class="mark" aria-hidden="true"></span><p><b>NFR-SEG-2 y NFR-SEG-5 no cumplen.</b> CORS acepta cualquier origen y faltan cabeceras. ZAP lo confirma. A 390 px el login no se apila: NFR-COMPAT-2 queda parcial.</p></div>
 </section>
 
-  <section class="slide" id="lamina-7" data-section="Sesión, roles y auditoría" data-presenter="Nicolás Barra" data-say="El ambiente se levantó con Docker y un humo de login confirmó los tres roles. Luego, un script ejecutó diecinueve casos contra la API, con cada rol y sin sesión. El login, los usuarios y la búsqueda de pacientes responden 401 o 403 cuando corresponde. Aun así se confirmaron seis hallazgos. El token sigue válido después del cierre de sesión. El secreto del JWT tiene un valor por defecto en el código. Roles y tipos de examen responden sin administrador ni sesión. Un paciente inserta filas en la auditoría, como muestra el registro catorce. La carpeta de documentos se publica sin control de rol y la baja de exámenes es física. En la corrida oficial del 15 de diciembre, la edición de usuarios cumplió, con 200 para el administrador y 403 para el médico, y la baja de usuarios respondió HTTP 500 con un DELETE físico. Esto afecta la reserva de la ficha de la Ley 20.584 y el registro de accesos del Decreto 41.">
+  <section class="slide" id="lamina-7" data-section="Sesión, roles y auditoría" data-presenter="Nicolás Barra" data-say="El ambiente se levantó con Docker y un humo de login confirmó los tres roles. Luego, un script ejecutó diecinueve casos contra la API, con cada rol y sin sesión. El login, los usuarios y la búsqueda de pacientes responden 401 o 403 cuando corresponde. Aun así se confirmaron seis hallazgos. El token sigue válido después del cierre de sesión. El secreto del JWT tiene un valor por defecto en el código. Roles y tipos de examen responden sin administrador ni sesión. Un paciente inserta filas en la auditoría, como muestra el registro catorce. La carpeta de documentos se publica sin control de rol y la baja de exámenes es física. En la corrida oficial del 15 de diciembre, la edición de usuarios cumplió en lo probado, con 200 para el administrador y 403 para el médico, aunque la asignación de roles sigue abierta por HZ-11, y la baja de usuarios respondió HTTP 500 con un DELETE físico, que registramos en HZ-16. Esto afecta la reserva de la ficha de la Ley 20.584 y el registro de accesos del Decreto 41.">
   <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>07</b><span>Sesión y roles</span></span></header>
   <div class="head"><h2 class="anim d1">Seis hallazgos de sesión, roles, auditoría y bajas se confirmaron en la API</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
   <div class="body">
@@ -259,7 +259,7 @@
       <article class="card soft inc anim d4">
         <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>HZ-11 · CP-19</span><span class="chip no">No cumple</span></div>
         <h3>Exigir admin en la API</h3>
-        <div class="term"><p>NFR-SEG-4</p><p>roles y tipos de examen sin sesión</p></div>
+        <div class="term"><p>NFR-SEG-4 y RF-2.7</p><p>roles y tipos de examen sin sesión</p></div>
       </article>
       <article class="card soft inc anim d5" tabindex="0" role="button" data-eg="et03-h8">
         <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg></span>HZ-12 · CP-18</span><span class="chip no">No cumple</span></div>
@@ -274,7 +274,7 @@
       <article class="card soft inc anim d7" tabindex="0" role="button" data-eg="et03-h9">
         <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg></span>HZ-16 · CP-13</span><span class="chip no">No cumple</span></div>
         <h3>Baja lógica</h3>
-        <div class="term"><p>CP-13 y CP-10</p><p>baja física; la de usuarios, HTTP 500</p></div>
+        <div class="term"><p>CP-13 y CP-10</p><p>baja física; la de usuarios (RF-2.8), HTTP 500</p></div>
       </article>
     </div>
     <p class="note anim d8">19 llamadas por rol y sin sesión. Login, usuarios y pacientes sí responden 401 o 403. Afecta la reserva de la ficha de la Ley 20.584 y el registro de accesos del Decreto 41.</p>
@@ -389,7 +389,7 @@
           <div><dt><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg>Duración</dt><dd>unos 55 s</dd></div>
           <div><dt><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Fecha</dt><dd>15 dic<small></small></dd></div>
         </dl>
-        <p class="note"><span class="chip ok">Interfaz 10/10</span> <span class="chip ok">API 10/10</span> Corrida oficial con reportes separados y trece capturas de Selenium. Repite los dos bloques del 9-12, que pasaron 5/5 y 5/5. El cierre funciona en pantalla, pero la API sigue aceptando el token, y el paciente ve la pantalla de pacientes aunque la API rechaza su alta con 403. La edición de usuarios cumple y la baja responde HTTP 500.</p>
+        <p class="note"><span class="chip ok">Interfaz 10/10</span> <span class="chip ok">API 10/10</span> Corrida oficial con reportes separados y trece capturas de Selenium. Repite los dos bloques del 9-12, que pasaron 5/5 y 5/5. El cierre funciona en pantalla, pero la API sigue aceptando el token, y el paciente ve la pantalla de pacientes aunque la API rechaza su alta con 403. La edición de usuarios cumple en lo probado, con roles abiertos por HZ-11, y la baja responde HTTP 500 (HZ-16).</p>
       </div>
     </article>
   </div>

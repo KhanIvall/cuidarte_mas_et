@@ -51,11 +51,36 @@ class EtWorld {
     return file;
   }
 
+  // Captura de página completa (formularios largos), con el protocolo de Chrome.
+  async fullPng() {
+    const m = await this.driver.sendAndGetDevToolsCommand("Page.getLayoutMetrics", {});
+    const size = m.cssContentSize || m.contentSize;
+    const { data } = await this.driver.sendAndGetDevToolsCommand("Page.captureScreenshot", {
+      format: "png",
+      captureBeyondViewport: true,
+      clip: { x: 0, y: 0, width: Math.ceil(size.width), height: Math.ceil(size.height), scale: 1 },
+    });
+    return data;
+  }
+
+  async shotFull(name) {
+    if (!this.driver) return;
+    const data = await this.fullPng();
+    const file = path.join(this.evidenceDir, `${name}.png`);
+    fs.writeFileSync(file, data, "base64");
+    return file;
+  }
+
   async shot(name) {
     if (!this.driver) return;
     const file = path.join(this.evidenceDir, `${name}.png`);
     const image = await this.driver.takeScreenshot();
     fs.writeFileSync(file, image, "base64");
+    // Copia en página completa para armar las figuras del informe (fuera de Evidencias).
+    const full = await this.fullPng();
+    const dir = path.resolve(__dirname, "../reports/screenshots/completa");
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, `${name}.png`), full, "base64");
     return file;
   }
 

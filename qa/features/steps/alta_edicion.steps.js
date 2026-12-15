@@ -63,6 +63,14 @@ When("doy de alta un paciente de laboratorio con datos únicos", async function 
   await this.driver.get(`${this.baseUrl}/pacientes`);
   await this.driver.wait(until.elementLocated(By.xpath("//button[contains(.,'Registrar Paciente')]")), 15000);
   await this.shotAux("medico_alta_paciente_form_disponible");
+  // 08a: formulario de alta abierto (página completa).
+  const registrar = await this.driver.findElement(By.xpath("//button[contains(.,'Registrar Paciente')]"));
+  await this.driver.executeScript("arguments[0].click();", registrar);
+  await this.driver.wait(until.elementLocated(By.xpath("//*[contains(.,'Registrar nuevo paciente')]")), 15000);
+  await this.driver.sleep(600);
+  await this.shotFull("08a_medico_formulario_alta");
+  await this.driver.get(`${this.baseUrl}/pacientes`);
+  await this.driver.wait(until.elementLocated(By.xpath("//button[contains(.,'Registrar Paciente')]")), 15000);
 });
 
 async function buscarPorRutUI(driver, rut) {
@@ -152,6 +160,14 @@ When("edito el teléfono del paciente a un valor de prueba", async function () {
   this.labPaciente.telefono = `+5692${String(Date.now()).slice(-7)}`;
   if (state.paciente) state.paciente.telefono = this.labPaciente.telefono;
   await editarTelefono(this, this.labPaciente.telefono);
+  // 09a: formulario de edición del médico (página completa).
+  const editar = await this.driver.wait(until.elementLocated(By.xpath("//button[contains(.,'Editar Paciente')]")), 15000);
+  await this.driver.executeScript("arguments[0].click();", editar);
+  await this.driver.wait(until.elementLocated(By.xpath("//*[contains(.,'Modifica los datos del paciente')]")), 15000);
+  await this.driver.sleep(600);
+  await this.shotFull("09a_medico_form_edicion");
+  await this.driver.get(`${this.baseUrl}/pacientes`);
+  await buscarPorRutUI(this.driver, this.labPaciente.rut);
 });
 
 When("edito el teléfono del paciente a un valor de prueba admin", async function () {
@@ -193,6 +209,9 @@ When("abro el formulario de nuevo examen", async function () {
     ),
     20000
   );
+  // 10a: formulario de nuevo examen (página completa).
+  await driver.sleep(600);
+  await this.shotFull("10a_medico_form_nuevo_examen");
 });
 
 When("creo un examen de laboratorio para el paciente de prueba", async function () {

@@ -64,6 +64,18 @@ for (const [src, dest] of CANONICAL_MAP) {
   }
 }
 
+// Formularios en página completa: Selenium los guarda directo con su nombre final.
+const FORMULARIOS = [
+  "08a_medico_formulario_alta.png",
+  "09a_medico_form_edicion.png",
+  "10a_medico_form_nuevo_examen.png",
+];
+const inicioCorrida = Date.now() - 30 * 60 * 1000;
+const formOk = (f) => {
+  const p = path.join(et04, f);
+  return fs.existsSync(p) && fs.statSync(p).mtimeMs >= inicioCorrida;
+};
+
 const ui = countScenarios(loadReport("cucumber-report-ui.json"));
 const api = countScenarios(loadReport("cucumber-report-api.json"));
 const pngPresent = CANONICAL_MAP.filter(([src]) => renamed.has(src));
@@ -93,6 +105,10 @@ const lines = [
     const ok = renamed.has(src);
     return `- ${ok ? "OK" : "FALTA"} \`${src}\` → \`${dest}\``;
   }),
+  "",
+  "## Formularios (Selenium, página completa)",
+  "",
+  ...FORMULARIOS.map((f) => `- ${formOk(f) ? "OK" : "FALTA"} \`${f}\``),
   "",
   "## ET-03 script",
   "",

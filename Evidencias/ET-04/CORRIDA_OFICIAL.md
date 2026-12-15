@@ -1,7 +1,7 @@
 # Corrida oficial ET-04 (Selenium + Cucumber)
 
-Fecha: 2026-12-15T19:04:04.461Z
-Commit: 92d653e
+Fecha: 2026-12-15T20:46:26.287Z
+Commit: c0b7d7b
 BASE_URL: http://localhost:3334
 API_URL: http://localhost:4445
 
@@ -31,6 +31,12 @@ Cada captura de Selenium se guarda con su nombre de origen y luego se renombra a
 - OK `medico_edicion_examen.png` → `11_medico_edicion_examen.png`
 - OK `admin_edicion_paciente.png` → `12_admin_edicion_paciente.png`
 - OK `paciente_sin_alta_api.png` → `13_paciente_pantalla_pacientes.png`
+
+## Formularios (Selenium, página completa)
+
+- OK `08a_medico_formulario_alta.png`
+- OK `09a_medico_form_edicion.png`
+- OK `10a_medico_form_nuevo_examen.png`
 
 ## ET-03 script
 

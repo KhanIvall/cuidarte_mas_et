@@ -7,6 +7,7 @@
     "test": "cucumber-js",
     "test:api": "cucumber-js --profile api --tags \"@api\"",
     "test:ui": "cucumber-js --profile ui --tags \"@ui\"",
+    "et00:humo": "node scripts/selenium-et00-smoke.mjs",
     "et03:api": "node scripts/run-et03-api.mjs",
     "et05:sqlmap": "node scripts/run-et05-sqlmap.mjs",
     "et06:trafico": "node scripts/run-et06-trafico.mjs",

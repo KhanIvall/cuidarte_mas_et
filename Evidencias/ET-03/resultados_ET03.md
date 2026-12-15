@@ -1,6 +1,6 @@
 # Resultados ET-03 (ejecución API)
 
-Fecha: 2026-12-15T19:03:01.843Z
+Fecha: 2026-12-15T20:45:23.468Z
 API: http://localhost:4445
 
 | Código | Requisito | Rol | Esperado | HTTP | Resultado | Hipótesis | Nota |

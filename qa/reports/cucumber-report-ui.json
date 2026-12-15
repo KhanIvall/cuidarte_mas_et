@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 665300
+              "duration": 813400
             }
           },
           {
@@ -22,7 +22,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 135099
+              "duration": 181299
             }
           },
           {
@@ -35,7 +35,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1696563200
+              "duration": 1039141900
             }
           },
           {
@@ -48,7 +48,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 455931599
+              "duration": 627274100
             }
           },
           {
@@ -61,7 +61,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 416669800
+              "duration": 1392392399
             }
           },
           {
@@ -70,11 +70,11 @@
             "line": 14,
             "name": "debo ver el paciente recién creado en la búsqueda",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:90"
+              "location": "features\\steps\\alta_edicion.steps.js:98"
             },
             "result": {
               "status": "passed",
-              "duration": 2523279300
+              "duration": 2505695400
             }
           },
           {
@@ -87,7 +87,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 106892700
+              "duration": 143729099
             }
           },
           {
@@ -95,7 +95,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 348248700
+              "duration": 154866200
             }
           }
         ],
@@ -131,7 +131,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 361399
+              "duration": 219500
             }
           },
           {
@@ -139,7 +139,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 215799
+              "duration": 165699
             }
           },
           {
@@ -152,7 +152,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1382191300
+              "duration": 1026337499
             }
           },
           {
@@ -165,7 +165,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 719107400
+              "duration": 667877499
             }
           },
           {
@@ -174,11 +174,11 @@
             "line": 19,
             "name": "busco el paciente de laboratorio por RUT",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:111"
+              "location": "features\\steps\\alta_edicion.steps.js:119"
             },
             "result": {
               "status": "passed",
-              "duration": 2504948899
+              "duration": 2466660200
             }
           },
           {
@@ -187,11 +187,11 @@
             "line": 20,
             "name": "edito el teléfono del paciente a un valor de prueba",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:151"
+              "location": "features\\steps\\alta_edicion.steps.js:159"
             },
             "result": {
               "status": "passed",
-              "duration": 2656180400
+              "duration": 6007826600
             }
           },
           {
@@ -200,11 +200,11 @@
             "line": 21,
             "name": "debo ver el teléfono actualizado en la ficha",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:163"
+              "location": "features\\steps\\alta_edicion.steps.js:179"
             },
             "result": {
               "status": "passed",
-              "duration": 1258330899
+              "duration": 1125051200
             }
           },
           {
@@ -217,7 +217,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 90640300
+              "duration": 174615999
             }
           },
           {
@@ -225,7 +225,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 433157299
+              "duration": 144909999
             }
           }
         ],
@@ -261,7 +261,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 127000
+              "duration": 90599
             }
           },
           {
@@ -269,7 +269,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 219699
+              "duration": 184700
             }
           },
           {
@@ -282,7 +282,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1748818699
+              "duration": 1124550699
             }
           },
           {
@@ -295,7 +295,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 927723699
+              "duration": 666267700
             }
           },
           {
@@ -304,11 +304,11 @@
             "line": 26,
             "name": "abro el formulario de nuevo examen",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:177"
+              "location": "features\\steps\\alta_edicion.steps.js:193"
             },
             "result": {
               "status": "passed",
-              "duration": 1528011600
+              "duration": 2045592599
             }
           },
           {
@@ -317,11 +317,11 @@
             "line": 27,
             "name": "creo un examen de laboratorio para el paciente de prueba",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:198"
+              "location": "features\\steps\\alta_edicion.steps.js:217"
             },
             "result": {
               "status": "passed",
-              "duration": 1489193400
+              "duration": 1437202799
             }
           },
           {
@@ -330,11 +330,11 @@
             "line": 28,
             "name": "debo ver el examen en el listado",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:231"
+              "location": "features\\steps\\alta_edicion.steps.js:250"
             },
             "result": {
               "status": "passed",
-              "duration": 938864799
+              "duration": 889364699
             }
           },
           {
@@ -347,7 +347,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 97647000
+              "duration": 170424100
             }
           },
           {
@@ -356,11 +356,11 @@
             "line": 30,
             "name": "edito el diagnóstico del primer examen editable",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:243"
+              "location": "features\\steps\\alta_edicion.steps.js:262"
             },
             "result": {
               "status": "passed",
-              "duration": 1742386599
+              "duration": 1741761099
             }
           },
           {
@@ -369,11 +369,11 @@
             "line": 31,
             "name": "debo ver el título de editar examen o el listado actualizado",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:263"
+              "location": "features\\steps\\alta_edicion.steps.js:282"
             },
             "result": {
               "status": "passed",
-              "duration": 101391899
+              "duration": 27128000
             }
           },
           {
@@ -386,7 +386,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 80869999
+              "duration": 150646300
             }
           },
           {
@@ -394,7 +394,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 152655899
+              "duration": 116325499
             }
           }
         ],
@@ -430,7 +430,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 154800
+              "duration": 72899
             }
           },
           {
@@ -438,7 +438,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 123599
+              "duration": 39700
             }
           },
           {
@@ -451,7 +451,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1325446700
+              "duration": 966938699
             }
           },
           {
@@ -464,7 +464,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 736501399
+              "duration": 621697599
             }
           },
           {
@@ -473,11 +473,11 @@
             "line": 36,
             "name": "busco el paciente de laboratorio por RUT",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:111"
+              "location": "features\\steps\\alta_edicion.steps.js:119"
             },
             "result": {
               "status": "passed",
-              "duration": 2510762000
+              "duration": 2453192500
             }
           },
           {
@@ -486,11 +486,11 @@
             "line": 37,
             "name": "edito el teléfono del paciente a un valor de prueba admin",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:157"
+              "location": "features\\steps\\alta_edicion.steps.js:173"
             },
             "result": {
               "status": "passed",
-              "duration": 2594616399
+              "duration": 2558263500
             }
           },
           {
@@ -499,11 +499,11 @@
             "line": 38,
             "name": "debo ver el teléfono actualizado en la ficha",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:163"
+              "location": "features\\steps\\alta_edicion.steps.js:179"
             },
             "result": {
               "status": "passed",
-              "duration": 1197848699
+              "duration": 1126055899
             }
           },
           {
@@ -516,7 +516,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 58649099
+              "duration": 168105100
             }
           },
           {
@@ -524,7 +524,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 179352800
+              "duration": 147529299
             }
           }
         ],
@@ -560,7 +560,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 129899
+              "duration": 100899
             }
           },
           {
@@ -568,7 +568,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 80900
+              "duration": 31099
             }
           },
           {
@@ -581,7 +581,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1263427300
+              "duration": 1087776499
             }
           },
           {
@@ -594,7 +594,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 751333399
+              "duration": 713591300
             }
           },
           {
@@ -607,7 +607,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 909047599
+              "duration": 903111299
             }
           },
           {
@@ -616,11 +616,11 @@
             "line": 44,
             "name": "no debo ver el botón de registrar paciente o no opero el alta",
             "match": {
-              "location": "features\\steps\\alta_edicion.steps.js:275"
+              "location": "features\\steps\\alta_edicion.steps.js:294"
             },
             "result": {
               "status": "passed",
-              "duration": 27276699
+              "duration": 20145900
             }
           },
           {
@@ -633,7 +633,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 54057100
+              "duration": 155861599
             }
           },
           {
@@ -641,7 +641,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 148628799
+              "duration": 133389499
             }
           }
         ],
@@ -705,7 +705,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 205900
+              "duration": 217400
             }
           },
           {
@@ -718,7 +718,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1312610300
+              "duration": 1236213499
             }
           },
           {
@@ -731,7 +731,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 763009299
+              "duration": 692329299
             }
           },
           {
@@ -744,7 +744,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 909865799
+              "duration": 899137199
             }
           },
           {
@@ -757,7 +757,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 8211000
+              "duration": 6823600
             }
           },
           {
@@ -770,7 +770,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 77484700
+              "duration": 133130899
             }
           },
           {
@@ -778,7 +778,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 176025800
+              "duration": 111872400
             }
           }
         ],
@@ -810,7 +810,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 137599
+              "duration": 82900
             }
           },
           {
@@ -823,7 +823,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1686107700
+              "duration": 1159301699
             }
           },
           {
@@ -836,7 +836,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1087935299
+              "duration": 707153100
             }
           },
           {
@@ -849,7 +849,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1000330300
+              "duration": 912253199
             }
           },
           {
@@ -862,7 +862,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 8198500
+              "duration": 5946600
             }
           },
           {
@@ -875,7 +875,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 71026600
+              "duration": 166493500
             }
           },
           {
@@ -888,7 +888,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 926925599
+              "duration": 982163699
             }
           },
           {
@@ -901,7 +901,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 7834699
+              "duration": 6196499
             }
           },
           {
@@ -914,7 +914,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 74184500
+              "duration": 214078200
             }
           },
           {
@@ -922,7 +922,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 283593199
+              "duration": 213548499
             }
           }
         ],
@@ -954,7 +954,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 122199
+              "duration": 141900
             }
           },
           {
@@ -967,7 +967,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1678142400
+              "duration": 1293959700
             }
           },
           {
@@ -980,7 +980,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1238031399
+              "duration": 708809099
             }
           },
           {
@@ -993,7 +993,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1242469199
+              "duration": 1015110299
             }
           },
           {
@@ -1006,7 +1006,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 7803999
+              "duration": 6811399
             }
           },
           {
@@ -1019,7 +1019,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 66000399
+              "duration": 174414700
             }
           },
           {
@@ -1032,7 +1032,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1012788699
+              "duration": 989177599
             }
           },
           {
@@ -1045,7 +1045,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 7066699
+              "duration": 4501300
             }
           },
           {
@@ -1058,7 +1058,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 108272500
+              "duration": 159697700
             }
           },
           {
@@ -1066,7 +1066,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 184364000
+              "duration": 126774800
             }
           }
         ],
@@ -1098,7 +1098,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 110800
+              "duration": 84999
             }
           },
           {
@@ -1111,7 +1111,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1160521899
+              "duration": 885054199
             }
           },
           {
@@ -1124,7 +1124,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 723809799
+              "duration": 563345000
             }
           },
           {
@@ -1137,7 +1137,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 880050300
+              "duration": 868126799
             }
           },
           {
@@ -1150,7 +1150,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 51036399
+              "duration": 29326600
             }
           },
           {
@@ -1163,7 +1163,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 45385999
+              "duration": 101175400
             }
           },
           {
@@ -1171,7 +1171,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 118927900
+              "duration": 98726699
             }
           }
         ],
@@ -1203,7 +1203,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 85700
+              "duration": 125599
             }
           },
           {
@@ -1216,7 +1216,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1078394699
+              "duration": 1029799599
             }
           },
           {
@@ -1229,7 +1229,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 779783500
+              "duration": 659929100
             }
           },
           {
@@ -1242,7 +1242,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 12505199
+              "duration": 10038100
             }
           },
           {
@@ -1255,7 +1255,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1123862099
+              "duration": 1101868300
             }
           },
           {
@@ -1268,7 +1268,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 22782800
+              "duration": 18183100
             }
           },
           {
@@ -1281,7 +1281,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 278850200
+              "duration": 484934099
             }
           },
           {
@@ -1289,7 +1289,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 392226000
+              "duration": 283720000
             }
           }
         ],
