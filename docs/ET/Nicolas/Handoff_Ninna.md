@@ -1,7 +1,7 @@
 # Handoff Nicolás → Ninna
 
 **Ítem:** ET-00, ET-03, ET-04, ET-05, ET-06  
-**Fecha:** 2026-12-09  
+**Fecha:** 2026-12-15 (actualizado tras merge con `origin/dev`)  
 **Ambiente:** frontend `http://localhost:3334` · API `http://localhost:4445`  
 **Suite:** `qa/` (Gherkin + Cucumber + Selenium; evidencias UI con Playwright)
 
@@ -78,16 +78,9 @@ Fuente completa: [`Evidencias/ET-03/resultados_ET03.md`](../../../Evidencias/ET-
 
 ## 5. Propuestas breves (apartado 7)
 
-1. **H2:** implementar logout/refresh con lista negra o tokens de corta vida; invalidar servidor.  
-2. **H4:** quitar fallback de secreto; fallar el boot si falta `JWT_SECRET`.  
-3. **H7 / H13:** exigir rol admin (roles) y autenticación (tipo-examen).  
-4. **H8:** restringir POST auditoría a roles internos o solo escritura automática desde servicios.  
-5. **H9:** reemplazar DELETE físico por baja lógica + confirmación UI (ERS).  
-6. **H10:** alinear whitelist con formatos del ERS o documentar desviación.  
-7. **H11:** no exponer `express.static` de documentos; servir solo vía endpoint con auth y ownership.  
-8. **H1:** hash (bcrypt/argon2) + política de contraseñas (cruzar con Ari ET-10).  
-9. **ET-06 / NFR-SEG-1:** TLS terminado (reverse proxy) en despliegue; no HTTP claro con PHI.  
-10. **ET-05 / NFR-SEG-5:** mantener consultas parametrizadas; documentar re-test SQLMap con mayor level/risk en defensa si la sede lo pide.
+Tabla lista para pegar en ET-19 / apartado 7: [`ET-19-Propuestas.md`](./ET-19-Propuestas.md) (observación, requisito, cambio y retest por hallazgo).
+
+Resumen: H1, H2, H4, H7, H8, H9, H10, H11, H13, tráfico HTTP (ET-06) y mantenimiento de parametrización (ET-05). TLS y reposo en detalle: handoff de Skarlett ET-14, cruzado con `Evidencias/ET-06/hallazgo.txt` y carga HTTP de Ari.
 
 ---
 
