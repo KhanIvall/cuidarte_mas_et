@@ -169,17 +169,23 @@
       <p class="k">JMeter · 8-12-2026 · pausa de 300 ms</p>
       <article class="read now">
         <header>
-          <span class="chip ok">GET /pacientes</span>
-          <span class="t">52 ms</span>
+          <span class="chip ok">Escritura · 15-12</span>
+          <span class="t">0 %</span>
         </header>
-        <p class="note">Percentil 95 a 200 usuarios. El umbral del ERS es 300 ms.</p>
+        <figure class="shot has-eg" tabindex="0" role="button" data-eg="eg-jmeter" aria-label="Abrir dashboard de JMeter de la escritura a 200 usuarios">
+          <img src="assets/ev/jmeter-escritura-200.png" alt="Dashboard de JMeter de la escritura a 200 usuarios, el 15 de diciembre, con 100 % de respuestas correctas.">
+          <figcaption class="cap">p95 de 577 a 608 ms. La lectura de 52 ms está en el gráfico.</figcaption>
+        </figure>
       </article>
       <article class="read now">
         <header>
-          <span class="chip ok">Portada</span>
-          <span class="t">4 ms</span>
+          <span class="chip no">Slow 4G · 15-12</span>
+          <span class="t">5,3 s</span>
         </header>
-        <p class="note">En red local cumple. En Slow 4G emulado el contenido aparece a los 5,0–5,3 s.</p>
+        <figure class="shot has-eg" tabindex="0" role="button" data-eg="eg-lh" aria-label="Abrir informe de Lighthouse en Slow 4G">
+          <img src="assets/ev/lh-slow4g.png" alt="Lighthouse en Slow 4G: puntaje 65, First Contentful Paint y Largest Contentful Paint en 5,3 segundos.">
+          <figcaption class="cap">En red local la portada queda en 4 ms.</figcaption>
+        </figure>
       </article>
       <div class="callout par"><span class="mark" aria-hidden="true"></span><p><b>La corrida que vale es la segunda.</b> La primera, sin pausa, falló por puertos del propio JMeter, no por la API. Wireshark vio HTTP, sin TLS, y 0 retransmisiones.</p></div>
     </div>
@@ -231,9 +237,10 @@
     </article>
     <article class="read zap anim d4">
           <header><span class="k">Navegadores · 15-12</span><span class="chip par">Parcial</span></header>
-          <div class="shot termshot slim"><pre>Chrome 158, Chromium 160
-Firefox 162 y WebKit 27.2
-<span>390 px · sin una columna</span></pre></div>
+          <div class="shot pair">
+            <button type="button" data-eg="eg-compat" data-eg-i="4" aria-label="Abrir login de Firefox 162 a 390 px"><img src="assets/ev/firefox-390-login.png" alt="Login en Firefox 162 a 390 px. El formulario queda junto a la imagen y no pasa a una columna."></button>
+            <button type="button" data-eg="eg-compat" data-eg-i="5" aria-label="Abrir login de WebKit 27.2 a 390 px"><img src="assets/ev/webkit-390-login.png" alt="Login en WebKit 27.2 a 390 px. El formulario tampoco pasa a una columna."></button>
+          </div>
           <button type="button" class="eg-open light" data-eg="eg-compat">Ver capturas</button>
         </article>
   </div>

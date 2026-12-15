@@ -571,7 +571,8 @@ html.is-intro .slide,html.is-intro .slide *,html.is-intro .slide *::before{anima
 #lamina-5 .read.now,#lamina-6 .read.now{border-color:rgba(62,127,184,.35)}
 #lamina-5 .read.now .t,#lamina-6 .read.now .t{color:var(--blue);font-size:calc(30*var(--u));text-decoration:none}
 #lamina-5 .read .shot,#lamina-6 .read .shot{flex:1;border:0;border-radius:calc(8*var(--u));box-shadow:none;min-height:0}
-#lamina-5 .read .shot img{min-height:0;height:100%;object-fit:cover;object-position:center}
+#lamina-5 .read .shot{margin-top:calc(8*var(--u));overflow:hidden}
+#lamina-5 .read .shot img{min-height:0;height:100%;object-fit:cover;object-position:top center}
 #lamina-6 .cred{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:calc(12*var(--u));align-items:stretch}
 #lamina-6 .read{height:100%}
 #lamina-6 .chip .ico{width:13px;height:13px}
@@ -591,7 +592,10 @@ html.is-intro .slide,html.is-intro .slide *,html.is-intro .slide *::before{anima
 #lamina-6 .znums b.par{color:var(--par)}
 #lamina-6 .znums b.ok{color:var(--ok)}
 #lamina-6 .znums span{font-size:var(--fs-xs);color:var(--text-3)}
-#lamina-6 .termshot.slim{flex:0 0 auto;min-height:calc(42*var(--u));margin:0 calc(8*var(--u))}
+#lamina-6 .shot.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:1;min-height:0;margin:0 calc(8*var(--u));background:#fff}
+#lamina-6 .shot.pair button{padding:0;border:0;background:none;min-width:0;min-height:0;height:100%;cursor:pointer;border-radius:6px}
+#lamina-6 .shot.pair button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+#lamina-6 .shot.pair img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:center;border-radius:6px;pointer-events:none}
 #lamina-6 .callout{margin-top:calc(10*var(--u));flex-shrink:0}
 .groups{flex:1}
 .groups li{flex:1}
