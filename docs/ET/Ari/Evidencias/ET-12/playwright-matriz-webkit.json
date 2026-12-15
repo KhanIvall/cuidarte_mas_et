@@ -1,0 +1,29 @@
+[
+  {
+    "navegador": "webkit (Linux, contenedor Playwright)",
+    "version": "27.2",
+    "ancho": 1440,
+    "carga_login_ms": 919,
+    "overflow_horizontal": false,
+    "url_tras_login": "/home",
+    "ok": true
+  },
+  {
+    "navegador": "webkit (Linux, contenedor Playwright)",
+    "version": "27.2",
+    "ancho": 768,
+    "carga_login_ms": 956,
+    "overflow_horizontal": false,
+    "url_tras_login": "/home",
+    "ok": true
+  },
+  {
+    "navegador": "webkit (Linux, contenedor Playwright)",
+    "version": "27.2",
+    "ancho": 390,
+    "carga_login_ms": 854,
+    "overflow_horizontal": false,
+    "url_tras_login": "/home",
+    "ok": true
+  }
+]

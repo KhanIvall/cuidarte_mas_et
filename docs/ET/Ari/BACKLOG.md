@@ -13,12 +13,12 @@ El criterio de carga de esta ET sale del ERS v2.0: **200 usuarios concurrentes**
 
 ## Checklist
 
-- [x] ET-07 JMeter hasta 200 *(2026-12-08, segunda corrida con pausa de 300 ms)*
+- [x] ET-07 JMeter hasta 200 *(2026-12-08 lectura con pausa de 300 ms; 15-12-2026 escritura bajo carga y portada en red móvil emulada)*
 - [x] ET-08 Subida y descarga *(2026-12-08)*
-- [ ] ET-09 ZAP *(no ejecutado: el pull de la imagen falló por disco lleno)*
+- [x] ET-09 ZAP *(15-12-2026: 4 pasadas, anónimo, médico y paciente; el 08-12 el pull había fallado por disco lleno)*
 - [x] ET-10 Política de clave y almacenamiento *(2026-12-08; John no aplica, no hay hash)*
 - [x] ET-11 Fuerza bruta *(2026-12-08)*
-- [x] ET-12 CORS, cabeceras y compatibilidad *(2026-12-08; Firefox y Safari no instalados)*
+- [x] ET-12 CORS, cabeceras y compatibilidad *(2026-12-08 Chrome y Edge 158; 15-12-2026 Chromium 160, Firefox 162 y WebKit 27.2 con Playwright)*
 - [x] Wireshark durante el escalón de 200 *(2026-12-08; pcap borrado por tokens)*
 - [x] Handoff a Ninna
 
@@ -115,3 +115,13 @@ Tabla de umbrales, rutas de ZAP, John, headers y JMeter, y una frase de lectura 
 | 2 | ET-08 y ET-09 |
 | 3 | ET-07, Wireshark del escalón 200 y ET-11 |
 | 4 | Handoff |
+
+---
+
+## Cierre de pendientes (2026-12-15)
+
+- **ET-09 ZAP:** hecho. ZAP 2.17.0 (la imagen ya estaba descargada). 4 pasadas: frontend anónimo, API anónima, API con médico y API con paciente (token por replacer de Authorization, sin guardarlo). 0 altas; frontend 3 medias y 7 bajas; API 1 media y 3 bajas por pasada. Lectura ligada a NFR-SEG-5. Ver `Evidencias/ET-09/resultado.txt`.
+- **Escritura bajo carga (NFR-PERF-1):** hecho. Plan `Evidencias/ET-07/escritura/ET-07-escritura.jmx` con login, alta, edición, subida de PDF y bajas, 20 → 200 usuarios con pausa de 300 ms. A 200: 0 % de error, p95 577 a 618 ms. No cumple 300 ms para escritura (sí hasta 50 usuarios). La subida cumple los 10 s.
+- **Compatibilidad (NFR-COMPAT):** hecho con Playwright: Chromium 160, Firefox 162 y WebKit 27.2 (motor de Safari, en contenedor Linux), anchos 1440, 768 y 390, login y portada. Safari real no se puede en Windows.
+- **Red móvil (NFR-PERF-2):** hecho como emulación (Lighthouse móvil, Slow 4G): FCP/LCP 5,0 a 5,3 s. No cumple 2 s en red móvil emulada. Ver `Evidencias/ET-07/red-movil/resultado.txt`.
+- Handoff a Ninna actualizado con las cifras nuevas.

@@ -1,0 +1,36 @@
+﻿FASE 20
+login admin (setup)|n=20|avg_ms=14,8|p95_ms=28|err=0|err_pct=0|throughput_s=0,7|codigos_error=
+login|n=240|avg_ms=10,1|p95_ms=19|err=0|err_pct=0|throughput_s=8|codigos_error=
+alta examen (POST)|n=235|avg_ms=12,2|p95_ms=24|err=0|err_pct=0|throughput_s=7,8|codigos_error=
+edicion examen (PUT)|n=233|avg_ms=14,6|p95_ms=29|err=0|err_pct=0|throughput_s=7,8|codigos_error=
+subida documento|n=229|avg_ms=23,9|p95_ms=51|err=0|err_pct=0|throughput_s=7,6|codigos_error=
+baja documento (DELETE)|n=226|avg_ms=19|p95_ms=34|err=0|err_pct=0|throughput_s=7,5|codigos_error=
+baja examen (DELETE)|n=224|avg_ms=12,2|p95_ms=24|err=0|err_pct=0|throughput_s=7,5|codigos_error=
+
+FASE 50
+login admin (setup)|n=50|avg_ms=11,8|p95_ms=35|err=0|err_pct=0|throughput_s=1,7|codigos_error=
+login|n=593|avg_ms=14,1|p95_ms=32|err=0|err_pct=0|throughput_s=19,8|codigos_error=
+alta examen (POST)|n=586|avg_ms=15,5|p95_ms=34|err=0|err_pct=0|throughput_s=19,5|codigos_error=
+edicion examen (PUT)|n=578|avg_ms=15,6|p95_ms=35|err=0|err_pct=0|throughput_s=19,3|codigos_error=
+subida documento|n=570|avg_ms=22,4|p95_ms=43|err=0|err_pct=0|throughput_s=19|codigos_error=
+baja documento (DELETE)|n=560|avg_ms=19,3|p95_ms=37|err=0|err_pct=0|throughput_s=18,7|codigos_error=
+baja examen (DELETE)|n=553|avg_ms=14,8|p95_ms=35|err=0|err_pct=0|throughput_s=18,4|codigos_error=
+
+FASE 100
+login admin (setup)|n=100|avg_ms=48,4|p95_ms=258|err=0|err_pct=0|throughput_s=3,3|codigos_error=
+login|n=896|avg_ms=105,1|p95_ms=343|err=0|err_pct=0|throughput_s=29,9|codigos_error=
+alta examen (POST)|n=875|avg_ms=134,9|p95_ms=388|err=0|err_pct=0|throughput_s=29,2|codigos_error=
+edicion examen (PUT)|n=857|avg_ms=151,5|p95_ms=395|err=0|err_pct=0|throughput_s=28,6|codigos_error=
+subida documento|n=837|avg_ms=154,6|p95_ms=401|err=0|err_pct=0|throughput_s=27,9|codigos_error=
+baja documento (DELETE)|n=823|avg_ms=129,4|p95_ms=383|err=0|err_pct=0|throughput_s=27,4|codigos_error=
+baja examen (DELETE)|n=809|avg_ms=93,4|p95_ms=321|err=0|err_pct=0|throughput_s=27|codigos_error=
+
+FASE 200
+login admin (setup)|n=200|avg_ms=90,1|p95_ms=373|err=0|err_pct=0|throughput_s=6,7|codigos_error=
+login|n=1272|avg_ms=243,3|p95_ms=613|err=0|err_pct=0|throughput_s=42,4|codigos_error=
+alta examen (POST)|n=1223|avg_ms=335,5|p95_ms=597|err=0|err_pct=0|throughput_s=40,8|codigos_error=
+edicion examen (PUT)|n=1194|avg_ms=378,9|p95_ms=608|err=0|err_pct=0|throughput_s=39,8|codigos_error=
+subida documento|n=1156|avg_ms=404,7|p95_ms=618|err=0|err_pct=0|throughput_s=38,5|codigos_error=
+baja documento (DELETE)|n=1107|avg_ms=355,1|p95_ms=605|err=0|err_pct=0|throughput_s=36,9|codigos_error=
+baja examen (DELETE)|n=1087|avg_ms=222,8|p95_ms=577|err=0|err_pct=0|throughput_s=36,2|codigos_error=
+

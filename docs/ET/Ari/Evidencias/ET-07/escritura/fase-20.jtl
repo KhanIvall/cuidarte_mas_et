@@ -1,0 +1,1408 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797360038372,110,login admin (setup),200,OK,escritura 1-1,text,true,,580,233,1,1,http://localhost:4445/autenticacion/login,107,0,31
+1797360038814,8,login,200,OK,escritura 1-1,text,true,,584,235,2,2,http://localhost:4445/autenticacion/login,8,0,0
+1797360039020,12,login admin (setup),200,OK,escritura 1-2,text,true,,580,233,2,2,http://localhost:4445/autenticacion/login,11,0,2
+1797360039129,18,alta examen (POST),201,Created,escritura 1-1,text,true,,458,579,2,2,http://localhost:4445/examenes,18,0,0
+1797360039347,8,login,200,OK,escritura 1-2,text,true,,584,235,2,2,http://localhost:4445/autenticacion/login,8,0,0
+1797360039457,12,edicion examen (PUT),200,OK,escritura 1-1,text,true,,488,594,3,3,http://localhost:4445/examenes/4,12,0,0
+1797360039661,8,alta examen (POST),201,Created,escritura 1-2,text,true,,458,579,3,3,http://localhost:4445/examenes,8,0,0
+1797360039771,10,login admin (setup),200,OK,escritura 1-3,text,true,,580,233,3,3,http://localhost:4445/autenticacion/login,10,0,1
+1797360039770,42,subida documento,201,Created,escritura 1-1,text,true,,371,249144,3,3,http://localhost:4445/documentos,42,0,0
+1797360039973,12,edicion examen (PUT),200,OK,escritura 1-2,text,true,,488,594,3,3,http://localhost:4445/examenes/5,12,0,0
+1797360040097,9,login,200,OK,escritura 1-3,text,true,,584,235,3,3,http://localhost:4445/autenticacion/login,8,0,0
+1797360040127,29,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,537,3,3,http://localhost:4445/documentos/3,29,0,0
+1797360040286,22,subida documento,201,Created,escritura 1-2,text,true,,371,249149,4,4,http://localhost:4445/documentos,22,0,0
+1797360040407,10,alta examen (POST),201,Created,escritura 1-3,text,true,,458,579,4,4,http://localhost:4445/examenes,10,0,0
+1797360040458,10,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,535,4,4,http://localhost:4445/examenes/4,10,0,0
+1797360040516,11,login admin (setup),200,OK,escritura 1-4,text,true,,580,233,4,4,http://localhost:4445/autenticacion/login,11,0,1
+1797360040610,18,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,537,4,4,http://localhost:4445/documentos/4,18,0,0
+1797360040718,10,edicion examen (PUT),200,OK,escritura 1-3,text,true,,488,594,4,4,http://localhost:4445/examenes/6,10,0,0
+1797360040770,8,login,200,OK,escritura 1-1,text,true,,584,235,4,4,http://localhost:4445/autenticacion/login,8,0,0
+1797360040829,8,login,200,OK,escritura 1-4,text,true,,584,235,4,4,http://localhost:4445/autenticacion/login,8,0,0
+1797360040929,9,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,535,4,4,http://localhost:4445/examenes/5,9,0,0
+1797360041029,17,subida documento,201,Created,escritura 1-3,text,true,,371,249159,5,5,http://localhost:4445/documentos,17,0,0
+1797360041079,9,alta examen (POST),201,Created,escritura 1-1,text,true,,458,579,5,5,http://localhost:4445/examenes,9,0,0
+1797360041139,9,alta examen (POST),201,Created,escritura 1-4,text,true,,458,579,5,5,http://localhost:4445/examenes,9,0,0
+1797360041239,8,login,200,OK,escritura 1-2,text,true,,584,235,5,5,http://localhost:4445/autenticacion/login,8,0,0
+1797360041266,10,login admin (setup),200,OK,escritura 1-5,text,true,,580,233,5,5,http://localhost:4445/autenticacion/login,10,0,2
+1797360041347,14,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,537,5,5,http://localhost:4445/documentos/5,14,0,0
+1797360041389,8,edicion examen (PUT),200,OK,escritura 1-1,text,true,,488,594,5,5,http://localhost:4445/examenes/7,8,0,0
+1797360041450,9,edicion examen (PUT),200,OK,escritura 1-4,text,true,,488,594,5,5,http://localhost:4445/examenes/8,9,0,0
+1797360041549,8,alta examen (POST),201,Created,escritura 1-2,text,true,,458,579,5,5,http://localhost:4445/examenes,8,0,0
+1797360041577,7,login,200,OK,escritura 1-5,text,true,,584,235,5,5,http://localhost:4445/autenticacion/login,7,0,0
+1797360041663,9,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,535,5,5,http://localhost:4445/examenes/6,9,0,0
+1797360041698,15,subida documento,201,Created,escritura 1-1,text,true,,371,249154,6,6,http://localhost:4445/documentos,15,0,0
+1797360041760,14,subida documento,201,Created,escritura 1-4,text,true,,371,249154,6,6,http://localhost:4445/documentos,14,0,0
+1797360041859,8,edicion examen (PUT),200,OK,escritura 1-2,text,true,,488,594,6,6,http://localhost:4445/examenes/9,8,0,0
+1797360041885,8,alta examen (POST),201,Created,escritura 1-5,text,true,,459,579,6,6,http://localhost:4445/examenes,8,0,0
+1797360041973,8,login,200,OK,escritura 1-3,text,true,,584,235,6,6,http://localhost:4445/autenticacion/login,8,0,0
+1797360042023,15,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,537,6,6,http://localhost:4445/documentos/6,15,0,0
+1797360042024,28,login admin (setup),200,OK,escritura 1-6,text,true,,580,233,6,6,http://localhost:4445/autenticacion/login,28,0,1
+1797360042086,13,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,537,6,6,http://localhost:4445/documentos/7,13,0,0
+1797360042178,15,subida documento,201,Created,escritura 1-2,text,true,,371,249144,6,6,http://localhost:4445/documentos,15,0,0
+1797360042194,7,edicion examen (PUT),200,OK,escritura 1-5,text,true,,489,595,6,6,http://localhost:4445/examenes/10,7,0,0
+1797360042288,9,alta examen (POST),201,Created,escritura 1-3,text,true,,459,579,6,6,http://localhost:4445/examenes,9,0,0
+1797360042340,9,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,535,6,6,http://localhost:4445/examenes/7,9,0,0
+1797360042354,8,login,200,OK,escritura 1-6,text,true,,584,235,6,6,http://localhost:4445/autenticacion/login,8,0,0
+1797360042400,9,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,535,6,6,http://localhost:4445/examenes/8,9,0,0
+1797360042494,19,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,537,7,7,http://localhost:4445/documentos/8,19,0,0
+1797360042502,20,subida documento,201,Created,escritura 1-5,text,true,,371,249140,7,7,http://localhost:4445/documentos,20,0,0
+1797360042599,9,edicion examen (PUT),200,OK,escritura 1-3,text,true,,489,595,7,7,http://localhost:4445/examenes/11,9,0,0
+1797360042650,8,login,200,OK,escritura 1-1,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,8,0,0
+1797360042664,8,alta examen (POST),201,Created,escritura 1-6,text,true,,459,579,7,7,http://localhost:4445/examenes,8,0,0
+1797360042710,8,login,200,OK,escritura 1-4,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,8,0,0
+1797360042769,9,login admin (setup),200,OK,escritura 1-7,text,true,,580,233,7,7,http://localhost:4445/autenticacion/login,9,0,2
+1797360042815,17,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,535,7,7,http://localhost:4445/examenes/9,17,0,0
+1797360042830,12,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,537,7,7,http://localhost:4445/documentos/9,12,0,0
+1797360042910,14,subida documento,201,Created,escritura 1-3,text,true,,373,249175,7,7,http://localhost:4445/documentos,14,0,0
+1797360042970,8,alta examen (POST),201,Created,escritura 1-1,text,true,,459,579,7,7,http://localhost:4445/examenes,8,0,0
+1797360042985,8,edicion examen (PUT),200,OK,escritura 1-6,text,true,,489,595,7,7,http://localhost:4445/examenes/12,8,0,0
+1797360043032,8,alta examen (POST),201,Created,escritura 1-4,text,true,,459,579,7,7,http://localhost:4445/examenes,8,0,0
+1797360043094,7,login,200,OK,escritura 1-7,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,7,0,0
+1797360043140,7,login,200,OK,escritura 1-2,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,7,0,0
+1797360043155,8,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,536,7,7,http://localhost:4445/examenes/10,8,0,0
+1797360043233,12,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,538,8,8,http://localhost:4445/documentos/10,12,0,0
+1797360043294,8,edicion examen (PUT),200,OK,escritura 1-1,text,true,,489,595,8,8,http://localhost:4445/examenes/13,8,0,0
+1797360043309,16,subida documento,201,Created,escritura 1-6,text,true,,373,249155,8,8,http://localhost:4445/documentos,16,0,0
+1797360043341,8,edicion examen (PUT),200,OK,escritura 1-4,text,true,,489,595,8,8,http://localhost:4445/examenes/14,8,0,0
+1797360043402,9,alta examen (POST),201,Created,escritura 1-7,text,true,,459,579,8,8,http://localhost:4445/examenes,9,0,0
+1797360043449,8,alta examen (POST),201,Created,escritura 1-2,text,true,,459,579,8,8,http://localhost:4445/examenes,8,0,0
+1797360043464,7,login,200,OK,escritura 1-5,text,true,,584,235,8,8,http://localhost:4445/autenticacion/login,7,0,0
+1797360043515,8,login admin (setup),200,OK,escritura 1-8,text,true,,580,233,8,8,http://localhost:4445/autenticacion/login,8,0,1
+1797360043545,8,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,536,8,8,http://localhost:4445/examenes/11,8,0,0
+1797360043605,13,subida documento,201,Created,escritura 1-1,text,true,,373,249130,8,8,http://localhost:4445/documentos,13,0,0
+1797360043626,11,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,538,8,8,http://localhost:4445/documentos/11,11,0,0
+1797360043650,13,subida documento,201,Created,escritura 1-4,text,true,,373,249150,8,8,http://localhost:4445/documentos,13,0,0
+1797360043712,11,edicion examen (PUT),200,OK,escritura 1-7,text,true,,489,595,8,8,http://localhost:4445/examenes/15,11,0,0
+1797360043758,8,edicion examen (PUT),200,OK,escritura 1-2,text,true,,489,595,8,8,http://localhost:4445/examenes/16,8,0,0
+1797360043772,9,alta examen (POST),201,Created,escritura 1-5,text,true,,459,579,8,8,http://localhost:4445/examenes,9,0,0
+1797360043825,7,login,200,OK,escritura 1-8,text,true,,584,235,8,8,http://localhost:4445/autenticacion/login,7,0,0
+1797360043854,7,login,200,OK,escritura 1-3,text,true,,584,235,8,8,http://localhost:4445/autenticacion/login,7,0,0
+1797360043919,15,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,538,8,8,http://localhost:4445/documentos/12,15,0,0
+1797360043938,8,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,536,8,8,http://localhost:4445/examenes/12,8,0,0
+1797360043965,12,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,538,9,9,http://localhost:4445/documentos/13,12,0,0
+1797360044024,13,subida documento,201,Created,escritura 1-7,text,true,,373,249180,9,9,http://localhost:4445/documentos,13,0,0
+1797360044067,18,subida documento,201,Created,escritura 1-2,text,true,,373,249135,9,9,http://localhost:4445/documentos,18,0,0
+1797360044082,7,edicion examen (PUT),200,OK,escritura 1-5,text,true,,489,595,9,9,http://localhost:4445/examenes/17,7,0,0
+1797360044133,9,alta examen (POST),201,Created,escritura 1-8,text,true,,459,579,9,9,http://localhost:4445/examenes,9,0,0
+1797360044162,9,alta examen (POST),201,Created,escritura 1-3,text,true,,459,579,9,9,http://localhost:4445/examenes,9,0,0
+1797360044237,8,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,536,9,9,http://localhost:4445/examenes/13,8,0,0
+1797360044247,9,login,200,OK,escritura 1-6,text,true,,584,235,9,9,http://localhost:4445/autenticacion/login,9,0,0
+1797360044273,8,login admin (setup),200,OK,escritura 1-9,text,true,,580,233,9,9,http://localhost:4445/autenticacion/login,8,0,1
+1797360044288,8,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,536,9,9,http://localhost:4445/examenes/14,8,0,0
+1797360044339,13,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,538,9,9,http://localhost:4445/documentos/14,13,0,0
+1797360044388,13,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,538,9,9,http://localhost:4445/documentos/15,12,0,0
+1797360044390,17,subida documento,201,Created,escritura 1-5,text,true,,373,249150,9,9,http://localhost:4445/documentos,17,0,0
+1797360044444,8,edicion examen (PUT),200,OK,escritura 1-8,text,true,,489,595,9,9,http://localhost:4445/examenes/18,8,0,0
+1797360044472,8,edicion examen (PUT),200,OK,escritura 1-3,text,true,,489,595,9,9,http://localhost:4445/examenes/19,8,0,0
+1797360044546,9,login,200,OK,escritura 1-1,text,true,,584,235,9,9,http://localhost:4445/autenticacion/login,9,0,0
+1797360044558,7,alta examen (POST),201,Created,escritura 1-6,text,true,,459,579,9,9,http://localhost:4445/examenes,7,0,0
+1797360044582,7,login,200,OK,escritura 1-9,text,true,,584,235,9,9,http://localhost:4445/autenticacion/login,7,0,0
+1797360044597,7,login,200,OK,escritura 1-4,text,true,,584,235,9,9,http://localhost:4445/autenticacion/login,7,0,0
+1797360044653,7,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,536,9,9,http://localhost:4445/examenes/15,7,0,0
+1797360044701,8,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,536,9,9,http://localhost:4445/examenes/16,8,0,0
+1797360044708,12,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,538,10,10,http://localhost:4445/documentos/16,12,0,0
+1797360044752,13,subida documento,201,Created,escritura 1-8,text,true,,373,249140,10,10,http://localhost:4445/documentos,13,0,0
+1797360044781,15,subida documento,201,Created,escritura 1-3,text,true,,373,249165,10,10,http://localhost:4445/documentos,14,0,0
+1797360044857,9,alta examen (POST),201,Created,escritura 1-1,text,true,,459,579,10,10,http://localhost:4445/examenes,9,0,0
+1797360044866,8,edicion examen (PUT),200,OK,escritura 1-6,text,true,,489,595,10,10,http://localhost:4445/examenes/20,8,0,0
+1797360044890,8,alta examen (POST),201,Created,escritura 1-9,text,true,,459,579,10,10,http://localhost:4445/examenes,8,0,0
+1797360044905,7,alta examen (POST),201,Created,escritura 1-4,text,true,,459,579,10,10,http://localhost:4445/examenes,7,0,0
+1797360044961,7,login,200,OK,escritura 1-7,text,true,,584,235,10,10,http://localhost:4445/autenticacion/login,7,0,0
+1797360045011,7,login,200,OK,escritura 1-2,text,true,,584,235,10,10,http://localhost:4445/autenticacion/login,7,0,0
+1797360045016,8,login admin (setup),200,OK,escritura 1-10,text,true,,580,233,10,10,http://localhost:4445/autenticacion/login,8,0,1
+1797360045031,7,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,536,10,10,http://localhost:4445/examenes/17,7,0,0
+1797360045078,14,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,538,10,10,http://localhost:4445/documentos/17,14,0,0
+1797360045109,12,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,538,10,10,http://localhost:4445/documentos/18,12,0,0
+1797360045171,8,edicion examen (PUT),200,OK,escritura 1-1,text,true,,489,595,10,10,http://localhost:4445/examenes/21,8,0,0
+1797360045186,12,subida documento,201,Created,escritura 1-6,text,true,,373,249170,10,10,http://localhost:4445/documentos,12,0,0
+1797360045203,6,edicion examen (PUT),200,OK,escritura 1-9,text,true,,489,595,10,10,http://localhost:4445/examenes/22,6,0,0
+1797360045218,7,edicion examen (PUT),200,OK,escritura 1-4,text,true,,489,595,10,10,http://localhost:4445/examenes/23,7,0,0
+1797360045281,7,alta examen (POST),201,Created,escritura 1-7,text,true,,459,579,10,10,http://localhost:4445/examenes,7,0,0
+1797360045319,8,alta examen (POST),201,Created,escritura 1-2,text,true,,459,579,10,10,http://localhost:4445/examenes,8,0,0
+1797360045325,6,login,200,OK,escritura 1-10,text,true,,584,235,10,10,http://localhost:4445/autenticacion/login,6,0,0
+1797360045340,7,login,200,OK,escritura 1-5,text,true,,584,235,10,10,http://localhost:4445/autenticacion/login,7,0,0
+1797360045394,7,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,536,10,10,http://localhost:4445/examenes/18,7,0,0
+1797360045423,7,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,536,10,10,http://localhost:4445/examenes/19,7,0,0
+1797360045480,13,subida documento,201,Created,escritura 1-1,text,true,,373,249160,11,11,http://localhost:4445/documentos,13,0,0
+1797360045500,11,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,538,11,11,http://localhost:4445/documentos/19,11,0,0
+1797360045511,14,subida documento,201,Created,escritura 1-9,text,true,,373,249130,11,11,http://localhost:4445/documentos,14,0,0
+1797360045526,12,subida documento,201,Created,escritura 1-4,text,true,,373,249165,11,11,http://localhost:4445/documentos,12,0,0
+1797360045589,8,edicion examen (PUT),200,OK,escritura 1-7,text,true,,489,595,11,11,http://localhost:4445/examenes/24,8,0,0
+1797360045628,9,edicion examen (PUT),200,OK,escritura 1-2,text,true,,489,595,11,11,http://localhost:4445/examenes/25,9,0,0
+1797360045632,8,alta examen (POST),201,Created,escritura 1-10,text,true,,460,580,11,11,http://localhost:4445/examenes,8,0,0
+1797360045648,8,alta examen (POST),201,Created,escritura 1-5,text,true,,459,579,11,11,http://localhost:4445/examenes,8,0,0
+1797360045702,7,login,200,OK,escritura 1-8,text,true,,584,235,11,11,http://localhost:4445/autenticacion/login,7,0,0
+1797360045731,8,login,200,OK,escritura 1-3,text,true,,584,235,11,11,http://localhost:4445/autenticacion/login,8,0,0
+1797360045779,9,login admin (setup),200,OK,escritura 1-11,text,true,,580,233,11,11,http://localhost:4445/autenticacion/login,9,0,1
+1797360045794,12,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,538,11,11,http://localhost:4445/documentos/20,12,0,0
+1797360045825,8,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,536,11,11,http://localhost:4445/examenes/20,8,0,0
+1797360045840,15,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,538,11,11,http://localhost:4445/documentos/22,15,0,0
+1797360045840,16,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,538,11,11,http://localhost:4445/documentos/21,16,0,0
+1797360045902,12,subida documento,201,Created,escritura 1-7,text,true,,373,249140,11,11,http://localhost:4445/documentos,12,0,0
+1797360045949,15,edicion examen (PUT),200,OK,escritura 1-10,text,true,,490,596,11,11,http://localhost:4445/examenes/26,15,0,0
+1797360045949,16,subida documento,201,Created,escritura 1-2,text,true,,373,249175,11,11,http://localhost:4445/documentos,16,0,0
+1797360045964,14,edicion examen (PUT),200,OK,escritura 1-5,text,true,,489,595,11,11,http://localhost:4445/examenes/27,14,0,0
+1797360046010,8,alta examen (POST),201,Created,escritura 1-8,text,true,,459,579,11,11,http://localhost:4445/examenes,8,0,0
+1797360046040,8,alta examen (POST),201,Created,escritura 1-3,text,true,,459,579,11,11,http://localhost:4445/examenes,8,0,0
+1797360046102,8,login,200,OK,escritura 1-11,text,true,,584,235,11,11,http://localhost:4445/autenticacion/login,8,0,0
+1797360046117,8,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,536,11,11,http://localhost:4445/examenes/21,8,0,0
+1797360046148,8,login,200,OK,escritura 1-6,text,true,,584,235,11,11,http://localhost:4445/autenticacion/login,8,0,0
+1797360046164,8,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,536,11,11,http://localhost:4445/examenes/22,8,0,0
+1797360046164,8,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,536,11,11,http://localhost:4445/examenes/23,8,0,0
+1797360046226,12,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,538,12,12,http://localhost:4445/documentos/23,12,0,0
+1797360046272,17,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,538,12,12,http://localhost:4445/documentos/24,17,0,0
+1797360046272,17,subida documento,201,Created,escritura 1-10,text,true,,373,249130,12,12,http://localhost:4445/documentos,17,0,0
+1797360046288,12,subida documento,201,Created,escritura 1-5,text,true,,373,249150,12,12,http://localhost:4445/documentos,12,0,0
+1797360046320,8,edicion examen (PUT),200,OK,escritura 1-8,text,true,,489,595,12,12,http://localhost:4445/examenes/28,8,0,0
+1797360046349,8,edicion examen (PUT),200,OK,escritura 1-3,text,true,,489,595,12,12,http://localhost:4445/examenes/29,8,0,0
+1797360046410,8,alta examen (POST),201,Created,escritura 1-11,text,true,,460,580,12,12,http://localhost:4445/examenes,8,0,0
+1797360046426,6,login,200,OK,escritura 1-1,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,6,0,0
+1797360046457,7,alta examen (POST),201,Created,escritura 1-6,text,true,,459,579,12,12,http://localhost:4445/examenes,7,0,0
+1797360046472,6,login,200,OK,escritura 1-9,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,6,0,0
+1797360046473,6,login,200,OK,escritura 1-4,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,6,0,0
+1797360046515,9,login admin (setup),200,OK,escritura 1-12,text,true,,580,233,12,12,http://localhost:4445/autenticacion/login,9,0,2
+1797360046539,8,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,536,12,12,http://localhost:4445/examenes/24,8,0,0
+1797360046590,10,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,536,12,12,http://localhost:4445/examenes/25,10,0,0
+1797360046591,14,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,538,12,12,http://localhost:4445/documentos/25,14,0,0
+1797360046601,12,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,538,12,12,http://localhost:4445/documentos/26,12,0,0
+1797360046629,14,subida documento,201,Created,escritura 1-8,text,true,,373,249170,12,12,http://localhost:4445/documentos,14,0,0
+1797360046658,12,subida documento,201,Created,escritura 1-3,text,true,,373,249155,12,12,http://localhost:4445/documentos,12,0,0
+1797360046719,8,edicion examen (PUT),200,OK,escritura 1-11,text,true,,490,596,12,12,http://localhost:4445/examenes/30,8,0,0
+1797360046733,6,alta examen (POST),201,Created,escritura 1-1,text,true,,459,579,12,12,http://localhost:4445/examenes,6,0,0
+1797360046767,7,edicion examen (PUT),200,OK,escritura 1-6,text,true,,489,595,12,12,http://localhost:4445/examenes/31,7,0,0
+1797360046779,8,alta examen (POST),201,Created,escritura 1-9,text,true,,459,579,12,12,http://localhost:4445/examenes,8,0,0
+1797360046779,8,alta examen (POST),201,Created,escritura 1-4,text,true,,459,579,12,12,http://localhost:4445/examenes,8,0,0
+1797360046825,9,login,200,OK,escritura 1-12,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,9,0,0
+1797360046848,7,login,200,OK,escritura 1-7,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,7,0,0
+1797360046901,7,login,200,OK,escritura 1-2,text,true,,584,235,12,12,http://localhost:4445/autenticacion/login,7,0,0
+1797360046906,8,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,536,12,12,http://localhost:4445/examenes/26,8,0,0
+1797360046915,6,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,536,12,12,http://localhost:4445/examenes/27,6,0,0
+1797360046944,15,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,538,12,12,http://localhost:4445/documentos/27,15,0,0
+1797360046972,14,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,538,13,13,http://localhost:4445/documentos/28,13,0,0
+1797360047028,13,subida documento,201,Created,escritura 1-11,text,true,,373,249135,13,13,http://localhost:4445/documentos,13,0,0
+1797360047041,6,edicion examen (PUT),200,OK,escritura 1-1,text,true,,489,595,13,13,http://localhost:4445/examenes/32,6,0,0
+1797360047075,11,subida documento,201,Created,escritura 1-6,text,true,,373,249180,13,13,http://localhost:4445/documentos,11,0,0
+1797360047089,7,edicion examen (PUT),200,OK,escritura 1-9,text,true,,489,595,13,13,http://localhost:4445/examenes/33,7,0,0
+1797360047089,7,edicion examen (PUT),200,OK,escritura 1-4,text,true,,489,595,13,13,http://localhost:4445/examenes/34,7,0,0
+1797360047135,8,alta examen (POST),201,Created,escritura 1-12,text,true,,460,580,13,13,http://localhost:4445/examenes,8,0,0
+1797360047157,6,alta examen (POST),201,Created,escritura 1-7,text,true,,459,579,13,13,http://localhost:4445/examenes,6,0,0
+1797360047209,9,alta examen (POST),201,Created,escritura 1-2,text,true,,459,579,13,13,http://localhost:4445/examenes,9,0,0
+1797360047214,7,login,200,OK,escritura 1-10,text,true,,584,235,13,13,http://localhost:4445/autenticacion/login,7,0,0
+1797360047222,5,login,200,OK,escritura 1-5,text,true,,584,235,13,13,http://localhost:4445/autenticacion/login,5,0,0
+1797360047260,8,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,536,13,13,http://localhost:4445/examenes/28,8,0,0
+1797360047264,7,login admin (setup),200,OK,escritura 1-13,text,true,,580,233,13,13,http://localhost:4445/autenticacion/login,7,0,1
+1797360047294,7,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,536,13,13,http://localhost:4445/examenes/29,7,0,0
+1797360047355,22,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,538,13,13,http://localhost:4445/documentos/29,22,0,0
+1797360047355,23,subida documento,201,Created,escritura 1-1,text,true,,373,249165,13,13,http://localhost:4445/documentos,23,0,0
+1797360047402,18,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,538,13,13,http://localhost:4445/documentos/30,18,0,0
+1797360047402,24,subida documento,201,Created,escritura 1-9,text,true,,373,249135,13,13,http://localhost:4445/documentos,24,0,0
+1797360047402,44,subida documento,201,Created,escritura 1-4,text,true,,373,249135,13,13,http://localhost:4445/documentos,44,0,0
+1797360047448,10,edicion examen (PUT),200,OK,escritura 1-12,text,true,,490,596,13,13,http://localhost:4445/examenes/35,10,0,0
+1797360047479,9,edicion examen (PUT),200,OK,escritura 1-7,text,true,,489,595,13,13,http://localhost:4445/examenes/36,9,0,0
+1797360047525,8,edicion examen (PUT),200,OK,escritura 1-2,text,true,,489,595,13,13,http://localhost:4445/examenes/37,8,0,0
+1797360047522,12,alta examen (POST),201,Created,escritura 1-10,text,true,,460,580,13,13,http://localhost:4445/examenes,12,0,0
+1797360047540,9,alta examen (POST),201,Created,escritura 1-5,text,true,,459,579,13,13,http://localhost:4445/examenes,9,0,0
+1797360047572,8,login,200,OK,escritura 1-8,text,true,,584,235,13,13,http://localhost:4445/autenticacion/login,8,0,0
+1797360047587,8,login,200,OK,escritura 1-13,text,true,,584,235,13,13,http://localhost:4445/autenticacion/login,8,0,0
+1797360047617,7,login,200,OK,escritura 1-3,text,true,,584,235,13,13,http://localhost:4445/autenticacion/login,7,0,0
+1797360047678,11,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,536,13,13,http://localhost:4445/examenes/30,11,0,0
+1797360047678,16,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,538,13,13,http://localhost:4445/documentos/31,16,0,0
+1797360047726,7,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,536,14,14,http://localhost:4445/examenes/31,7,0,0
+1797360047741,14,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,538,14,14,http://localhost:4445/documentos/32,14,0,0
+1797360047756,27,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,538,14,14,http://localhost:4445/documentos/33,27,0,0
+1797360047772,19,subida documento,201,Created,escritura 1-12,text,true,,373,249155,14,14,http://localhost:4445/documentos,19,0,0
+1797360047803,16,subida documento,201,Created,escritura 1-7,text,true,,373,249165,14,14,http://localhost:4445/documentos,16,0,0
+1797360047834,13,subida documento,201,Created,escritura 1-2,text,true,,373,249170,14,14,http://localhost:4445/documentos,13,0,0
+1797360047849,9,edicion examen (PUT),200,OK,escritura 1-10,text,true,,490,596,14,14,http://localhost:4445/examenes/38,8,0,0
+1797360047864,8,edicion examen (PUT),200,OK,escritura 1-5,text,true,,489,595,14,14,http://localhost:4445/examenes/39,8,0,0
+1797360047895,8,alta examen (POST),201,Created,escritura 1-8,text,true,,459,579,14,14,http://localhost:4445/examenes,8,0,0
+1797360047910,17,alta examen (POST),201,Created,escritura 1-13,text,true,,460,580,14,14,http://localhost:4445/examenes,17,0,0
+1797360047925,10,alta examen (POST),201,Created,escritura 1-3,text,true,,459,579,14,14,http://localhost:4445/examenes,10,0,0
+1797360048003,10,login,200,OK,escritura 1-11,text,true,,584,235,14,14,http://localhost:4445/autenticacion/login,10,0,0
+1797360048003,11,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,536,14,14,http://localhost:4445/examenes/32,11,0,0
+1797360048034,7,login,200,OK,escritura 1-6,text,true,,584,235,14,14,http://localhost:4445/autenticacion/login,7,0,0
+1797360048035,7,login admin (setup),200,OK,escritura 1-14,text,true,,580,233,14,14,http://localhost:4445/autenticacion/login,7,0,1
+1797360048065,8,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,536,14,14,http://localhost:4445/examenes/33,8,0,0
+1797360048095,13,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,536,14,14,http://localhost:4445/examenes/34,13,0,0
+1797360048095,14,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,538,14,14,http://localhost:4445/documentos/34,14,0,0
+1797360048127,14,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,538,14,14,http://localhost:4445/documentos/35,14,0,0
+1797360048157,15,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,538,14,14,http://localhost:4445/documentos/36,14,0,0
+1797360048172,15,subida documento,201,Created,escritura 1-10,text,true,,373,249160,14,14,http://localhost:4445/documentos,15,0,0
+1797360048187,15,subida documento,201,Created,escritura 1-5,text,true,,373,249145,14,14,http://localhost:4445/documentos,15,0,0
+1797360048218,8,edicion examen (PUT),200,OK,escritura 1-8,text,true,,489,595,14,14,http://localhost:4445/examenes/40,8,0,0
+1797360048234,7,edicion examen (PUT),200,OK,escritura 1-13,text,true,,490,596,14,14,http://localhost:4445/examenes/41,7,0,0
+1797360048249,7,edicion examen (PUT),200,OK,escritura 1-3,text,true,,489,595,14,14,http://localhost:4445/examenes/42,7,0,0
+1797360048326,8,login,200,OK,escritura 1-1,text,true,,584,235,14,14,http://localhost:4445/autenticacion/login,8,0,0
+1797360048326,9,alta examen (POST),201,Created,escritura 1-11,text,true,,460,580,14,14,http://localhost:4445/examenes,9,0,0
+1797360048357,8,login,200,OK,escritura 1-14,text,true,,584,235,14,14,http://localhost:4445/autenticacion/login,8,0,0
+1797360048357,9,alta examen (POST),201,Created,escritura 1-6,text,true,,459,579,14,14,http://localhost:4445/examenes,9,0,0
+1797360048389,6,login,200,OK,escritura 1-9,text,true,,584,235,14,14,http://localhost:4445/autenticacion/login,6,0,0
+1797360048420,7,login,200,OK,escritura 1-4,text,true,,584,235,14,14,http://localhost:4445/autenticacion/login,7,0,0
+1797360048420,7,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,536,14,14,http://localhost:4445/examenes/35,7,0,0
+1797360048451,7,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,536,14,14,http://localhost:4445/examenes/36,7,0,0
+1797360048483,7,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,536,15,15,http://localhost:4445/examenes/37,7,0,0
+1797360048498,14,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,538,15,15,http://localhost:4445/documentos/37,14,0,0
+1797360048514,16,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,538,15,15,http://localhost:4445/documentos/38,15,0,0
+1797360048529,18,subida documento,201,Created,escritura 1-8,text,true,,373,249140,15,15,http://localhost:4445/documentos,18,0,0
+1797360048545,19,subida documento,201,Created,escritura 1-13,text,true,,373,249180,15,15,http://localhost:4445/documentos,19,0,0
+1797360048560,13,subida documento,201,Created,escritura 1-3,text,true,,373,249150,15,15,http://localhost:4445/documentos,13,0,0
+1797360048639,9,alta examen (POST),201,Created,escritura 1-1,text,true,,459,579,15,15,http://localhost:4445/examenes,9,0,0
+1797360048639,9,edicion examen (PUT),200,OK,escritura 1-11,text,true,,490,596,15,15,http://localhost:4445/examenes/43,9,0,0
+1797360048670,9,edicion examen (PUT),200,OK,escritura 1-6,text,true,,489,595,15,15,http://localhost:4445/examenes/44,9,0,0
+1797360048670,9,alta examen (POST),201,Created,escritura 1-14,text,true,,460,580,15,15,http://localhost:4445/examenes,9,0,0
+1797360048701,8,alta examen (POST),201,Created,escritura 1-9,text,true,,459,579,15,15,http://localhost:4445/examenes,8,0,0
+1797360048733,7,login,200,OK,escritura 1-12,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,7,0,0
+1797360048733,7,alta examen (POST),201,Created,escritura 1-4,text,true,,459,579,15,15,http://localhost:4445/examenes,7,0,0
+1797360048764,6,login,200,OK,escritura 1-7,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,6,0,0
+1797360048779,9,login admin (setup),200,OK,escritura 1-15,text,true,,580,233,15,15,http://localhost:4445/autenticacion/login,9,0,2
+1797360048794,7,login,200,OK,escritura 1-2,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,7,0,0
+1797360048825,10,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,536,15,15,http://localhost:4445/examenes/38,10,0,0
+1797360048840,9,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,536,15,15,http://localhost:4445/examenes/39,9,0,0
+1797360048856,14,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,538,15,15,http://localhost:4445/documentos/39,14,0,0
+1797360048871,15,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,538,15,15,http://localhost:4445/documentos/40,15,0,0
+1797360048886,13,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,538,15,15,http://localhost:4445/documentos/41,13,0,0
+1797360048963,13,edicion examen (PUT),200,OK,escritura 1-1,text,true,,489,595,15,15,http://localhost:4445/examenes/45,13,0,0
+1797360048963,27,subida documento,201,Created,escritura 1-11,text,true,,373,249175,15,15,http://localhost:4445/documentos,27,0,0
+1797360048994,14,edicion examen (PUT),200,OK,escritura 1-14,text,true,,490,596,15,15,http://localhost:4445/examenes/46,14,0,0
+1797360048994,17,subida documento,201,Created,escritura 1-6,text,true,,373,249175,15,15,http://localhost:4445/documentos,17,0,0
+1797360049024,8,edicion examen (PUT),200,OK,escritura 1-9,text,true,,489,595,15,15,http://localhost:4445/examenes/47,8,0,0
+1797360049055,9,edicion examen (PUT),200,OK,escritura 1-4,text,true,,489,595,15,15,http://localhost:4445/examenes/48,9,0,0
+1797360049055,10,alta examen (POST),201,Created,escritura 1-12,text,true,,460,580,15,15,http://localhost:4445/examenes,10,0,0
+1797360049086,7,alta examen (POST),201,Created,escritura 1-7,text,true,,459,579,15,15,http://localhost:4445/examenes,7,0,0
+1797360049101,7,login,200,OK,escritura 1-15,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,7,0,0
+1797360049116,8,alta examen (POST),201,Created,escritura 1-2,text,true,,459,579,15,15,http://localhost:4445/examenes,8,0,0
+1797360049148,8,login,200,OK,escritura 1-10,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,7,0,0
+1797360049163,8,login,200,OK,escritura 1-5,text,true,,584,235,15,15,http://localhost:4445/autenticacion/login,8,0,0
+1797360049179,7,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,536,15,15,http://localhost:4445/examenes/40,7,0,0
+1797360049194,9,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,536,15,15,http://localhost:4445/examenes/41,9,0,0
+1797360049210,6,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,536,15,15,http://localhost:4445/examenes/42,6,0,0
+1797360049287,14,subida documento,201,Created,escritura 1-1,text,true,,373,249145,16,16,http://localhost:4445/documentos,14,0,0
+1797360049302,10,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,538,16,16,http://localhost:4445/documentos/42,10,0,0
+1797360049318,11,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,538,16,16,http://localhost:4445/documentos/43,11,0,0
+1797360049318,13,subida documento,201,Created,escritura 1-14,text,true,,373,249180,16,16,http://localhost:4445/documentos,13,0,0
+1797360049333,11,subida documento,201,Created,escritura 1-9,text,true,,373,249150,16,16,http://localhost:4445/documentos,11,0,0
+1797360049366,9,edicion examen (PUT),200,OK,escritura 1-12,text,true,,490,596,16,16,http://localhost:4445/examenes/49,9,0,0
+1797360049365,21,subida documento,201,Created,escritura 1-4,text,true,,373,249145,16,16,http://localhost:4445/documentos,21,0,0
+1797360049394,8,edicion examen (PUT),200,OK,escritura 1-7,text,true,,489,595,16,16,http://localhost:4445/examenes/50,8,0,0
+1797360049408,9,alta examen (POST),201,Created,escritura 1-15,text,true,,460,580,16,16,http://localhost:4445/examenes,8,0,0
+1797360049426,8,edicion examen (PUT),200,OK,escritura 1-2,text,true,,489,595,16,16,http://localhost:4445/examenes/51,8,0,0
+1797360049456,8,alta examen (POST),201,Created,escritura 1-10,text,true,,460,580,16,16,http://localhost:4445/examenes,8,0,0
+1797360049472,8,alta examen (POST),201,Created,escritura 1-5,text,true,,459,579,16,16,http://localhost:4445/examenes,8,0,0
+1797360049488,7,login,200,OK,escritura 1-8,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,7,0,0
+1797360049504,8,login,200,OK,escritura 1-13,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,8,0,0
+1797360049517,8,login,200,OK,escritura 1-3,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,8,0,0
+1797360049527,9,login admin (setup),200,OK,escritura 1-16,text,true,,580,233,16,16,http://localhost:4445/autenticacion/login,9,0,1
+1797360049603,14,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,538,16,16,http://localhost:4445/documentos/44,14,0,0
+1797360049613,7,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,536,16,16,http://localhost:4445/examenes/43,7,0,0
+1797360049630,8,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,536,16,16,http://localhost:4445/examenes/44,8,0,0
+1797360049633,11,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,538,16,16,http://localhost:4445/documentos/45,11,0,0
+1797360049644,13,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,538,16,16,http://localhost:4445/documentos/46,13,0,0
+1797360049676,15,subida documento,201,Created,escritura 1-12,text,true,,373,249130,16,16,http://localhost:4445/documentos,15,0,0
+1797360049688,12,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,538,16,16,http://localhost:4445/documentos/47,12,0,0
+1797360049703,21,subida documento,201,Created,escritura 1-7,text,true,,373,249170,16,16,http://localhost:4445/documentos,21,0,0
+1797360049718,8,edicion examen (PUT),200,OK,escritura 1-15,text,true,,490,596,16,16,http://localhost:4445/examenes/52,8,0,0
+1797360049734,14,subida documento,201,Created,escritura 1-2,text,true,,373,249150,16,16,http://localhost:4445/documentos,14,0,0
+1797360049765,7,edicion examen (PUT),200,OK,escritura 1-10,text,true,,490,596,16,16,http://localhost:4445/examenes/53,7,0,0
+1797360049781,9,edicion examen (PUT),200,OK,escritura 1-5,text,true,,489,595,16,16,http://localhost:4445/examenes/54,9,0,0
+1797360049796,8,alta examen (POST),201,Created,escritura 1-8,text,true,,459,579,16,16,http://localhost:4445/examenes,8,0,0
+1797360049814,7,alta examen (POST),201,Created,escritura 1-13,text,true,,460,580,16,16,http://localhost:4445/examenes,7,0,0
+1797360049826,8,alta examen (POST),201,Created,escritura 1-3,text,true,,459,579,16,16,http://localhost:4445/examenes,8,0,0
+1797360049837,7,login,200,OK,escritura 1-16,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,7,0,0
+1797360049918,8,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,536,16,16,http://localhost:4445/examenes/45,8,0,0
+1797360049922,5,login,200,OK,escritura 1-11,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,5,0,0
+1797360049938,7,login,200,OK,escritura 1-6,text,true,,584,235,16,16,http://localhost:4445/autenticacion/login,7,0,0
+1797360049945,6,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,536,16,16,http://localhost:4445/examenes/46,6,0,0
+1797360049958,8,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,536,17,17,http://localhost:4445/examenes/47,8,0,0
+1797360049993,13,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,538,17,17,http://localhost:4445/documentos/48,13,0,0
+1797360050001,10,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,536,17,17,http://localhost:4445/examenes/48,10,0,0
+1797360050025,20,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,538,17,17,http://localhost:4445/documentos/49,20,0,0
+1797360050027,34,subida documento,201,Created,escritura 1-15,text,true,,373,249150,17,17,http://localhost:4445/documentos,34,0,0
+1797360050050,25,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,538,17,17,http://localhost:4445/documentos/50,25,0,0
+1797360050073,51,subida documento,201,Created,escritura 1-10,text,true,,373,249165,17,17,http://localhost:4445/documentos,51,0,0
+1797360050106,22,edicion examen (PUT),200,OK,escritura 1-8,text,true,,489,595,17,17,http://localhost:4445/examenes/55,22,0,0
+1797360050092,40,subida documento,201,Created,escritura 1-5,text,true,,373,249170,17,17,http://localhost:4445/documentos,40,0,0
+1797360050122,14,edicion examen (PUT),200,OK,escritura 1-13,text,true,,490,596,17,17,http://localhost:4445/examenes/56,14,0,0
+1797360050136,15,edicion examen (PUT),200,OK,escritura 1-3,text,true,,489,595,17,17,http://localhost:4445/examenes/57,15,0,0
+1797360050145,13,alta examen (POST),201,Created,escritura 1-16,text,true,,460,580,17,17,http://localhost:4445/examenes,13,0,0
+1797360050228,8,login,200,OK,escritura 1-1,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,8,0,0
+1797360050228,9,alta examen (POST),201,Created,escritura 1-11,text,true,,460,580,17,17,http://localhost:4445/examenes,9,0,0
+1797360050247,7,alta examen (POST),201,Created,escritura 1-6,text,true,,459,579,17,17,http://localhost:4445/examenes,7,0,0
+1797360050253,6,login,200,OK,escritura 1-14,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,6,0,0
+1797360050269,7,login,200,OK,escritura 1-9,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,7,0,0
+1797360050270,7,login admin (setup),200,OK,escritura 1-17,text,true,,580,233,17,17,http://localhost:4445/autenticacion/login,7,0,1
+1797360050315,9,login,200,OK,escritura 1-4,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,9,0,0
+1797360050315,9,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,536,17,17,http://localhost:4445/examenes/49,9,0,0
+1797360050346,9,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,536,17,17,http://localhost:4445/examenes/50,9,0,0
+1797360050362,15,baja documento (DELETE),200,OK,escritura 1-15,text,true,,283,538,17,17,http://localhost:4445/documentos/51,14,0,0
+1797360050376,10,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,536,17,17,http://localhost:4445/examenes/51,10,0,0
+1797360050426,26,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,538,17,17,http://localhost:4445/documentos/52,26,0,0
+1797360050430,37,subida documento,201,Created,escritura 1-8,text,true,,373,249170,17,17,http://localhost:4445/documentos,37,0,0
+1797360050433,38,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,538,17,17,http://localhost:4445/documentos/53,38,0,0
+1797360050459,30,edicion examen (PUT),200,OK,escritura 1-16,text,true,,490,596,17,17,http://localhost:4445/examenes/58,30,0,0
+1797360050452,39,subida documento,201,Created,escritura 1-3,text,true,,373,249150,17,17,http://localhost:4445/documentos,39,0,0
+1797360050437,73,subida documento,201,Created,escritura 1-13,text,true,,373,249170,17,17,http://localhost:4445/documentos,73,0,0
+1797360050538,8,edicion examen (PUT),200,OK,escritura 1-11,text,true,,490,596,17,17,http://localhost:4445/examenes/59,8,0,0
+1797360050537,9,alta examen (POST),201,Created,escritura 1-1,text,true,,459,579,17,17,http://localhost:4445/examenes,9,0,0
+1797360050555,9,edicion examen (PUT),200,OK,escritura 1-6,text,true,,489,595,17,17,http://localhost:4445/examenes/60,9,0,0
+1797360050559,8,alta examen (POST),201,Created,escritura 1-14,text,true,,460,580,17,17,http://localhost:4445/examenes,7,0,0
+1797360050578,8,login,200,OK,escritura 1-17,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,8,0,0
+1797360050577,9,alta examen (POST),201,Created,escritura 1-9,text,true,,459,579,17,17,http://localhost:4445/examenes,9,0,0
+1797360050625,10,login,200,OK,escritura 1-12,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,10,0,0
+1797360050625,10,alta examen (POST),201,Created,escritura 1-4,text,true,,459,579,17,17,http://localhost:4445/examenes,10,0,0
+1797360050655,10,login,200,OK,escritura 1-7,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,10,0,0
+1797360050678,11,baja examen (DELETE),200,OK,escritura 1-15,text,true,,283,536,17,17,http://localhost:4445/examenes/52,11,0,0
+1797360050687,8,login,200,OK,escritura 1-2,text,true,,584,235,17,17,http://localhost:4445/autenticacion/login,8,0,0
+1797360050754,10,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,536,18,18,http://localhost:4445/examenes/53,10,0,0
+1797360050768,17,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,538,18,18,http://localhost:4445/documentos/54,17,0,0
+1797360050772,16,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,536,18,18,http://localhost:4445/examenes/54,16,0,0
+1797360050790,19,subida documento,201,Created,escritura 1-16,text,true,,373,249175,18,18,http://localhost:4445/documentos,19,0,0
+1797360050792,19,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,538,18,18,http://localhost:4445/documentos/55,19,0,0
+1797360050811,16,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,538,18,18,http://localhost:4445/documentos/56,16,0,0
+1797360050847,11,edicion examen (PUT),200,OK,escritura 1-1,text,true,,489,595,18,18,http://localhost:4445/examenes/61,11,0,0
+1797360050847,20,subida documento,201,Created,escritura 1-11,text,true,,373,249130,18,18,http://localhost:4445/documentos,20,0,0
+1797360050867,17,edicion examen (PUT),200,OK,escritura 1-14,text,true,,490,596,18,18,http://localhost:4445/examenes/62,17,0,0
+1797360050865,19,subida documento,201,Created,escritura 1-6,text,true,,373,249170,18,18,http://localhost:4445/documentos,19,0,0
+1797360050887,18,alta examen (POST),201,Created,escritura 1-17,text,true,,460,580,18,18,http://localhost:4445/examenes,18,0,0
+1797360050888,18,edicion examen (PUT),200,OK,escritura 1-9,text,true,,489,595,18,18,http://localhost:4445/examenes/63,18,0,0
+1797360050936,13,alta examen (POST),201,Created,escritura 1-12,text,true,,460,580,18,18,http://localhost:4445/examenes,13,0,0
+1797360050936,13,edicion examen (PUT),200,OK,escritura 1-4,text,true,,489,595,18,18,http://localhost:4445/examenes/64,13,0,0
+1797360050966,8,alta examen (POST),201,Created,escritura 1-7,text,true,,459,579,18,18,http://localhost:4445/examenes,8,0,0
+1797360050991,7,login,200,OK,escritura 1-15,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,7,0,0
+1797360050997,8,alta examen (POST),201,Created,escritura 1-2,text,true,,459,579,18,18,http://localhost:4445/examenes,8,0,0
+1797360051014,9,login admin (setup),200,OK,escritura 1-18,text,true,,580,233,18,18,http://localhost:4445/autenticacion/login,9,0,1
+1797360051074,9,login,200,OK,escritura 1-10,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,9,0,0
+1797360051090,8,login,200,OK,escritura 1-5,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,8,0,0
+1797360051089,10,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,536,18,18,http://localhost:4445/examenes/55,10,0,0
+1797360051120,16,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,536,18,18,http://localhost:4445/examenes/57,16,0,0
+1797360051120,17,baja documento (DELETE),200,OK,escritura 1-16,text,true,,283,538,18,18,http://localhost:4445/documentos/57,17,0,0
+1797360051135,9,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,536,18,18,http://localhost:4445/examenes/56,9,0,0
+1797360051166,23,subida documento,201,Created,escritura 1-1,text,true,,373,249140,18,18,http://localhost:4445/documentos,23,0,0
+1797360051182,24,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,538,18,18,http://localhost:4445/documentos/58,24,0,0
+1797360051197,30,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,538,18,18,http://localhost:4445/documentos/59,30,0,0
+1797360051197,30,subida documento,201,Created,escritura 1-14,text,true,,373,249160,18,18,http://localhost:4445/documentos,30,0,0
+1797360051213,20,edicion examen (PUT),200,OK,escritura 1-17,text,true,,490,596,18,18,http://localhost:4445/examenes/65,20,0,0
+1797360051213,27,subida documento,201,Created,escritura 1-9,text,true,,373,249145,18,18,http://localhost:4445/documentos,27,0,0
+1797360051259,14,edicion examen (PUT),200,OK,escritura 1-12,text,true,,490,596,18,18,http://localhost:4445/examenes/66,14,0,0
+1797360051259,25,subida documento,201,Created,escritura 1-4,text,true,,373,249160,18,18,http://localhost:4445/documentos,25,0,0
+1797360051290,12,edicion examen (PUT),200,OK,escritura 1-7,text,true,,489,595,18,18,http://localhost:4445/examenes/67,12,0,0
+1797360051305,9,alta examen (POST),201,Created,escritura 1-15,text,true,,460,580,18,18,http://localhost:4445/examenes,9,0,0
+1797360051320,9,edicion examen (PUT),200,OK,escritura 1-2,text,true,,489,595,18,18,http://localhost:4445/examenes/68,9,0,0
+1797360051335,8,login,200,OK,escritura 1-18,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,8,0,0
+1797360051384,8,alta examen (POST),201,Created,escritura 1-10,text,true,,460,580,18,18,http://localhost:4445/examenes,8,0,0
+1797360051400,8,login,200,OK,escritura 1-8,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,8,0,0
+1797360051399,10,alta examen (POST),201,Created,escritura 1-5,text,true,,459,579,18,18,http://localhost:4445/examenes,10,0,0
+1797360051436,8,login,200,OK,escritura 1-3,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,8,0,0
+1797360051438,7,baja examen (DELETE),200,OK,escritura 1-16,text,true,,283,536,18,18,http://localhost:4445/examenes/58,7,0,0
+1797360051445,6,login,200,OK,escritura 1-13,text,true,,584,235,18,18,http://localhost:4445/autenticacion/login,6,0,0
+1797360051492,13,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,538,19,19,http://localhost:4445/documentos/60,13,0,0
+1797360051506,7,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,536,19,19,http://localhost:4445/examenes/59,7,0,0
+1797360051527,13,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,536,19,19,http://localhost:4445/examenes/60,13,0,0
+1797360051527,18,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,538,19,19,http://localhost:4445/documentos/61,18,0,0
+1797360051533,22,subida documento,201,Created,escritura 1-17,text,true,,373,249130,19,19,http://localhost:4445/documentos,22,0,0
+1797360051541,15,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,538,19,19,http://localhost:4445/documentos/62,15,0,0
+1797360051574,13,subida documento,201,Created,escritura 1-12,text,true,,373,249130,19,19,http://localhost:4445/documentos,13,0,0
+1797360051586,12,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,538,19,19,http://localhost:4445/documentos/63,12,0,0
+1797360051614,8,edicion examen (PUT),200,OK,escritura 1-15,text,true,,490,596,19,19,http://localhost:4445/examenes/69,8,0,0
+1797360051604,18,subida documento,201,Created,escritura 1-7,text,true,,373,249160,19,19,http://localhost:4445/documentos,18,0,0
+1797360051630,16,subida documento,201,Created,escritura 1-2,text,true,,373,249140,19,19,http://localhost:4445/documentos,16,0,0
+1797360051644,9,alta examen (POST),201,Created,escritura 1-18,text,true,,460,580,19,19,http://localhost:4445/examenes,9,0,0
+1797360051693,10,edicion examen (PUT),200,OK,escritura 1-10,text,true,,490,596,19,19,http://localhost:4445/examenes/70,10,0,0
+1797360051710,11,edicion examen (PUT),200,OK,escritura 1-5,text,true,,489,595,19,19,http://localhost:4445/examenes/71,11,0,0
+1797360051710,11,alta examen (POST),201,Created,escritura 1-8,text,true,,459,579,19,19,http://localhost:4445/examenes,11,0,0
+1797360051745,9,login,200,OK,escritura 1-16,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,9,0,0
+1797360051745,12,alta examen (POST),201,Created,escritura 1-3,text,true,,459,579,19,19,http://localhost:4445/examenes,12,0,0
+1797360051752,8,alta examen (POST),201,Created,escritura 1-13,text,true,,460,580,19,19,http://localhost:4445/examenes,8,0,0
+1797360051769,8,login admin (setup),200,OK,escritura 1-19,text,true,,580,233,19,19,http://localhost:4445/autenticacion/login,8,0,1
+1797360051813,7,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,536,19,19,http://localhost:4445/examenes/61,7,0,0
+1797360051828,8,login,200,OK,escritura 1-11,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,8,0,0
+1797360051844,8,login,200,OK,escritura 1-6,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,8,0,0
+1797360051859,15,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,536,19,19,http://localhost:4445/examenes/63,15,0,0
+1797360051859,15,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,536,19,19,http://localhost:4445/examenes/62,15,0,0
+1797360051859,16,baja documento (DELETE),200,OK,escritura 1-17,text,true,,283,538,19,19,http://localhost:4445/documentos/64,16,0,0
+1797360051890,15,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,538,19,19,http://localhost:4445/documentos/65,15,0,0
+1797360051905,8,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,536,19,19,http://localhost:4445/examenes/64,8,0,0
+1797360051936,15,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,538,19,19,http://localhost:4445/documentos/66,15,0,0
+1797360051936,17,subida documento,201,Created,escritura 1-15,text,true,,373,249130,19,19,http://localhost:4445/documentos,17,0,0
+1797360051951,20,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,538,19,19,http://localhost:4445/documentos/67,20,0,0
+1797360051967,7,edicion examen (PUT),200,OK,escritura 1-18,text,true,,490,596,19,19,http://localhost:4445/examenes/72,7,0,0
+1797360052014,13,subida documento,201,Created,escritura 1-10,text,true,,373,249130,19,19,http://localhost:4445/documentos,13,0,0
+1797360052030,10,edicion examen (PUT),200,OK,escritura 1-8,text,true,,489,595,19,19,http://localhost:4445/examenes/73,10,0,0
+1797360052030,13,subida documento,201,Created,escritura 1-5,text,true,,373,249150,19,19,http://localhost:4445/documentos,13,0,0
+1797360052060,9,alta examen (POST),201,Created,escritura 1-16,text,true,,460,580,19,19,http://localhost:4445/examenes,9,0,0
+1797360052060,10,edicion examen (PUT),200,OK,escritura 1-3,text,true,,489,595,19,19,http://localhost:4445/examenes/74,10,0,0
+1797360052075,8,edicion examen (PUT),200,OK,escritura 1-13,text,true,,490,596,19,19,http://localhost:4445/examenes/75,8,0,0
+1797360052090,7,login,200,OK,escritura 1-19,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,7,0,0
+1797360052121,8,login,200,OK,escritura 1-1,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,8,0,0
+1797360052137,7,alta examen (POST),201,Created,escritura 1-11,text,true,,460,580,19,19,http://localhost:4445/examenes,7,0,0
+1797360052167,7,alta examen (POST),201,Created,escritura 1-6,text,true,,459,579,19,19,http://localhost:4445/examenes,7,0,0
+1797360052182,7,login,200,OK,escritura 1-14,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,7,0,0
+1797360052182,8,login,200,OK,escritura 1-9,text,true,,584,235,19,19,http://localhost:4445/autenticacion/login,8,0,0
+1797360052182,8,baja examen (DELETE),200,OK,escritura 1-17,text,true,,283,536,19,19,http://localhost:4445/examenes/65,8,0,0
+1797360052212,7,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,536,20,20,http://localhost:4445/examenes/66,7,0,0
+1797360052227,7,login,200,OK,escritura 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360052258,11,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,536,20,20,http://localhost:4445/examenes/67,11,0,0
+1797360052258,12,baja documento (DELETE),200,OK,escritura 1-15,text,true,,283,538,20,20,http://localhost:4445/documentos/68,12,0,0
+1797360052273,6,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,536,20,20,http://localhost:4445/examenes/68,6,0,0
+1797360052287,12,subida documento,201,Created,escritura 1-18,text,true,,373,249135,20,20,http://localhost:4445/documentos,12,0,0
+1797360052334,20,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,538,20,20,http://localhost:4445/documentos/69,19,0,0
+1797360052343,28,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,538,20,20,http://localhost:4445/documentos/70,28,0,0
+1797360052340,32,subida documento,201,Created,escritura 1-8,text,true,,373,249135,20,20,http://localhost:4445/documentos,32,0,0
+1797360052371,12,edicion examen (PUT),200,OK,escritura 1-16,text,true,,490,596,20,20,http://localhost:4445/examenes/76,12,0,0
+1797360052371,21,subida documento,201,Created,escritura 1-3,text,true,,373,249145,20,20,http://localhost:4445/documentos,21,0,0
+1797360052383,19,subida documento,201,Created,escritura 1-13,text,true,,373,249180,20,20,http://localhost:4445/documentos,19,0,0
+1797360052398,9,alta examen (POST),201,Created,escritura 1-19,text,true,,460,580,20,20,http://localhost:4445/examenes,9,0,0
+1797360052432,8,alta examen (POST),201,Created,escritura 1-1,text,true,,459,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360052444,8,edicion examen (PUT),200,OK,escritura 1-11,text,true,,490,596,20,20,http://localhost:4445/examenes/77,8,0,0
+1797360052476,8,edicion examen (PUT),200,OK,escritura 1-6,text,true,,489,595,20,20,http://localhost:4445/examenes/78,8,0,0
+1797360052490,9,login,200,OK,escritura 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360052490,9,alta examen (POST),201,Created,escritura 1-9,text,true,,459,579,20,20,http://localhost:4445/examenes,9,0,0
+1797360052490,9,alta examen (POST),201,Created,escritura 1-14,text,true,,460,580,20,20,http://localhost:4445/examenes,9,0,0
+1797360052520,7,login,200,OK,escritura 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360052521,7,login admin (setup),200,OK,escritura 1-20,text,true,,580,233,20,20,http://localhost:4445/autenticacion/login,7,0,1
+1797360052535,8,alta examen (POST),201,Created,escritura 1-4,text,true,,459,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360052582,7,login,200,OK,escritura 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360052582,8,baja examen (DELETE),200,OK,escritura 1-15,text,true,,283,536,20,20,http://localhost:4445/examenes/69,8,0,0
+1797360052582,8,login,200,OK,escritura 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360052613,11,baja documento (DELETE),200,OK,escritura 1-18,text,true,,283,538,20,20,http://localhost:4445/documentos/71,11,0,0
+1797360052661,7,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,536,20,20,http://localhost:4445/examenes/70,7,0,0
+1797360052677,11,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,536,20,20,http://localhost:4445/examenes/71,11,0,0
+1797360052677,11,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,538,20,20,http://localhost:4445/documentos/72,11,0,0
+1797360052692,10,subida documento,201,Created,escritura 1-16,text,true,,373,249165,20,20,http://localhost:4445/documentos,10,0,0
+1797360052708,16,edicion examen (PUT),200,OK,escritura 1-19,text,true,,490,596,20,20,http://localhost:4445/examenes/79,16,0,0
+1797360052708,16,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,538,20,20,http://localhost:4445/documentos/74,16,0,0
+1797360052708,17,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,538,20,20,http://localhost:4445/documentos/73,17,0,0
+1797360052755,11,edicion examen (PUT),200,OK,escritura 1-1,text,true,,489,595,20,20,http://localhost:4445/examenes/80,11,0,0
+1797360052755,15,subida documento,201,Created,escritura 1-11,text,true,,373,249130,20,20,http://localhost:4445/documentos,15,0,0
+1797360052786,12,subida documento,201,Created,escritura 1-6,text,true,,373,249135,20,20,http://localhost:4445/documentos,12,0,0
+1797360052802,7,edicion examen (PUT),200,OK,escritura 1-9,text,true,,489,595,20,20,http://localhost:4445/examenes/82,7,0,0
+1797360052802,8,edicion examen (PUT),200,OK,escritura 1-14,text,true,,490,596,20,20,http://localhost:4445/examenes/81,8,0,0
+1797360052802,8,alta examen (POST),201,Created,escritura 1-17,text,true,,460,580,20,20,http://localhost:4445/examenes,8,0,0
+1797360052833,7,login,200,OK,escritura 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360052833,7,alta examen (POST),201,Created,escritura 1-12,text,true,,460,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360052848,7,edicion examen (PUT),200,OK,escritura 1-4,text,true,,489,595,20,20,http://localhost:4445/examenes/83,7,0,0
+1797360052894,8,alta examen (POST),201,Created,escritura 1-7,text,true,,459,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360052894,9,login,200,OK,escritura 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360052894,9,alta examen (POST),201,Created,escritura 1-2,text,true,,459,579,20,20,http://localhost:4445/examenes,9,0,0
+1797360052925,7,baja examen (DELETE),200,OK,escritura 1-18,text,true,,283,536,20,20,http://localhost:4445/examenes/72,7,0,0
+1797360052971,7,login,200,OK,escritura 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360053002,7,login,200,OK,escritura 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360053002,8,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,536,20,20,http://localhost:4445/examenes/73,7,0,0
+1797360053018,11,baja documento (DELETE),200,OK,escritura 1-16,text,true,,283,538,20,20,http://localhost:4445/documentos/75,11,0,0
+1797360053033,8,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,536,20,20,http://localhost:4445/examenes/75,8,0,0
+1797360053033,9,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,536,20,20,http://localhost:4445/examenes/74,9,0,0
+1797360053033,13,subida documento,201,Created,escritura 1-19,text,true,,373,249150,20,20,http://localhost:4445/documentos,12,0,0
+1797360053080,14,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,538,20,20,http://localhost:4445/documentos/76,14,0,0
+1797360053080,17,subida documento,201,Created,escritura 1-1,text,true,,373,249130,20,20,http://localhost:4445/documentos,17,0,0
+1797360053111,22,edicion examen (PUT),200,OK,escritura 1-17,text,true,,490,596,20,20,http://localhost:4445/examenes/84,22,0,0
+1797360053111,29,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,538,20,20,http://localhost:4445/documentos/77,29,0,0
+1797360053111,29,subida documento,201,Created,escritura 1-9,text,true,,373,249145,20,20,http://localhost:4445/documentos,29,0,0
+1797360053111,30,subida documento,201,Created,escritura 1-14,text,true,,373,249130,20,20,http://localhost:4445/documentos,30,0,0
+1797360053142,17,edicion examen (PUT),200,OK,escritura 1-12,text,true,,490,596,20,20,http://localhost:4445/examenes/85,17,0,0
+1797360053142,22,alta examen (POST),201,Created,escritura 1-20,text,true,,460,580,20,20,http://localhost:4445/examenes,22,0,0
+1797360053157,15,subida documento,201,Created,escritura 1-4,text,true,,373,249145,20,20,http://localhost:4445/documentos,15,0,0
+1797360053204,9,alta examen (POST),201,Created,escritura 1-15,text,true,,460,580,20,20,http://localhost:4445/examenes,9,0,0
+1797360053204,10,edicion examen (PUT),200,OK,escritura 1-7,text,true,,489,595,20,20,http://localhost:4445/examenes/86,10,0,0
+1797360053204,10,edicion examen (PUT),200,OK,escritura 1-2,text,true,,489,595,20,20,http://localhost:4445/examenes/87,10,0,0
+1797360053235,6,login,200,OK,escritura 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360053281,7,alta examen (POST),201,Created,escritura 1-10,text,true,,460,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360053312,7,login,200,OK,escritura 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360053312,8,alta examen (POST),201,Created,escritura 1-5,text,true,,459,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360053343,9,login,200,OK,escritura 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360053343,10,login,200,OK,escritura 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360053343,11,baja examen (DELETE),200,OK,escritura 1-16,text,true,,283,536,20,20,http://localhost:4445/examenes/76,11,0,0
+1797360053359,10,baja documento (DELETE),200,OK,escritura 1-19,text,true,,283,538,20,20,http://localhost:4445/documentos/78,10,0,0
+1797360053406,10,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,536,20,20,http://localhost:4445/examenes/77,10,0,0
+1797360053406,11,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,538,20,20,http://localhost:4445/documentos/79,11,0,0
+1797360053438,11,subida documento,201,Created,escritura 1-17,text,true,,373,249135,20,20,http://localhost:4445/documentos,11,0,0
+1797360053453,11,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,536,20,20,http://localhost:4445/examenes/78,11,0,0
+1797360053453,16,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,538,20,20,http://localhost:4445/documentos/80,16,0,0
+1797360053453,16,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,538,20,20,http://localhost:4445/documentos/81,16,0,0
+1797360053468,18,edicion examen (PUT),200,OK,escritura 1-20,text,true,,490,596,20,20,http://localhost:4445/examenes/88,18,0,0
+1797360053468,24,subida documento,201,Created,escritura 1-12,text,true,,373,249170,20,20,http://localhost:4445/documentos,24,0,0
+1797360053484,14,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,538,20,20,http://localhost:4445/documentos/82,14,0,0
+1797360053516,9,edicion examen (PUT),200,OK,escritura 1-15,text,true,,490,596,20,20,http://localhost:4445/examenes/89,9,0,0
+1797360053516,12,subida documento,201,Created,escritura 1-7,text,true,,373,249130,20,20,http://localhost:4445/documentos,12,0,0
+1797360053530,12,subida documento,201,Created,escritura 1-2,text,true,,373,249135,20,20,http://localhost:4445/documentos,12,0,0
+1797360053546,7,alta examen (POST),201,Created,escritura 1-18,text,true,,460,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360053593,8,edicion examen (PUT),200,OK,escritura 1-10,text,true,,490,596,20,20,http://localhost:4445/examenes/90,8,0,0
+1797360053624,9,alta examen (POST),201,Created,escritura 1-8,text,true,,459,579,20,20,http://localhost:4445/examenes,9,0,0
+1797360053624,9,edicion examen (PUT),200,OK,escritura 1-5,text,true,,489,595,20,20,http://localhost:4445/examenes/91,9,0,0
+1797360053655,9,login,200,OK,escritura 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360053655,9,alta examen (POST),201,Created,escritura 1-13,text,true,,460,580,20,20,http://localhost:4445/examenes,9,0,0
+1797360053655,10,alta examen (POST),201,Created,escritura 1-3,text,true,,459,579,20,20,http://localhost:4445/examenes,10,0,0
+1797360053671,6,baja examen (DELETE),200,OK,escritura 1-19,text,true,,283,536,20,20,http://localhost:4445/examenes/79,6,0,0
+1797360053718,10,login,200,OK,escritura 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360053718,12,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,536,20,20,http://localhost:4445/examenes/80,11,0,0
+1797360053764,11,baja documento (DELETE),200,OK,escritura 1-17,text,true,,283,538,20,20,http://localhost:4445/documentos/83,11,0,0
+1797360053779,9,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,536,20,20,http://localhost:4445/examenes/81,9,0,0
+1797360053779,9,login,200,OK,escritura 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360053779,11,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,536,20,20,http://localhost:4445/examenes/82,11,0,0
+1797360053795,19,subida documento,201,Created,escritura 1-20,text,true,,373,249145,20,20,http://localhost:4445/documentos,19,0,0
+1797360053795,21,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,538,20,20,http://localhost:4445/documentos/84,21,0,0
+1797360053810,27,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,536,20,20,http://localhost:4445/examenes/83,27,0,0
+1797360053840,25,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,538,20,20,http://localhost:4445/documentos/85,25,0,0
+1797360053856,16,edicion examen (PUT),200,OK,escritura 1-18,text,true,,490,596,20,20,http://localhost:4445/examenes/92,16,0,0
+1797360053856,27,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,538,20,20,http://localhost:4445/documentos/86,27,0,0
+1797360053840,44,subida documento,201,Created,escritura 1-15,text,true,,373,249170,20,20,http://localhost:4445/documentos,44,0,0
+1797360053902,23,subida documento,201,Created,escritura 1-10,text,true,,373,249160,20,20,http://localhost:4445/documentos,23,0,0
+1797360053947,10,edicion examen (PUT),200,OK,escritura 1-8,text,true,,489,595,20,20,http://localhost:4445/examenes/93,9,0,0
+1797360053947,16,subida documento,201,Created,escritura 1-5,text,true,,373,249135,20,20,http://localhost:4445/documentos,16,0,0
+1797360053979,11,login,200,OK,escritura 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1797360053979,13,edicion examen (PUT),200,OK,escritura 1-3,text,true,,489,595,20,20,http://localhost:4445/examenes/95,13,0,0
+1797360053979,14,edicion examen (PUT),200,OK,escritura 1-13,text,true,,490,596,20,20,http://localhost:4445/examenes/94,14,0,0
+1797360053979,15,alta examen (POST),201,Created,escritura 1-16,text,true,,460,580,20,20,http://localhost:4445/examenes,14,0,0
+1797360054042,12,login,200,OK,escritura 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360054042,13,alta examen (POST),201,Created,escritura 1-11,text,true,,460,580,20,20,http://localhost:4445/examenes,13,0,0
+1797360054088,9,baja examen (DELETE),200,OK,escritura 1-17,text,true,,283,536,20,20,http://localhost:4445/examenes/84,9,0,0
+1797360054089,8,login,200,OK,escritura 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360054103,8,login,200,OK,escritura 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360054103,9,alta examen (POST),201,Created,escritura 1-6,text,true,,459,579,20,20,http://localhost:4445/examenes,9,0,0
+1797360054118,15,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,536,20,20,http://localhost:4445/examenes/85,15,0,0
+1797360054118,18,baja documento (DELETE),200,OK,escritura 1-20,text,true,,283,538,20,20,http://localhost:4445/documentos/87,18,0,0
+1797360054149,7,login,200,OK,escritura 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360054180,10,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,536,20,20,http://localhost:4445/examenes/86,10,0,0
+1797360054180,13,subida documento,201,Created,escritura 1-18,text,true,,373,249135,20,20,http://localhost:4445/documentos,13,0,0
+1797360054195,9,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,536,20,20,http://localhost:4445/examenes/87,9,0,0
+1797360054195,14,baja documento (DELETE),200,OK,escritura 1-15,text,true,,283,538,20,20,http://localhost:4445/documentos/88,14,0,0
+1797360054226,13,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,538,20,20,http://localhost:4445/documentos/89,13,0,0
+1797360054257,13,subida documento,201,Created,escritura 1-8,text,true,,373,249140,20,20,http://localhost:4445/documentos,13,0,0
+1797360054272,15,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,538,20,20,http://localhost:4445/documentos/90,15,0,0
+1797360054303,26,edicion examen (PUT),200,OK,escritura 1-16,text,true,,490,596,20,20,http://localhost:4445/examenes/96,26,0,0
+1797360054303,25,alta examen (POST),201,Created,escritura 1-19,text,true,,460,580,20,20,http://localhost:4445/examenes,25,0,0
+1797360054303,27,subida documento,201,Created,escritura 1-13,text,true,,373,249160,20,20,http://localhost:4445/documentos,27,0,0
+1797360054303,29,subida documento,201,Created,escritura 1-3,text,true,,373,249150,20,20,http://localhost:4445/documentos,29,0,0
+1797360054365,7,edicion examen (PUT),200,OK,escritura 1-11,text,true,,490,596,20,20,http://localhost:4445/examenes/97,7,0,0
+1797360054365,8,alta examen (POST),201,Created,escritura 1-1,text,true,,460,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360054412,7,login,200,OK,escritura 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360054412,8,alta examen (POST),201,Created,escritura 1-14,text,true,,461,580,20,20,http://localhost:4445/examenes,8,0,0
+1797360054427,9,edicion examen (PUT),200,OK,escritura 1-6,text,true,,489,595,20,20,http://localhost:4445/examenes/98,9,0,0
+1797360054427,10,alta examen (POST),201,Created,escritura 1-9,text,true,,460,579,20,20,http://localhost:4445/examenes,10,0,0
+1797360054442,7,login,200,OK,escritura 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360054442,8,baja examen (DELETE),200,OK,escritura 1-20,text,true,,283,536,20,20,http://localhost:4445/examenes/88,8,0,0
+1797360054458,7,alta examen (POST),201,Created,escritura 1-4,text,true,,460,579,20,20,http://localhost:4445/examenes,7,0,0
+1797360054504,8,login,200,OK,escritura 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360054504,12,baja documento (DELETE),200,OK,escritura 1-18,text,true,,283,538,20,20,http://localhost:4445/documentos/91,12,0,0
+1797360054519,6,login,200,OK,escritura 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360054519,9,baja examen (DELETE),200,OK,escritura 1-15,text,true,,283,536,20,20,http://localhost:4445/examenes/89,9,0,0
+1797360054550,7,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,536,20,20,http://localhost:4445/examenes/90,7,0,0
+1797360054581,10,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,538,20,20,http://localhost:4445/documentos/92,10,0,0
+1797360054596,7,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,536,20,20,http://localhost:4445/examenes/91,7,0,0
+1797360054643,18,edicion examen (PUT),200,OK,escritura 1-19,text,true,,490,596,20,20,http://localhost:4445/examenes/99,18,0,0
+1797360054643,18,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,538,20,20,http://localhost:4445/documentos/94,18,0,0
+1797360054643,19,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,538,20,20,http://localhost:4445/documentos/93,19,0,0
+1797360054643,19,subida documento,201,Created,escritura 1-16,text,true,,373,249180,20,20,http://localhost:4445/documentos,19,0,0
+1797360054674,11,edicion examen (PUT),200,OK,escritura 1-1,text,true,,490,596,20,20,http://localhost:4445/examenes/100,11,0,0
+1797360054674,17,subida documento,201,Created,escritura 1-11,text,true,,373,249130,20,20,http://localhost:4445/documentos,17,0,0
+1797360054720,9,edicion examen (PUT),200,OK,escritura 1-14,text,true,,491,597,20,20,http://localhost:4445/examenes/101,9,0,0
+1797360054720,9,alta examen (POST),201,Created,escritura 1-17,text,true,,461,580,20,20,http://localhost:4445/examenes,9,0,0
+1797360054752,11,edicion examen (PUT),200,OK,escritura 1-9,text,true,,490,596,20,20,http://localhost:4445/examenes/102,11,0,0
+1797360054752,12,login,200,OK,escritura 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360054752,12,alta examen (POST),201,Created,escritura 1-12,text,true,,461,580,20,20,http://localhost:4445/examenes,12,0,0
+1797360054752,14,subida documento,201,Created,escritura 1-6,text,true,,373,249140,20,20,http://localhost:4445/documentos,14,0,0
+1797360054766,6,edicion examen (PUT),200,OK,escritura 1-4,text,true,,490,596,20,20,http://localhost:4445/examenes/103,6,0,0
+1797360054828,9,alta examen (POST),201,Created,escritura 1-7,text,true,,460,579,20,20,http://localhost:4445/examenes,9,0,0
+1797360054828,10,baja examen (DELETE),200,OK,escritura 1-18,text,true,,283,536,20,20,http://localhost:4445/examenes/92,10,0,0
+1797360054828,10,alta examen (POST),201,Created,escritura 1-2,text,true,,460,579,20,20,http://localhost:4445/examenes,10,0,0
+1797360054842,6,login,200,OK,escritura 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360054858,5,login,200,OK,escritura 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,5,0,0
+1797360054904,7,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,536,20,20,http://localhost:4445/examenes/93,7,0,0
+1797360054904,7,login,200,OK,escritura 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360054966,14,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,536,20,20,http://localhost:4445/examenes/94,14,0,0
+1797360054966,15,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,536,20,20,http://localhost:4445/examenes/95,15,0,0
+1797360054966,20,baja documento (DELETE),200,OK,escritura 1-16,text,true,,283,538,20,20,http://localhost:4445/documentos/95,20,0,0
+1797360054966,20,subida documento,201,Created,escritura 1-19,text,true,,373,249140,20,20,http://localhost:4445/documentos,20,0,0
+1797360054997,17,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,538,20,20,http://localhost:4445/documentos/96,17,0,0
+1797360054997,17,subida documento,201,Created,escritura 1-1,text,true,,373,249176,20,20,http://localhost:4445/documentos,17,0,0
+1797360055043,10,edicion examen (PUT),200,OK,escritura 1-17,text,true,,491,597,20,20,http://localhost:4445/examenes/104,9,0,0
+1797360055043,13,subida documento,201,Created,escritura 1-14,text,true,,374,249166,20,20,http://localhost:4445/documentos,13,0,0
+1797360055074,26,edicion examen (PUT),200,OK,escritura 1-12,text,true,,491,597,20,20,http://localhost:4445/examenes/105,26,0,0
+1797360055074,26,alta examen (POST),201,Created,escritura 1-20,text,true,,461,580,20,20,http://localhost:4445/examenes,26,0,0
+1797360055074,27,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,538,20,20,http://localhost:4445/documentos/97,27,0,0
+1797360055074,34,subida documento,201,Created,escritura 1-4,text,true,,374,249131,20,20,http://localhost:4445/documentos,34,0,0
+1797360055074,56,subida documento,201,Created,escritura 1-9,text,true,,374,249161,20,20,http://localhost:4445/documentos,56,0,0
+1797360055151,9,edicion examen (PUT),200,OK,escritura 1-7,text,true,,490,596,20,20,http://localhost:4445/examenes/106,9,0,0
+1797360055151,9,login,200,OK,escritura 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360055151,10,edicion examen (PUT),200,OK,escritura 1-2,text,true,,490,596,20,20,http://localhost:4445/examenes/107,10,0,0
+1797360055151,10,alta examen (POST),201,Created,escritura 1-15,text,true,,461,580,20,20,http://localhost:4445/examenes,10,0,0
+1797360055166,7,alta examen (POST),201,Created,escritura 1-10,text,true,,461,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360055213,8,login,200,OK,escritura 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360055213,10,alta examen (POST),201,Created,escritura 1-5,text,true,,460,579,20,20,http://localhost:4445/examenes,10,0,0
+1797360055291,13,baja examen (DELETE),200,OK,escritura 1-16,text,true,,283,536,20,20,http://localhost:4445/examenes/96,13,0,0
+1797360055291,13,login,200,OK,escritura 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1797360055291,14,login,200,OK,escritura 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1797360055291,14,baja documento (DELETE),200,OK,escritura 1-19,text,true,,283,538,20,20,http://localhost:4445/documentos/98,14,0,0
+1797360055322,12,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,536,20,20,http://localhost:4445/examenes/97,12,0,0
+1797360055322,12,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,538,20,20,http://localhost:4445/documentos/99,12,0,0
+1797360055353,12,subida documento,201,Created,escritura 1-17,text,true,,374,249181,20,20,http://localhost:4445/documentos,12,0,0
+1797360055369,16,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,539,20,20,http://localhost:4445/documentos/100,16,0,0
+1797360055401,7,edicion examen (PUT),200,OK,escritura 1-20,text,true,,491,597,20,20,http://localhost:4445/examenes/108,7,0,0
+1797360055401,12,subida documento,201,Created,escritura 1-12,text,true,,374,249151,20,20,http://localhost:4445/documentos,12,0,0
+1797360055416,9,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,536,20,20,http://localhost:4445/examenes/98,9,0,0
+1797360055416,10,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,539,20,20,http://localhost:4445/documentos/101,10,0,0
+1797360055431,11,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,539,20,20,http://localhost:4445/documentos/102,11,0,0
+1797360055462,11,edicion examen (PUT),200,OK,escritura 1-15,text,true,,491,597,20,20,http://localhost:4445/examenes/109,11,0,0
+1797360055462,11,alta examen (POST),201,Created,escritura 1-18,text,true,,461,580,20,20,http://localhost:4445/examenes,11,0,0
+1797360055462,16,subida documento,201,Created,escritura 1-2,text,true,,374,249141,20,20,http://localhost:4445/documentos,16,0,0
+1797360055462,18,subida documento,201,Created,escritura 1-7,text,true,,374,249136,20,20,http://localhost:4445/documentos,18,0,0
+1797360055477,6,edicion examen (PUT),200,OK,escritura 1-10,text,true,,491,597,20,20,http://localhost:4445/examenes/110,6,0,0
+1797360055524,7,alta examen (POST),201,Created,escritura 1-8,text,true,,460,579,20,20,http://localhost:4445/examenes,7,0,0
+1797360055524,8,edicion examen (PUT),200,OK,escritura 1-5,text,true,,490,596,20,20,http://localhost:4445/examenes/111,8,0,0
+1797360055617,9,login,200,OK,escritura 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360055617,10,baja examen (DELETE),200,OK,escritura 1-19,text,true,,283,536,20,20,http://localhost:4445/examenes/99,10,0,0
+1797360055617,10,alta examen (POST),201,Created,escritura 1-13,text,true,,461,580,20,20,http://localhost:4445/examenes,10,0,0
+1797360055617,11,alta examen (POST),201,Created,escritura 1-3,text,true,,460,579,20,20,http://localhost:4445/examenes,11,0,0
+1797360055647,7,login,200,OK,escritura 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360055647,7,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,537,20,20,http://localhost:4445/examenes/100,7,0,0
+1797360055679,12,baja documento (DELETE),200,OK,escritura 1-17,text,true,,283,539,20,20,http://localhost:4445/documentos/103,12,0,0
+1797360055693,13,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,537,20,20,http://localhost:4445/examenes/101,13,0,0
+1797360055709,12,subida documento,201,Created,escritura 1-20,text,true,,374,249176,20,20,http://localhost:4445/documentos,12,0,0
+1797360055724,10,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,539,20,20,http://localhost:4445/documentos/104,10,0,0
+1797360055739,7,login,200,OK,escritura 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360055739,8,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,537,20,20,http://localhost:4445/examenes/103,8,0,0
+1797360055755,5,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,537,20,20,http://localhost:4445/examenes/102,5,0,0
+1797360055785,21,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,539,20,20,http://localhost:4445/documentos/106,21,0,0
+1797360055785,22,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,539,20,20,http://localhost:4445/documentos/105,22,0,0
+1797360055785,23,edicion examen (PUT),200,OK,escritura 1-18,text,true,,491,597,20,20,http://localhost:4445/examenes/112,23,0,0
+1797360055785,25,subida documento,201,Created,escritura 1-10,text,true,,374,249151,20,20,http://localhost:4445/documentos,25,0,0
+1797360055785,25,subida documento,201,Created,escritura 1-15,text,true,,374,249156,20,20,http://localhost:4445/documentos,25,0,0
+1797360055833,7,edicion examen (PUT),200,OK,escritura 1-8,text,true,,490,596,20,20,http://localhost:4445/examenes/113,7,0,0
+1797360055847,11,subida documento,201,Created,escritura 1-5,text,true,,374,249166,20,20,http://localhost:4445/documentos,11,0,0
+1797360055941,10,login,200,OK,escritura 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360055941,11,alta examen (POST),201,Created,escritura 1-16,text,true,,461,580,20,20,http://localhost:4445/examenes,11,0,0
+1797360055941,11,edicion examen (PUT),200,OK,escritura 1-13,text,true,,491,597,20,20,http://localhost:4445/examenes/114,11,0,0
+1797360055941,11,edicion examen (PUT),200,OK,escritura 1-3,text,true,,490,596,20,20,http://localhost:4445/examenes/115,11,0,0
+1797360055957,6,login,200,OK,escritura 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360055957,7,alta examen (POST),201,Created,escritura 1-11,text,true,,461,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360056004,7,baja examen (DELETE),200,OK,escritura 1-17,text,true,,283,537,20,20,http://localhost:4445/examenes/104,7,0,0
+1797360056018,6,login,200,OK,escritura 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360056034,11,baja documento (DELETE),200,OK,escritura 1-20,text,true,,283,539,20,20,http://localhost:4445/documentos/107,11,0,0
+1797360056049,8,login,200,OK,escritura 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360056049,9,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,537,20,20,http://localhost:4445/examenes/105,9,0,0
+1797360056049,9,alta examen (POST),201,Created,escritura 1-6,text,true,,460,579,20,20,http://localhost:4445/examenes,9,0,0
+1797360056064,6,login,200,OK,escritura 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360056111,20,baja documento (DELETE),200,OK,escritura 1-15,text,true,,283,539,20,20,http://localhost:4445/documentos/109,20,0,0
+1797360056111,20,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,537,20,20,http://localhost:4445/examenes/106,20,0,0
+1797360056111,20,subida documento,201,Created,escritura 1-18,text,true,,374,249161,20,20,http://localhost:4445/documentos,20,0,0
+1797360056111,20,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,537,20,20,http://localhost:4445/examenes/107,20,0,0
+1797360056111,21,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,539,20,20,http://localhost:4445/documentos/108,21,0,0
+1797360056142,11,subida documento,201,Created,escritura 1-8,text,true,,374,249136,20,20,http://localhost:4445/documentos,11,0,0
+1797360056173,10,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,539,20,20,http://localhost:4445/documentos/110,10,0,0
+1797360056265,19,edicion examen (PUT),200,OK,escritura 1-16,text,true,,491,597,20,20,http://localhost:4445/examenes/116,19,0,0
+1797360056266,19,edicion examen (PUT),200,OK,escritura 1-11,text,true,,491,597,20,20,http://localhost:4445/examenes/117,19,0,0
+1797360056265,20,alta examen (POST),201,Created,escritura 1-19,text,true,,461,580,20,20,http://localhost:4445/examenes,20,0,0
+1797360056265,20,alta examen (POST),201,Created,escritura 1-1,text,true,,460,579,20,20,http://localhost:4445/examenes,20,0,0
+1797360056265,21,subida documento,201,Created,escritura 1-13,text,true,,374,249136,20,20,http://localhost:4445/documentos,21,0,0
+1797360056266,41,subida documento,201,Created,escritura 1-3,text,true,,374,249131,20,20,http://localhost:4445/documentos,41,0,0
+1797360056326,6,login,200,OK,escritura 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360056326,7,alta examen (POST),201,Created,escritura 1-14,text,true,,461,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360056357,8,baja examen (DELETE),200,OK,escritura 1-20,text,true,,283,537,20,20,http://localhost:4445/examenes/108,8,0,0
+1797360056359,6,alta examen (POST),201,Created,escritura 1-4,text,true,,460,579,20,20,http://localhost:4445/examenes,6,0,0
+1797360056373,8,edicion examen (PUT),200,OK,escritura 1-6,text,true,,490,596,20,20,http://localhost:4445/examenes/118,8,0,0
+1797360056373,8,login,200,OK,escritura 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360056373,8,alta examen (POST),201,Created,escritura 1-9,text,true,,460,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360056435,9,login,200,OK,escritura 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360056435,13,baja examen (DELETE),200,OK,escritura 1-15,text,true,,283,537,20,20,http://localhost:4445/examenes/109,13,0,0
+1797360056435,13,login,200,OK,escritura 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1797360056435,14,baja documento (DELETE),200,OK,escritura 1-18,text,true,,283,539,20,20,http://localhost:4445/documentos/111,14,0,0
+1797360056435,15,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,537,20,20,http://localhost:4445/examenes/110,15,0,0
+1797360056465,11,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,539,20,20,http://localhost:4445/documentos/112,11,0,0
+1797360056496,6,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,537,20,20,http://localhost:4445/examenes/111,6,0,0
+1797360056590,18,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,539,20,20,http://localhost:4445/documentos/113,18,0,0
+1797360056590,20,edicion examen (PUT),200,OK,escritura 1-19,text,true,,491,597,20,20,http://localhost:4445/examenes/119,20,0,0
+1797360056590,21,subida documento,201,Created,escritura 1-16,text,true,,374,249181,20,20,http://localhost:4445/documentos,21,0,0
+1797360056590,22,edicion examen (PUT),200,OK,escritura 1-1,text,true,,490,596,20,20,http://localhost:4445/examenes/120,22,0,0
+1797360056590,31,subida documento,201,Created,escritura 1-11,text,true,,374,249176,20,20,http://localhost:4445/documentos,31,0,0
+1797360056621,11,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,539,20,20,http://localhost:4445/documentos/114,11,0,0
+1797360056637,7,alta examen (POST),201,Created,escritura 1-17,text,true,,461,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360056637,8,edicion examen (PUT),200,OK,escritura 1-14,text,true,,491,597,20,20,http://localhost:4445/examenes/121,8,0,0
+1797360056667,7,login,200,OK,escritura 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360056667,8,edicion examen (PUT),200,OK,escritura 1-4,text,true,,490,596,20,20,http://localhost:4445/examenes/122,8,0,0
+1797360056683,10,alta examen (POST),201,Created,escritura 1-12,text,true,,461,580,20,20,http://localhost:4445/examenes,10,0,0
+1797360056683,11,edicion examen (PUT),200,OK,escritura 1-9,text,true,,490,596,20,20,http://localhost:4445/examenes/123,11,0,0
+1797360056683,13,subida documento,201,Created,escritura 1-6,text,true,,374,249136,20,20,http://localhost:4445/documentos,13,0,0
+1797360056760,11,login,200,OK,escritura 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1797360056760,11,alta examen (POST),201,Created,escritura 1-2,text,true,,460,579,20,20,http://localhost:4445/examenes,11,0,0
+1797360056760,11,baja examen (DELETE),200,OK,escritura 1-18,text,true,,283,537,20,20,http://localhost:4445/examenes/112,11,0,0
+1797360056760,12,login,200,OK,escritura 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360056760,12,alta examen (POST),201,Created,escritura 1-7,text,true,,460,579,20,20,http://localhost:4445/examenes,12,0,0
+1797360056791,7,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,537,20,20,http://localhost:4445/examenes/113,7,0,0
+1797360056806,6,login,200,OK,escritura 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360056914,19,baja documento (DELETE),200,OK,escritura 1-16,text,true,,283,539,20,20,http://localhost:4445/documentos/115,19,0,0
+1797360056914,20,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,537,20,20,http://localhost:4445/examenes/114,20,0,0
+1797360056914,21,subida documento,201,Created,escritura 1-19,text,true,,374,249131,20,20,http://localhost:4445/documentos,21,0,0
+1797360056914,25,subida documento,201,Created,escritura 1-1,text,true,,374,249176,20,20,http://localhost:4445/documentos,25,0,0
+1797360056929,19,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,539,20,20,http://localhost:4445/documentos/116,19,0,0
+1797360056943,14,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,537,20,20,http://localhost:4445/examenes/115,14,0,0
+1797360056959,8,edicion examen (PUT),200,OK,escritura 1-17,text,true,,491,597,20,20,http://localhost:4445/examenes/124,8,0,0
+1797360056959,11,subida documento,201,Created,escritura 1-14,text,true,,374,249176,20,20,http://localhost:4445/documentos,11,0,0
+1797360056990,11,alta examen (POST),201,Created,escritura 1-20,text,true,,461,580,20,20,http://localhost:4445/examenes,11,0,0
+1797360056990,15,subida documento,201,Created,escritura 1-4,text,true,,374,249136,20,20,http://localhost:4445/documentos,15,0,0
+1797360057005,13,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,539,20,20,http://localhost:4445/documentos/117,13,0,0
+1797360057005,13,subida documento,201,Created,escritura 1-9,text,true,,374,249131,20,20,http://localhost:4445/documentos,13,0,0
+1797360057005,14,edicion examen (PUT),200,OK,escritura 1-12,text,true,,491,597,20,20,http://localhost:4445/examenes/125,14,0,0
+1797360057082,11,login,200,OK,escritura 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360057082,11,edicion examen (PUT),200,OK,escritura 1-2,text,true,,490,596,20,20,http://localhost:4445/examenes/126,11,0,0
+1797360057082,11,alta examen (POST),201,Created,escritura 1-15,text,true,,461,580,20,20,http://localhost:4445/examenes,11,0,0
+1797360057082,12,edicion examen (PUT),200,OK,escritura 1-7,text,true,,490,596,20,20,http://localhost:4445/examenes/127,12,0,0
+1797360057082,12,alta examen (POST),201,Created,escritura 1-10,text,true,,461,580,20,20,http://localhost:4445/examenes,12,0,0
+1797360057112,8,login,200,OK,escritura 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360057113,7,alta examen (POST),201,Created,escritura 1-5,text,true,,460,579,20,20,http://localhost:4445/examenes,7,0,0
+1797360057236,11,baja examen (DELETE),200,OK,escritura 1-16,text,true,,283,537,20,20,http://localhost:4445/examenes/116,11,0,0
+1797360057236,12,login,200,OK,escritura 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360057236,13,baja documento (DELETE),200,OK,escritura 1-19,text,true,,283,539,20,20,http://localhost:4445/documentos/118,13,0,0
+1797360057251,8,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,537,20,20,http://localhost:4445/examenes/117,8,0,0
+1797360057251,11,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,539,20,20,http://localhost:4445/documentos/119,11,0,0
+1797360057267,10,login,200,OK,escritura 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360057282,12,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,539,20,20,http://localhost:4445/documentos/120,12,0,0
+1797360057282,17,subida documento,201,Created,escritura 1-17,text,true,,374,249161,20,20,http://localhost:4445/documentos,17,0,0
+1797360057313,8,edicion examen (PUT),200,OK,escritura 1-20,text,true,,491,597,20,20,http://localhost:4445/examenes/128,8,0,0
+1797360057313,13,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,539,20,20,http://localhost:4445/documentos/121,13,0,0
+1797360057329,12,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,539,20,20,http://localhost:4445/documentos/122,12,0,0
+1797360057329,13,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,537,20,20,http://localhost:4445/examenes/118,13,0,0
+1797360057329,17,subida documento,201,Created,escritura 1-12,text,true,,374,249166,20,20,http://localhost:4445/documentos,17,0,0
+1797360057406,14,edicion examen (PUT),200,OK,escritura 1-10,text,true,,491,597,20,20,http://localhost:4445/examenes/129,14,0,0
+1797360057406,15,alta examen (POST),201,Created,escritura 1-18,text,true,,461,580,20,20,http://localhost:4445/examenes,15,0,0
+1797360057406,17,edicion examen (PUT),200,OK,escritura 1-15,text,true,,491,597,20,20,http://localhost:4445/examenes/130,17,0,0
+1797360057406,29,subida documento,201,Created,escritura 1-2,text,true,,374,249131,20,20,http://localhost:4445/documentos,29,0,0
+1797360057406,31,subida documento,201,Created,escritura 1-7,text,true,,374,249181,20,20,http://localhost:4445/documentos,31,0,0
+1797360057421,18,alta examen (POST),201,Created,escritura 1-8,text,true,,460,579,20,20,http://localhost:4445/examenes,18,0,0
+1797360057421,19,edicion examen (PUT),200,OK,escritura 1-5,text,true,,490,596,20,20,http://localhost:4445/examenes/131,19,0,0
+1797360057561,9,baja examen (DELETE),200,OK,escritura 1-19,text,true,,283,537,20,20,http://localhost:4445/examenes/119,9,0,0
+1797360057561,9,login,200,OK,escritura 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360057561,10,alta examen (POST),201,Created,escritura 1-13,text,true,,461,580,20,20,http://localhost:4445/examenes,10,0,0
+1797360057561,10,login,200,OK,escritura 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360057577,6,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,537,20,20,http://localhost:4445/examenes/120,6,0,0
+1797360057592,7,alta examen (POST),201,Created,escritura 1-3,text,true,,460,579,20,20,http://localhost:4445/examenes,7,0,0
+1797360057607,7,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,537,20,20,http://localhost:4445/examenes/121,7,0,0
+1797360057607,11,baja documento (DELETE),200,OK,escritura 1-17,text,true,,283,539,20,20,http://localhost:4445/documentos/123,11,0,0
+1797360057622,12,subida documento,201,Created,escritura 1-20,text,true,,374,249161,20,20,http://localhost:4445/documentos,12,0,0
+1797360057637,7,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,537,20,20,http://localhost:4445/examenes/122,7,0,0
+1797360057653,8,login,200,OK,escritura 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360057653,10,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,537,20,20,http://localhost:4445/examenes/123,10,0,0
+1797360057653,11,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,539,20,20,http://localhost:4445/documentos/124,11,0,0
+1797360057731,12,edicion examen (PUT),200,OK,escritura 1-18,text,true,,491,597,20,20,http://localhost:4445/examenes/132,12,0,0
+1797360057731,15,subida documento,201,Created,escritura 1-15,text,true,,374,249141,20,20,http://localhost:4445/documentos,15,0,0
+1797360057731,17,subida documento,201,Created,escritura 1-10,text,true,,374,249181,20,20,http://localhost:4445/documentos,17,0,0
+1797360057746,18,edicion examen (PUT),200,OK,escritura 1-8,text,true,,490,596,20,20,http://localhost:4445/examenes/133,18,0,0
+1797360057746,18,subida documento,201,Created,escritura 1-5,text,true,,374,249166,20,20,http://localhost:4445/documentos,18,0,0
+1797360057746,19,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,539,20,20,http://localhost:4445/documentos/126,19,0,0
+1797360057746,20,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,539,20,20,http://localhost:4445/documentos/125,20,0,0
+1797360057886,12,login,200,OK,escritura 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360057886,12,alta examen (POST),201,Created,escritura 1-16,text,true,,461,580,20,20,http://localhost:4445/examenes,12,0,0
+1797360057886,13,alta examen (POST),201,Created,escritura 1-11,text,true,,461,580,20,20,http://localhost:4445/examenes,13,0,0
+1797360057886,13,login,200,OK,escritura 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1797360057886,14,edicion examen (PUT),200,OK,escritura 1-13,text,true,,491,597,20,20,http://localhost:4445/examenes/134,14,0,0
+1797360057901,7,edicion examen (PUT),200,OK,escritura 1-3,text,true,,490,596,20,20,http://localhost:4445/examenes/135,7,0,0
+1797360057916,6,login,200,OK,escritura 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360057932,6,baja examen (DELETE),200,OK,escritura 1-17,text,true,,283,537,20,20,http://localhost:4445/examenes/124,6,0,0
+1797360057947,7,login,200,OK,escritura 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360057947,11,baja documento (DELETE),200,OK,escritura 1-20,text,true,,283,539,20,20,http://localhost:4445/documentos/127,11,0,0
+1797360057962,7,alta examen (POST),201,Created,escritura 1-6,text,true,,460,579,20,20,http://localhost:4445/examenes,7,0,0
+1797360057978,6,login,200,OK,escritura 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360057978,7,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,537,20,20,http://localhost:4445/examenes/125,7,0,0
+1797360058055,17,subida documento,201,Created,escritura 1-18,text,true,,374,249166,20,20,http://localhost:4445/documentos,17,0,0
+1797360058055,17,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,539,20,20,http://localhost:4445/documentos/129,17,0,0
+1797360058056,22,baja documento (DELETE),200,OK,escritura 1-15,text,true,,283,539,20,20,http://localhost:4445/documentos/128,22,0,0
+1797360058070,12,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,537,20,20,http://localhost:4445/examenes/126,12,0,0
+1797360058070,12,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,537,20,20,http://localhost:4445/examenes/127,12,0,0
+1797360058070,25,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,539,20,20,http://localhost:4445/documentos/130,25,0,0
+1797360058070,25,subida documento,201,Created,escritura 1-8,text,true,,374,249181,20,20,http://localhost:4445/documentos,25,0,0
+1797360058208,14,edicion examen (PUT),200,OK,escritura 1-16,text,true,,491,597,20,20,http://localhost:4445/examenes/136,14,0,0
+1797360058208,14,alta examen (POST),201,Created,escritura 1-19,text,true,,461,580,20,20,http://localhost:4445/examenes,14,0,0
+1797360058208,15,alta examen (POST),201,Created,escritura 1-1,text,true,,460,579,20,20,http://localhost:4445/examenes,15,0,0
+1797360058208,15,edicion examen (PUT),200,OK,escritura 1-11,text,true,,491,597,20,20,http://localhost:4445/examenes/137,15,0,0
+1797360058208,16,subida documento,201,Created,escritura 1-13,text,true,,374,249181,20,20,http://localhost:4445/documentos,16,0,0
+1797360058208,21,subida documento,201,Created,escritura 1-3,text,true,,374,249166,20,20,http://localhost:4445/documentos,20,0,0
+1797360058224,6,alta examen (POST),201,Created,escritura 1-14,text,true,,461,580,20,20,http://localhost:4445/examenes,6,0,0
+1797360058239,5,login,200,OK,escritura 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,5,0,0
+1797360058254,9,alta examen (POST),201,Created,escritura 1-4,text,true,,460,579,20,20,http://localhost:4445/examenes,9,0,0
+1797360058269,8,baja examen (DELETE),200,OK,escritura 1-20,text,true,,283,537,20,20,http://localhost:4445/examenes/128,8,0,0
+1797360058270,7,edicion examen (PUT),200,OK,escritura 1-6,text,true,,490,596,20,20,http://localhost:4445/examenes/138,7,0,0
+1797360058300,7,login,200,OK,escritura 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360058300,7,alta examen (POST),201,Created,escritura 1-9,text,true,,460,579,20,20,http://localhost:4445/examenes,7,0,0
+1797360058377,7,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,537,20,20,http://localhost:4445/examenes/129,7,0,0
+1797360058377,13,baja documento (DELETE),200,OK,escritura 1-18,text,true,,283,539,20,20,http://localhost:4445/documentos/131,13,0,0
+1797360058392,8,login,200,OK,escritura 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360058392,8,login,200,OK,escritura 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360058392,9,baja examen (DELETE),200,OK,escritura 1-15,text,true,,283,537,20,20,http://localhost:4445/examenes/130,9,0,0
+1797360058408,7,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,537,20,20,http://localhost:4445/examenes/131,7,0,0
+1797360058408,11,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,539,20,20,http://localhost:4445/documentos/132,11,0,0
+1797360058535,28,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,539,20,20,http://localhost:4445/documentos/134,28,0,0
+1797360058535,28,edicion examen (PUT),200,OK,escritura 1-1,text,true,,490,596,20,20,http://localhost:4445/examenes/140,28,0,0
+1797360058535,28,edicion examen (PUT),200,OK,escritura 1-19,text,true,,491,597,20,20,http://localhost:4445/examenes/139,28,0,0
+1797360058535,30,edicion examen (PUT),200,OK,escritura 1-14,text,true,,491,597,20,20,http://localhost:4445/examenes/141,30,0,0
+1797360058535,30,subida documento,201,Created,escritura 1-16,text,true,,374,249171,20,20,http://localhost:4445/documentos,30,0,0
+1797360058535,31,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,539,20,20,http://localhost:4445/documentos/133,31,0,0
+1797360058566,19,edicion examen (PUT),200,OK,escritura 1-4,text,true,,490,596,20,20,http://localhost:4445/examenes/142,19,0,0
+1797360058581,10,login,200,OK,escritura 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360058581,14,subida documento,201,Created,escritura 1-6,text,true,,374,249131,20,20,http://localhost:4445/documentos,14,0,0
+1797360058551,54,alta examen (POST),201,Created,escritura 1-17,text,true,,461,580,20,20,http://localhost:4445/examenes,54,0,0
+1797360058535,72,subida documento,201,Created,escritura 1-11,text,true,,374,249176,20,20,http://localhost:4445/documentos,72,0,0
+1797360058612,7,edicion examen (PUT),200,OK,escritura 1-9,text,true,,490,596,20,20,http://localhost:4445/examenes/143,7,0,0
+1797360058612,7,alta examen (POST),201,Created,escritura 1-12,text,true,,461,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360058689,8,login,200,OK,escritura 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360058705,9,login,200,OK,escritura 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360058705,10,baja examen (DELETE),200,OK,escritura 1-18,text,true,,283,537,20,20,http://localhost:4445/examenes/132,10,0,0
+1797360058705,10,alta examen (POST),201,Created,escritura 1-7,text,true,,460,579,20,20,http://localhost:4445/examenes,10,0,0
+1797360058705,10,alta examen (POST),201,Created,escritura 1-2,text,true,,460,579,20,20,http://localhost:4445/examenes,10,0,0
+1797360058720,7,login,200,OK,escritura 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360058720,7,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,537,20,20,http://localhost:4445/examenes/133,7,0,0
+1797360058874,15,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,537,20,20,http://localhost:4445/examenes/134,15,0,0
+1797360058874,21,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,537,20,20,http://localhost:4445/examenes/135,21,0,0
+1797360058874,23,baja documento (DELETE),200,OK,escritura 1-16,text,true,,283,539,20,20,http://localhost:4445/documentos/135,23,0,0
+1797360058874,23,subida documento,201,Created,escritura 1-14,text,true,,374,249161,20,20,http://localhost:4445/documentos,23,0,0
+1797360058874,25,subida documento,201,Created,escritura 1-19,text,true,,374,249156,20,20,http://localhost:4445/documentos,25,0,0
+1797360058874,25,subida documento,201,Created,escritura 1-1,text,true,,374,249146,20,20,http://localhost:4445/documentos,25,0,0
+1797360058890,16,subida documento,201,Created,escritura 1-4,text,true,,374,249131,20,20,http://localhost:4445/documentos,16,0,0
+1797360058905,12,alta examen (POST),201,Created,escritura 1-20,text,true,,461,580,20,20,http://localhost:4445/examenes,12,0,0
+1797360058905,15,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,539,20,20,http://localhost:4445/documentos/136,15,0,0
+1797360058920,22,edicion examen (PUT),200,OK,escritura 1-12,text,true,,491,597,20,20,http://localhost:4445/examenes/145,22,0,0
+1797360058920,22,edicion examen (PUT),200,OK,escritura 1-17,text,true,,491,597,20,20,http://localhost:4445/examenes/144,22,0,0
+1797360058920,23,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,539,20,20,http://localhost:4445/documentos/137,23,0,0
+1797360058920,25,subida documento,201,Created,escritura 1-9,text,true,,374,249131,20,20,http://localhost:4445/documentos,25,0,0
+1797360058998,7,alta examen (POST),201,Created,escritura 1-10,text,true,,461,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360059028,11,login,200,OK,escritura 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1797360059028,11,alta examen (POST),201,Created,escritura 1-15,text,true,,461,580,20,20,http://localhost:4445/examenes,11,0,0
+1797360059028,12,alta examen (POST),201,Created,escritura 1-5,text,true,,460,579,20,20,http://localhost:4445/examenes,12,0,0
+1797360059028,13,login,200,OK,escritura 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1797360059028,13,edicion examen (PUT),200,OK,escritura 1-2,text,true,,490,596,20,20,http://localhost:4445/examenes/147,13,0,0
+1797360059028,13,edicion examen (PUT),200,OK,escritura 1-7,text,true,,490,596,20,20,http://localhost:4445/examenes/146,13,0,0
+1797360059198,8,login,200,OK,escritura 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360059198,8,login,200,OK,escritura 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360059198,9,baja examen (DELETE),200,OK,escritura 1-16,text,true,,283,537,20,20,http://localhost:4445/examenes/136,9,0,0
+1797360059213,21,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,539,20,20,http://localhost:4445/documentos/140,21,0,0
+1797360059213,27,baja documento (DELETE),200,OK,escritura 1-19,text,true,,283,539,20,20,http://localhost:4445/documentos/139,27,0,0
+1797360059213,27,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,539,20,20,http://localhost:4445/documentos/138,27,0,0
+1797360059213,27,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,539,20,20,http://localhost:4445/documentos/141,27,0,0
+1797360059228,18,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,537,20,20,http://localhost:4445/examenes/138,17,0,0
+1797360059228,25,edicion examen (PUT),200,OK,escritura 1-20,text,true,,491,597,20,20,http://localhost:4445/examenes/148,25,0,0
+1797360059244,18,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,537,20,20,http://localhost:4445/examenes/137,18,0,0
+1797360059244,23,subida documento,201,Created,escritura 1-17,text,true,,374,249131,20,20,http://localhost:4445/documentos,22,0,0
+1797360059244,28,subida documento,201,Created,escritura 1-12,text,true,,374,249151,20,20,http://localhost:4445/documentos,28,0,0
+1797360059259,14,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,539,20,20,http://localhost:4445/documentos/142,14,0,0
+1797360059306,7,edicion examen (PUT),200,OK,escritura 1-10,text,true,,491,597,20,20,http://localhost:4445/examenes/149,7,0,0
+1797360059352,16,edicion examen (PUT),200,OK,escritura 1-15,text,true,,491,597,20,20,http://localhost:4445/examenes/150,16,0,0
+1797360059352,16,alta examen (POST),201,Created,escritura 1-18,text,true,,461,580,20,20,http://localhost:4445/examenes,16,0,0
+1797360059352,17,alta examen (POST),201,Created,escritura 1-8,text,true,,460,579,20,20,http://localhost:4445/examenes,17,0,0
+1797360059352,17,edicion examen (PUT),200,OK,escritura 1-5,text,true,,490,596,20,20,http://localhost:4445/examenes/151,17,0,0
+1797360059352,21,subida documento,201,Created,escritura 1-7,text,true,,374,249136,20,20,http://localhost:4445/documentos,21,0,0
+1797360059352,22,subida documento,201,Created,escritura 1-2,text,true,,374,249166,20,20,http://localhost:4445/documentos,22,0,0
+1797360059509,9,alta examen (POST),201,Created,escritura 1-13,text,true,,461,580,20,20,http://localhost:4445/examenes,9,0,0
+1797360059509,9,login,200,OK,escritura 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360059509,9,alta examen (POST),201,Created,escritura 1-3,text,true,,460,579,20,20,http://localhost:4445/examenes,9,0,0
+1797360059539,7,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,537,20,20,http://localhost:4445/examenes/140,7,0,0
+1797360059555,11,baja examen (DELETE),200,OK,escritura 1-19,text,true,,283,537,20,20,http://localhost:4445/examenes/139,11,0,0
+1797360059555,12,login,200,OK,escritura 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360059555,12,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,537,20,20,http://localhost:4445/examenes/141,12,0,0
+1797360059555,13,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,537,20,20,http://localhost:4445/examenes/142,13,0,0
+1797360059555,15,subida documento,201,Created,escritura 1-20,text,true,,374,249151,20,20,http://localhost:4445/documentos,15,0,0
+1797360059570,10,login,200,OK,escritura 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360059570,15,baja documento (DELETE),200,OK,escritura 1-17,text,true,,283,539,20,20,http://localhost:4445/documentos/144,15,0,0
+1797360059585,21,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,539,20,20,http://localhost:4445/documentos/143,21,0,0
+1797360059585,22,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,537,20,20,http://localhost:4445/examenes/143,22,0,0
+1797360059615,15,subida documento,201,Created,escritura 1-10,text,true,,374,249151,20,20,http://localhost:4445/documentos,15,0,0
+1797360059678,25,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,539,20,20,http://localhost:4445/documentos/145,25,0,0
+1797360059678,26,edicion examen (PUT),200,OK,escritura 1-18,text,true,,491,597,20,20,http://localhost:4445/examenes/152,26,0,0
+1797360059678,28,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,539,20,20,http://localhost:4445/documentos/146,28,0,0
+1797360059678,29,edicion examen (PUT),200,OK,escritura 1-8,text,true,,490,596,20,20,http://localhost:4445/examenes/153,29,0,0
+1797360059678,36,subida documento,201,Created,escritura 1-5,text,true,,374,249156,20,20,http://localhost:4445/documentos,36,0,0
+1797360059678,46,subida documento,201,Created,escritura 1-15,text,true,,374,249181,20,20,http://localhost:4445/documentos,46,0,0
+1797360059818,11,edicion examen (PUT),200,OK,escritura 1-13,text,true,,491,597,20,20,http://localhost:4445/examenes/155,11,0,0
+1797360059818,12,alta examen (POST),201,Created,escritura 1-16,text,true,,461,580,20,20,http://localhost:4445/examenes,12,0,0
+1797360059819,11,edicion examen (PUT),200,OK,escritura 1-3,text,true,,490,596,20,20,http://localhost:4445/examenes/154,11,0,0
+1797360059849,8,login,200,OK,escritura 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360059879,12,login,200,OK,escritura 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360059879,16,login,200,OK,escritura 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,16,0,0
+1797360059879,16,alta examen (POST),201,Created,escritura 1-6,text,true,,460,579,20,20,http://localhost:4445/examenes,16,0,0
+1797360059879,21,login,200,OK,escritura 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1797360059879,24,baja documento (DELETE),200,OK,escritura 1-20,text,true,,283,539,20,20,http://localhost:4445/documentos/147,24,0,0
+1797360059895,13,baja examen (DELETE),200,OK,escritura 1-17,text,true,,283,537,20,20,http://localhost:4445/examenes/144,13,0,0
+1797360059895,13,alta examen (POST),201,Created,escritura 1-11,text,true,,461,580,20,20,http://localhost:4445/examenes,13,0,0
+1797360059910,8,login,200,OK,escritura 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360059910,9,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,537,20,20,http://localhost:4445/examenes/145,9,0,0
+1797360059942,13,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,539,20,20,http://localhost:4445/documentos/148,13,0,0
+1797360060017,20,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,537,20,20,http://localhost:4445/examenes/147,20,0,0
+1797360060017,23,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,539,20,20,http://localhost:4445/documentos/149,23,0,0
+1797360060017,23,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,537,20,20,http://localhost:4445/examenes/146,23,0,0
+1797360060017,23,subida documento,201,Created,escritura 1-8,text,true,,374,249136,20,20,http://localhost:4445/documentos,23,0,0
+1797360060017,24,subida documento,201,Created,escritura 1-18,text,true,,374,249131,20,20,http://localhost:4445/documentos,24,0,0
+1797360060033,17,baja documento (DELETE),200,OK,escritura 1-15,text,true,,283,539,20,20,http://localhost:4445/documentos/150,17,0,0
+1797360060141,12,edicion examen (PUT),200,OK,escritura 1-16,text,true,,491,597,20,20,http://localhost:4445/examenes/156,12,0,0
+1797360060141,14,subida documento,201,Created,escritura 1-13,text,true,,374,249171,20,20,http://localhost:4445/documentos,14,0,0
+1797360060141,17,subida documento,201,Created,escritura 1-3,text,true,,374,249136,20,20,http://localhost:4445/documentos,17,0,0
+1797360060172,7,alta examen (POST),201,Created,escritura 1-1,text,true,,460,579,20,20,http://localhost:4445/examenes,7,0,0
+1797360060202,11,edicion examen (PUT),200,OK,escritura 1-6,text,true,,490,596,20,20,http://localhost:4445/examenes/157,11,0,0
+1797360060202,11,alta examen (POST),201,Created,escritura 1-19,text,true,,461,580,20,20,http://localhost:4445/examenes,11,0,0
+1797360060202,11,alta examen (POST),201,Created,escritura 1-4,text,true,,460,579,20,20,http://localhost:4445/examenes,11,0,0
+1797360060202,12,alta examen (POST),201,Created,escritura 1-14,text,true,,461,580,20,20,http://localhost:4445/examenes,12,0,0
+1797360060218,8,edicion examen (PUT),200,OK,escritura 1-11,text,true,,491,597,20,20,http://localhost:4445/examenes/158,8,0,0
+1797360060218,8,baja examen (DELETE),200,OK,escritura 1-20,text,true,,283,537,20,20,http://localhost:4445/examenes/148,8,0,0
+1797360060218,8,login,200,OK,escritura 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360060233,7,login,200,OK,escritura 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360060233,7,alta examen (POST),201,Created,escritura 1-9,text,true,,460,579,20,20,http://localhost:4445/examenes,7,0,0
+1797360060265,7,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,537,20,20,http://localhost:4445/examenes/149,7,0,0
+1797360060341,25,login,200,OK,escritura 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,25,0,0
+1797360060341,26,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,539,20,20,http://localhost:4445/documentos/151,26,0,0
+1797360060341,26,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,537,20,20,http://localhost:4445/examenes/151,26,0,0
+1797360060341,28,login,200,OK,escritura 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,28,0,0
+1797360060341,28,baja documento (DELETE),200,OK,escritura 1-18,text,true,,283,539,20,20,http://localhost:4445/documentos/152,28,0,0
+1797360060357,16,baja examen (DELETE),200,OK,escritura 1-15,text,true,,283,537,20,20,http://localhost:4445/examenes/150,16,0,0
+1797360060464,16,subida documento,201,Created,escritura 1-16,text,true,,374,249146,20,20,http://localhost:4445/documentos,16,0,0
+1797360060464,16,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,539,20,20,http://localhost:4445/documentos/153,16,0,0
+1797360060464,17,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,539,20,20,http://localhost:4445/documentos/154,17,0,0
+1797360060480,17,edicion examen (PUT),200,OK,escritura 1-1,text,true,,490,596,20,20,http://localhost:4445/examenes/159,17,0,0
+1797360060526,29,edicion examen (PUT),200,OK,escritura 1-4,text,true,,490,596,20,20,http://localhost:4445/examenes/160,29,0,0
+1797360060526,29,edicion examen (PUT),200,OK,escritura 1-19,text,true,,491,597,20,20,http://localhost:4445/examenes/162,29,0,0
+1797360060526,29,edicion examen (PUT),200,OK,escritura 1-14,text,true,,491,597,20,20,http://localhost:4445/examenes/161,29,0,0
+1797360060526,34,subida documento,201,Created,escritura 1-6,text,true,,374,249131,20,20,http://localhost:4445/documentos,34,0,0
+1797360060526,35,subida documento,201,Created,escritura 1-11,text,true,,374,249171,20,20,http://localhost:4445/documentos,35,0,0
+1797360060541,22,login,200,OK,escritura 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,22,0,0
+1797360060541,22,alta examen (POST),201,Created,escritura 1-17,text,true,,461,580,20,20,http://localhost:4445/examenes,22,0,0
+1797360060541,22,edicion examen (PUT),200,OK,escritura 1-9,text,true,,490,596,20,20,http://localhost:4445/examenes/163,22,0,0
+1797360060573,6,login,200,OK,escritura 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360060541,44,alta examen (POST),201,Created,escritura 1-12,text,true,,461,580,20,20,http://localhost:4445/examenes,44,0,0
+1797360060681,14,login,200,OK,escritura 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1797360060681,14,login,200,OK,escritura 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1797360060681,15,alta examen (POST),201,Created,escritura 1-7,text,true,,460,579,20,20,http://localhost:4445/examenes,15,0,0
+1797360060681,15,baja examen (DELETE),200,OK,escritura 1-18,text,true,,283,537,20,20,http://localhost:4445/examenes/152,15,0,0
+1797360060681,16,alta examen (POST),201,Created,escritura 1-2,text,true,,460,579,20,20,http://localhost:4445/examenes,16,0,0
+1797360060681,16,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,537,20,20,http://localhost:4445/examenes/153,16,0,0
+1797360060789,12,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,537,20,20,http://localhost:4445/examenes/155,12,0,0
+1797360060789,13,baja documento (DELETE),200,OK,escritura 1-16,text,true,,283,539,20,20,http://localhost:4445/documentos/155,13,0,0
+1797360060789,14,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,537,20,20,http://localhost:4445/examenes/154,14,0,0
+1797360060804,13,subida documento,201,Created,escritura 1-1,text,true,,374,249136,20,20,http://localhost:4445/documentos,13,0,0
+1797360060867,32,edicion examen (PUT),200,OK,escritura 1-17,text,true,,491,597,20,20,http://localhost:4445/examenes/164,32,0,0
+1797360060867,34,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,539,20,20,http://localhost:4445/documentos/156,34,0,0
+1797360060867,34,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,539,20,20,http://localhost:4445/documentos/157,34,0,0
+1797360060867,34,alta examen (POST),201,Created,escritura 1-20,text,true,,461,580,20,20,http://localhost:4445/examenes,34,0,0
+1797360060867,38,subida documento,201,Created,escritura 1-14,text,true,,374,249151,20,20,http://localhost:4445/documentos,38,0,0
+1797360060868,39,subida documento,201,Created,escritura 1-19,text,true,,374,249176,20,20,http://localhost:4445/documentos,39,0,0
+1797360060883,24,alta examen (POST),201,Created,escritura 1-10,text,true,,461,580,20,20,http://localhost:4445/examenes,24,0,0
+1797360060867,49,subida documento,201,Created,escritura 1-4,text,true,,374,249161,20,20,http://localhost:4445/documentos,49,0,0
+1797360060867,50,subida documento,201,Created,escritura 1-9,text,true,,374,249161,20,20,http://localhost:4445/documentos,50,0,0
+1797360060898,20,edicion examen (PUT),200,OK,escritura 1-12,text,true,,491,597,20,20,http://localhost:4445/examenes/165,20,0,0
+1797360061008,10,edicion examen (PUT),200,OK,escritura 1-7,text,true,,490,596,20,20,http://localhost:4445/examenes/167,10,0,0
+1797360061008,10,login,200,OK,escritura 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360061008,10,edicion examen (PUT),200,OK,escritura 1-2,text,true,,490,596,20,20,http://localhost:4445/examenes/166,10,0,0
+1797360061008,11,login,200,OK,escritura 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1797360061008,11,alta examen (POST),201,Created,escritura 1-5,text,true,,460,579,20,20,http://localhost:4445/examenes,11,0,0
+1797360061008,11,alta examen (POST),201,Created,escritura 1-15,text,true,,461,580,20,20,http://localhost:4445/examenes,11,0,0
+1797360061117,7,login,200,OK,escritura 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360061117,7,login,200,OK,escritura 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360061117,8,baja examen (DELETE),200,OK,escritura 1-16,text,true,,283,537,20,20,http://localhost:4445/examenes/156,8,0,0
+1797360061132,11,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,539,20,20,http://localhost:4445/documentos/158,11,0,0
+1797360061208,20,edicion examen (PUT),200,OK,escritura 1-10,text,true,,491,597,20,20,http://localhost:4445/examenes/169,20,0,0
+1797360061208,20,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,537,20,20,http://localhost:4445/examenes/157,20,0,0
+1797360061208,20,edicion examen (PUT),200,OK,escritura 1-20,text,true,,491,597,20,20,http://localhost:4445/examenes/168,20,0,0
+1797360061208,20,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,537,20,20,http://localhost:4445/examenes/158,20,0,0
+1797360061208,25,baja documento (DELETE),200,OK,escritura 1-19,text,true,,283,539,20,20,http://localhost:4445/documentos/160,25,0,0
+1797360061208,38,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,539,20,20,http://localhost:4445/documentos/159,38,0,0
+1797360061224,23,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,539,20,20,http://localhost:4445/documentos/162,23,0,0
+1797360061224,23,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,539,20,20,http://localhost:4445/documentos/161,23,0,0
+1797360061208,39,subida documento,201,Created,escritura 1-17,text,true,,374,249181,20,20,http://localhost:4445/documentos,39,0,0
+1797360061224,37,subida documento,201,Created,escritura 1-12,text,true,,374,249161,20,20,http://localhost:4445/documentos,37,0,0
+1797360061331,15,edicion examen (PUT),200,OK,escritura 1-5,text,true,,490,596,20,20,http://localhost:4445/examenes/170,15,0,0
+1797360061331,15,alta examen (POST),201,Created,escritura 1-8,text,true,,460,579,20,20,http://localhost:4445/examenes,15,0,0
+1797360061331,17,edicion examen (PUT),200,OK,escritura 1-15,text,true,,491,597,20,20,http://localhost:4445/examenes/171,17,0,0
+1797360061331,17,alta examen (POST),201,Created,escritura 1-18,text,true,,461,580,20,20,http://localhost:4445/examenes,17,0,0
+1797360061331,20,subida documento,201,Created,escritura 1-7,text,true,,374,249176,20,20,http://localhost:4445/documentos,20,0,0
+1797360061331,20,subida documento,201,Created,escritura 1-2,text,true,,374,249176,20,20,http://localhost:4445/documentos,20,0,0
+1797360061439,9,alta examen (POST),201,Created,escritura 1-13,text,true,,461,580,20,20,http://localhost:4445/examenes,9,0,0
+1797360061439,9,login,200,OK,escritura 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360061439,9,alta examen (POST),201,Created,escritura 1-3,text,true,,460,579,20,20,http://localhost:4445/examenes,9,0,0
+1797360061455,7,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,537,20,20,http://localhost:4445/examenes/159,7,0,0
+1797360061533,14,baja examen (DELETE),200,OK,escritura 1-19,text,true,,283,537,20,20,http://localhost:4445/examenes/162,14,0,0
+1797360061533,14,login,200,OK,escritura 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1797360061533,14,login,200,OK,escritura 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1797360061533,15,subida documento,201,Created,escritura 1-20,text,true,,374,249136,20,20,http://localhost:4445/documentos,15,0,0
+1797360061533,23,subida documento,201,Created,escritura 1-10,text,true,,374,249166,20,20,http://localhost:4445/documentos,23,0,0
+1797360061549,12,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,537,20,20,http://localhost:4445/examenes/160,12,0,0
+1797360061549,12,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,537,20,20,http://localhost:4445/examenes/163,12,0,0
+1797360061549,12,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,537,20,20,http://localhost:4445/examenes/161,12,0,0
+1797360061549,13,baja documento (DELETE),200,OK,escritura 1-17,text,true,,283,539,20,20,http://localhost:4445/documentos/163,13,0,0
+1797360061564,12,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,539,20,20,http://localhost:4445/documentos/164,12,0,0
+1797360061658,22,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,539,20,20,http://localhost:4445/documentos/166,22,0,0
+1797360061658,22,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,539,20,20,http://localhost:4445/documentos/165,22,0,0
+1797360061658,24,edicion examen (PUT),200,OK,escritura 1-8,text,true,,490,596,20,20,http://localhost:4445/examenes/173,24,0,0
+1797360061658,26,edicion examen (PUT),200,OK,escritura 1-18,text,true,,491,597,20,20,http://localhost:4445/examenes/172,26,0,0
+1797360061658,27,subida documento,201,Created,escritura 1-5,text,true,,374,249131,20,20,http://localhost:4445/documentos,27,0,0
+1797360061658,27,subida documento,201,Created,escritura 1-15,text,true,,374,249156,20,20,http://localhost:4445/documentos,27,0,0
+1797360061750,10,alta examen (POST),201,Created,escritura 1-16,text,true,,461,580,20,20,http://localhost:4445/examenes,10,0,0
+1797360061750,11,edicion examen (PUT),200,OK,escritura 1-13,text,true,,491,597,20,20,http://localhost:4445/examenes/174,11,0,0
+1797360061750,11,edicion examen (PUT),200,OK,escritura 1-3,text,true,,490,596,20,20,http://localhost:4445/examenes/175,11,0,0
+1797360061766,5,login,200,OK,escritura 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,5,0,0
+1797360061859,11,alta examen (POST),201,Created,escritura 1-11,text,true,,461,580,20,20,http://localhost:4445/examenes,11,0,0
+1797360061859,16,login,200,OK,escritura 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,16,0,0
+1797360061859,18,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,539,20,20,http://localhost:4445/documentos/168,18,0,0
+1797360061859,21,alta examen (POST),201,Created,escritura 1-6,text,true,,460,579,20,20,http://localhost:4445/examenes,21,0,0
+1797360061859,21,baja documento (DELETE),200,OK,escritura 1-20,text,true,,283,539,20,20,http://localhost:4445/documentos/167,21,0,0
+1797360061875,8,login,200,OK,escritura 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360061875,8,login,200,OK,escritura 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360061875,9,baja examen (DELETE),200,OK,escritura 1-17,text,true,,283,537,20,20,http://localhost:4445/examenes/164,9,0,0
+1797360061875,9,login,200,OK,escritura 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360061890,6,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,537,20,20,http://localhost:4445/examenes/165,6,0,0
+1797360061985,13,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,537,20,20,http://localhost:4445/examenes/167,13,0,0
+1797360061985,13,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,537,20,20,http://localhost:4445/examenes/166,13,0,0
+1797360061985,16,subida documento,201,Created,escritura 1-8,text,true,,374,249151,20,20,http://localhost:4445/documentos,16,0,0
+1797360061985,19,subida documento,201,Created,escritura 1-18,text,true,,374,249171,20,20,http://localhost:4445/documentos,19,0,0
+1797360062000,14,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,539,20,20,http://localhost:4445/documentos/170,14,0,0
+1797360062000,18,baja documento (DELETE),200,OK,escritura 1-15,text,true,,283,539,20,20,http://localhost:4445/documentos/169,18,0,0
+1797360062062,11,edicion examen (PUT),200,OK,escritura 1-16,text,true,,491,597,20,20,http://localhost:4445/examenes/176,11,0,0
+1797360062062,13,subida documento,201,Created,escritura 1-13,text,true,,374,249176,20,20,http://localhost:4445/documentos,13,0,0
+1797360062062,15,subida documento,201,Created,escritura 1-3,text,true,,374,249131,20,20,http://localhost:4445/documentos,15,0,0
+1797360062078,6,alta examen (POST),201,Created,escritura 1-1,text,true,,460,579,20,20,http://localhost:4445/examenes,6,0,0
+1797360062172,7,edicion examen (PUT),200,OK,escritura 1-11,text,true,,491,597,20,20,http://localhost:4445/examenes/177,7,0,0
+1797360062187,14,login,200,OK,escritura 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1797360062187,14,alta examen (POST),201,Created,escritura 1-4,text,true,,460,579,20,20,http://localhost:4445/examenes,14,0,0
+1797360062187,14,alta examen (POST),201,Created,escritura 1-14,text,true,,461,580,20,20,http://localhost:4445/examenes,14,0,0
+1797360062187,14,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,537,20,20,http://localhost:4445/examenes/169,14,0,0
+1797360062187,15,baja examen (DELETE),200,OK,escritura 1-20,text,true,,283,537,20,20,http://localhost:4445/examenes/168,15,0,0
+1797360062187,15,edicion examen (PUT),200,OK,escritura 1-6,text,true,,490,596,20,20,http://localhost:4445/examenes/178,15,0,0
+1797360062187,15,alta examen (POST),201,Created,escritura 1-9,text,true,,460,579,20,20,http://localhost:4445/examenes,15,0,0
+1797360062187,16,alta examen (POST),201,Created,escritura 1-19,text,true,,461,580,20,20,http://localhost:4445/examenes,16,0,0
+1797360062203,5,login,200,OK,escritura 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,5,0,0
+1797360062313,15,login,200,OK,escritura 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1797360062313,15,login,200,OK,escritura 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1797360062313,15,baja documento (DELETE),200,OK,escritura 1-18,text,true,,283,539,20,20,http://localhost:4445/documentos/172,15,0,0
+1797360062313,16,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,539,20,20,http://localhost:4445/documentos/171,16,0,0
+1797360062328,6,baja examen (DELETE),200,OK,escritura 1-15,text,true,,283,537,20,20,http://localhost:4445/examenes/171,6,0,0
+1797360062328,6,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,537,20,20,http://localhost:4445/examenes/170,6,0,0
+1797360062373,11,subida documento,201,Created,escritura 1-16,text,true,,374,249146,20,20,http://localhost:4445/documentos,11,0,0
+1797360062389,14,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,539,20,20,http://localhost:4445/documentos/173,14,0,0
+1797360062389,14,edicion examen (PUT),200,OK,escritura 1-1,text,true,,490,596,20,20,http://localhost:4445/examenes/179,14,0,0
+1797360062389,17,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,539,20,20,http://localhost:4445/documentos/174,17,0,0
+1797360062481,15,subida documento,201,Created,escritura 1-11,text,true,,374,249136,20,20,http://localhost:4445/documentos,15,0,0
+1797360062511,19,login,200,OK,escritura 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,19,0,0
+1797360062511,19,login,200,OK,escritura 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,19,0,0
+1797360062511,20,alta examen (POST),201,Created,escritura 1-17,text,true,,461,580,20,20,http://localhost:4445/examenes,20,0,0
+1797360062511,20,edicion examen (PUT),200,OK,escritura 1-14,text,true,,491,597,20,20,http://localhost:4445/examenes/182,20,0,0
+1797360062511,21,edicion examen (PUT),200,OK,escritura 1-4,text,true,,490,596,20,20,http://localhost:4445/examenes/183,21,0,0
+1797360062511,21,alta examen (POST),201,Created,escritura 1-12,text,true,,461,580,20,20,http://localhost:4445/examenes,21,0,0
+1797360062511,21,edicion examen (PUT),200,OK,escritura 1-19,text,true,,491,597,20,20,http://localhost:4445/examenes/181,21,0,0
+1797360062511,22,subida documento,201,Created,escritura 1-6,text,true,,374,249136,20,20,http://localhost:4445/documentos,22,0,0
+1797360062511,22,edicion examen (PUT),200,OK,escritura 1-9,text,true,,490,596,20,20,http://localhost:4445/examenes/180,22,0,0
+1797360062635,12,login,200,OK,escritura 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360062635,12,baja examen (DELETE),200,OK,escritura 1-18,text,true,,283,537,20,20,http://localhost:4445/examenes/172,12,0,0
+1797360062635,12,login,200,OK,escritura 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360062635,13,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,537,20,20,http://localhost:4445/examenes/173,13,0,0
+1797360062635,13,alta examen (POST),201,Created,escritura 1-7,text,true,,460,579,20,20,http://localhost:4445/examenes,13,0,0
+1797360062635,14,alta examen (POST),201,Created,escritura 1-2,text,true,,460,579,20,20,http://localhost:4445/examenes,14,0,0
+1797360062697,12,baja documento (DELETE),200,OK,escritura 1-16,text,true,,283,539,20,20,http://localhost:4445/documentos/175,12,0,0
+1797360062713,8,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,537,20,20,http://localhost:4445/examenes/174,8,0,0
+1797360062713,9,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,537,20,20,http://localhost:4445/examenes/175,9,0,0
+1797360062713,13,subida documento,201,Created,escritura 1-1,text,true,,374,249171,20,20,http://localhost:4445/documentos,13,0,0
+1797360062806,12,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,539,20,20,http://localhost:4445/documentos/176,12,0,0
+1797360062838,25,edicion examen (PUT),200,OK,escritura 1-12,text,true,,491,597,20,20,http://localhost:4445/examenes/185,25,0,0
+1797360062838,27,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,539,20,20,http://localhost:4445/documentos/177,27,0,0
+1797360062838,27,alta examen (POST),201,Created,escritura 1-10,text,true,,461,580,20,20,http://localhost:4445/examenes,27,0,0
+1797360062838,28,edicion examen (PUT),200,OK,escritura 1-17,text,true,,491,597,20,20,http://localhost:4445/examenes/184,28,0,0
+1797360062838,28,alta examen (POST),201,Created,escritura 1-20,text,true,,461,580,20,20,http://localhost:4445/examenes,28,0,0
+1797360062838,41,subida documento,201,Created,escritura 1-19,text,true,,374,249131,20,20,http://localhost:4445/documentos,41,0,0
+1797360062838,41,subida documento,201,Created,escritura 1-14,text,true,,374,249181,20,20,http://localhost:4445/documentos,41,0,0
+1797360062838,43,subida documento,201,Created,escritura 1-4,text,true,,374,249176,20,20,http://localhost:4445/documentos,43,0,0
+1797360062838,44,subida documento,201,Created,escritura 1-9,text,true,,374,249146,20,20,http://localhost:4445/documentos,44,0,0
+1797360062949,15,login,200,OK,escritura 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1797360062949,15,alta examen (POST),201,Created,escritura 1-15,text,true,,461,580,20,20,http://localhost:4445/examenes,15,0,0
+1797360062949,15,edicion examen (PUT),200,OK,escritura 1-2,text,true,,490,596,20,20,http://localhost:4445/examenes/187,15,0,0
+1797360062949,15,edicion examen (PUT),200,OK,escritura 1-7,text,true,,490,596,20,20,http://localhost:4445/examenes/186,15,0,0
+1797360062949,16,alta examen (POST),201,Created,escritura 1-5,text,true,,460,579,20,20,http://localhost:4445/examenes,16,0,0
+1797360062949,16,login,200,OK,escritura 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,16,0,0
+1797360063011,7,baja examen (DELETE),200,OK,escritura 1-16,text,true,,283,537,20,20,http://localhost:4445/examenes/176,7,0,0
+1797360063026,8,login,200,OK,escritura 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360063026,11,login,200,OK,escritura 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1797360063027,11,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,539,20,20,http://localhost:4445/documentos/178,11,0,0
+1797360063119,7,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,537,20,20,http://localhost:4445/examenes/177,7,0,0
+1797360063166,11,subida documento,201,Created,escritura 1-12,text,true,,374,249156,20,20,http://localhost:4445/documentos,11,0,0
+1797360063181,22,edicion examen (PUT),200,OK,escritura 1-20,text,true,,491,597,20,20,http://localhost:4445/examenes/188,22,0,0
+1797360063181,24,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,539,20,20,http://localhost:4445/documentos/180,24,0,0
+1797360063181,25,baja documento (DELETE),200,OK,escritura 1-19,text,true,,283,539,20,20,http://localhost:4445/documentos/179,25,0,0
+1797360063181,25,edicion examen (PUT),200,OK,escritura 1-10,text,true,,491,597,20,20,http://localhost:4445/examenes/189,25,0,0
+1797360063181,26,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,537,20,20,http://localhost:4445/examenes/178,26,0,0
+1797360063181,28,subida documento,201,Created,escritura 1-17,text,true,,374,249156,20,20,http://localhost:4445/documentos,28,0,0
+1797360063197,23,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,539,20,20,http://localhost:4445/documentos/182,23,0,0
+1797360063197,32,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,539,20,20,http://localhost:4445/documentos/181,32,0,0
+1797360063274,14,edicion examen (PUT),200,OK,escritura 1-15,text,true,,491,597,20,20,http://localhost:4445/examenes/190,14,0,0
+1797360063274,15,alta examen (POST),201,Created,escritura 1-8,text,true,,460,579,20,20,http://localhost:4445/examenes,15,0,0
+1797360063274,16,edicion examen (PUT),200,OK,escritura 1-5,text,true,,490,596,20,20,http://localhost:4445/examenes/191,16,0,0
+1797360063274,16,alta examen (POST),201,Created,escritura 1-18,text,true,,461,580,20,20,http://localhost:4445/examenes,16,0,0
+1797360063274,19,subida documento,201,Created,escritura 1-7,text,true,,374,249146,20,20,http://localhost:4445/documentos,19,0,0
+1797360063274,20,subida documento,201,Created,escritura 1-2,text,true,,374,249181,20,20,http://localhost:4445/documentos,20,0,0
+1797360063319,7,login,200,OK,escritura 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360063335,7,alta examen (POST),201,Created,escritura 1-13,text,true,,461,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360063349,8,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,537,20,20,http://localhost:4445/examenes/179,8,0,0
+1797360063349,8,alta examen (POST),201,Created,escritura 1-3,text,true,,460,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360063427,12,login,200,OK,escritura 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360063488,18,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,539,20,20,http://localhost:4445/documentos/183,18,0,0
+1797360063503,61,subida documento,201,Created,escritura 1-20,text,true,,374,249146,20,20,http://localhost:4445/documentos,61,0,0
+1797360063518,50,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,537,20,20,http://localhost:4445/examenes/182,50,0,0
+1797360063518,56,baja examen (DELETE),200,OK,escritura 1-19,text,true,,283,537,20,20,http://localhost:4445/examenes/181,56,0,0
+1797360063519,56,login,200,OK,escritura 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,56,0,0
+1797360063518,70,baja documento (DELETE),200,OK,escritura 1-17,text,true,,283,539,20,20,http://localhost:4445/documentos/184,70,0,0
+1797360063518,71,subida documento,201,Created,escritura 1-10,text,true,,374,249161,20,20,http://localhost:4445/documentos,70,0,0
+1797360063535,56,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,537,20,20,http://localhost:4445/examenes/180,56,0,0
+1797360063534,58,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,537,20,20,http://localhost:4445/examenes/183,58,0,0
+1797360063596,68,edicion examen (PUT),200,OK,escritura 1-8,text,true,,490,596,20,20,http://localhost:4445/examenes/192,68,0,0
+1797360063596,70,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,539,20,20,http://localhost:4445/documentos/186,70,0,0
+1797360063596,71,edicion examen (PUT),200,OK,escritura 1-18,text,true,,491,597,20,20,http://localhost:4445/examenes/193,71,0,0
+1797360063596,78,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,539,20,20,http://localhost:4445/documentos/185,78,0,0
+1797360063596,83,subida documento,201,Created,escritura 1-5,text,true,,374,249151,20,20,http://localhost:4445/documentos,83,0,0
+1797360063596,84,subida documento,201,Created,escritura 1-15,text,true,,374,249136,20,20,http://localhost:4445/documentos,84,0,0
+1797360063657,38,login,200,OK,escritura 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,38,0,0
+1797360063642,53,edicion examen (PUT),200,OK,escritura 1-13,text,true,,491,597,20,20,http://localhost:4445/examenes/194,53,0,0
+1797360063626,70,alta examen (POST),201,Created,escritura 1-16,text,true,,461,580,20,20,http://localhost:4445/examenes,70,0,0
+1797360063658,38,edicion examen (PUT),200,OK,escritura 1-3,text,true,,490,596,20,20,http://localhost:4445/examenes/195,38,0,0
+1797360063749,13,alta examen (POST),201,Created,escritura 1-11,text,true,,461,580,20,20,http://localhost:4445/examenes,13,0,0
+1797360063811,10,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,537,20,20,http://localhost:4445/examenes/185,10,0,0
+1797360063871,18,login,200,OK,escritura 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,18,0,0
+1797360063871,25,baja documento (DELETE),200,OK,escritura 1-20,text,true,,283,539,20,20,http://localhost:4445/documentos/187,24,0,0
+1797360063886,15,login,200,OK,escritura 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1797360063886,17,alta examen (POST),201,Created,escritura 1-6,text,true,,460,579,20,20,http://localhost:4445/examenes,17,0,0
+1797360063902,35,login,200,OK,escritura 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,35,0,0
+1797360063902,36,baja examen (DELETE),200,OK,escritura 1-17,text,true,,283,537,20,20,http://localhost:4445/examenes/184,36,0,0
+1797360063902,37,login,200,OK,escritura 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,37,0,0
+1797360063902,39,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,539,20,20,http://localhost:4445/documentos/188,39,0,0
+1797360063978,85,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,537,20,20,http://localhost:4445/examenes/187,85,0,0
+1797360063978,86,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,537,20,20,http://localhost:4445/examenes/186,86,0,0
+1797360063978,92,subida documento,201,Created,escritura 1-8,text,true,,374,249176,20,20,http://localhost:4445/documentos,92,0,0
+1797360064008,71,subida documento,201,Created,escritura 1-3,text,true,,374,249141,20,20,http://localhost:4445/documentos,71,0,0
+1797360063978,102,subida documento,201,Created,escritura 1-18,text,true,,374,249161,20,20,http://localhost:4445/documentos,102,0,0
+1797360063993,88,baja documento (DELETE),200,OK,escritura 1-15,text,true,,283,539,20,20,http://localhost:4445/documentos/190,88,0,0
+1797360064008,73,edicion examen (PUT),200,OK,escritura 1-16,text,true,,491,597,20,20,http://localhost:4445/examenes/196,73,0,0
+1797360064008,74,alta examen (POST),201,Created,escritura 1-1,text,true,,460,579,20,20,http://localhost:4445/examenes,74,0,0
+1797360063993,112,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,539,20,20,http://localhost:4445/documentos/189,112,0,0
+1797360064069,40,edicion examen (PUT),200,OK,escritura 1-11,text,true,,491,597,20,20,http://localhost:4445/examenes/197,40,0,0
+1797360064130,15,login,200,OK,escritura 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1797360064008,137,subida documento,201,Created,escritura 1-13,text,true,,374,249171,20,20,http://localhost:4445/documentos,137,0,0
+1797360064193,10,alta examen (POST),201,Created,escritura 1-14,text,true,,461,580,20,20,http://localhost:4445/examenes,10,0,0
+1797360064208,17,edicion examen (PUT),200,OK,escritura 1-6,text,true,,490,596,20,20,http://localhost:4445/examenes/198,17,0,0
+1797360064208,17,alta examen (POST),201,Created,escritura 1-19,text,true,,461,580,20,20,http://localhost:4445/examenes,17,0,0
+1797360064208,18,baja examen (DELETE),200,OK,escritura 1-20,text,true,,283,537,20,20,http://localhost:4445/examenes/188,18,0,0
+1797360064240,15,alta examen (POST),201,Created,escritura 1-4,text,true,,460,579,20,20,http://localhost:4445/examenes,15,0,0
+1797360064240,15,login,200,OK,escritura 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1797360064240,20,alta examen (POST),201,Created,escritura 1-9,text,true,,460,579,20,20,http://localhost:4445/examenes,20,0,0
+1797360064255,7,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,537,20,20,http://localhost:4445/examenes/189,7,0,0
+1797360064379,20,login,200,OK,escritura 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,20,0,0
+1797360064379,20,login,200,OK,escritura 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,20,0,0
+1797360064379,31,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,539,20,20,http://localhost:4445/documentos/191,31,0,0
+1797360064395,28,subida documento,201,Created,escritura 1-16,text,true,,374,249171,20,20,http://localhost:4445/documentos,28,0,0
+1797360064395,28,baja examen (DELETE),200,OK,escritura 1-15,text,true,,283,537,20,20,http://localhost:4445/examenes/190,28,0,0
+1797360064395,29,edicion examen (PUT),200,OK,escritura 1-1,text,true,,490,596,20,20,http://localhost:4445/examenes/199,29,0,0
+1797360064410,18,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,537,20,20,http://localhost:4445/examenes/191,18,0,0
+1797360064395,34,baja documento (DELETE),200,OK,escritura 1-18,text,true,,283,539,20,20,http://localhost:4445/documentos/192,34,0,0
+1797360064395,36,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,539,20,20,http://localhost:4445/documentos/193,36,0,0
+1797360064410,34,subida documento,201,Created,escritura 1-11,text,true,,374,249151,20,20,http://localhost:4445/documentos,34,0,0
+1797360064457,12,alta examen (POST),201,Created,escritura 1-12,text,true,,461,580,20,20,http://localhost:4445/examenes,12,0,0
+1797360064457,14,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,539,20,20,http://localhost:4445/documentos/194,14,0,0
+1797360064504,7,edicion examen (PUT),200,OK,escritura 1-14,text,true,,491,597,20,20,http://localhost:4445/examenes/200,7,0,0
+1797360064534,11,login,200,OK,escritura 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1797360064534,12,edicion examen (PUT),200,OK,escritura 1-19,text,true,,491,597,20,20,http://localhost:4445/examenes/201,12,0,0
+1797360064534,17,subida documento,201,Created,escritura 1-6,text,true,,374,249141,20,20,http://localhost:4445/documentos,17,0,0
+1797360064564,10,login,200,OK,escritura 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360064564,10,alta examen (POST),201,Created,escritura 1-17,text,true,,461,580,20,20,http://localhost:4445/examenes,10,0,0
+1797360064564,11,edicion examen (PUT),200,OK,escritura 1-9,text,true,,490,596,20,20,http://localhost:4445/examenes/203,11,0,0
+1797360064564,12,edicion examen (PUT),200,OK,escritura 1-4,text,true,,490,596,20,20,http://localhost:4445/examenes/202,12,0,0
+1797360064703,8,alta examen (POST),201,Created,escritura 1-7,text,true,,460,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360064703,8,alta examen (POST),201,Created,escritura 1-2,text,true,,460,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360064718,7,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,537,20,20,http://localhost:4445/examenes/192,7,0,0
+1797360064734,10,login,200,OK,escritura 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360064734,12,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,537,20,20,http://localhost:4445/examenes/195,12,0,0
+1797360064734,12,baja examen (DELETE),200,OK,escritura 1-18,text,true,,283,537,20,20,http://localhost:4445/examenes/193,12,0,0
+1797360064734,12,login,200,OK,escritura 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,12,0,0
+1797360064734,19,baja documento (DELETE),200,OK,escritura 1-16,text,true,,283,539,20,20,http://localhost:4445/documentos/195,19,0,0
+1797360064734,19,subida documento,201,Created,escritura 1-1,text,true,,374,249136,20,20,http://localhost:4445/documentos,19,0,0
+1797360064750,11,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,539,20,20,http://localhost:4445/documentos/196,11,0,0
+1797360064780,8,edicion examen (PUT),200,OK,escritura 1-12,text,true,,491,597,20,20,http://localhost:4445/examenes/204,8,0,0
+1797360064780,9,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,537,20,20,http://localhost:4445/examenes/194,9,0,0
+1797360064812,14,subida documento,201,Created,escritura 1-14,text,true,,374,249161,20,20,http://localhost:4445/documentos,14,0,0
+1797360064859,16,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,539,20,20,http://localhost:4445/documentos/197,16,0,0
+1797360064859,17,subida documento,201,Created,escritura 1-19,text,true,,374,249146,20,20,http://localhost:4445/documentos,17,0,0
+1797360064859,17,alta examen (POST),201,Created,escritura 1-20,text,true,,461,580,20,20,http://localhost:4445/examenes,17,0,0
+1797360064875,8,edicion examen (PUT),200,OK,escritura 1-17,text,true,,491,597,20,20,http://localhost:4445/examenes/205,8,0,0
+1797360064875,9,alta examen (POST),201,Created,escritura 1-10,text,true,,461,580,20,20,http://localhost:4445/examenes,9,0,0
+1797360064890,16,subida documento,201,Created,escritura 1-9,text,true,,374,249131,20,20,http://localhost:4445/documentos,16,0,0
+1797360064890,16,subida documento,201,Created,escritura 1-4,text,true,,374,249156,20,20,http://localhost:4445/documentos,16,0,0
+1797360065013,9,edicion examen (PUT),200,OK,escritura 1-7,text,true,,490,596,20,20,http://localhost:4445/examenes/206,9,0,0
+1797360065013,9,edicion examen (PUT),200,OK,escritura 1-2,text,true,,490,596,20,20,http://localhost:4445/examenes/207,9,0,0
+1797360065028,7,login,200,OK,escritura 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360065060,13,login,200,OK,escritura 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1797360065060,13,baja examen (DELETE),200,OK,escritura 1-16,text,true,,283,537,20,20,http://localhost:4445/examenes/196,13,0,0
+1797360065060,14,login,200,OK,escritura 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1797360065060,14,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,539,20,20,http://localhost:4445/documentos/198,14,0,0
+1797360065060,15,alta examen (POST),201,Created,escritura 1-5,text,true,,460,579,20,20,http://localhost:4445/examenes,15,0,0
+1797360065060,17,alta examen (POST),201,Created,escritura 1-15,text,true,,461,580,20,20,http://localhost:4445/examenes,17,0,0
+1797360065075,5,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,537,20,20,http://localhost:4445/examenes/197,5,0,0
+1797360065090,9,login,200,OK,escritura 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360065090,13,subida documento,201,Created,escritura 1-12,text,true,,374,249181,20,20,http://localhost:4445/documentos,13,0,0
+1797360065137,11,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,539,20,20,http://localhost:4445/documentos/199,11,0,0
+1797360065183,14,edicion examen (PUT),200,OK,escritura 1-20,text,true,,491,597,20,20,http://localhost:4445/examenes/208,14,0,0
+1797360065183,14,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,537,20,20,http://localhost:4445/examenes/198,14,0,0
+1797360065183,16,baja documento (DELETE),200,OK,escritura 1-19,text,true,,283,539,20,20,http://localhost:4445/documentos/200,16,0,0
+1797360065183,19,subida documento,201,Created,escritura 1-17,text,true,,374,249136,20,20,http://localhost:4445/documentos,19,0,0
+1797360065198,7,edicion examen (PUT),200,OK,escritura 1-10,text,true,,491,597,20,20,http://localhost:4445/examenes/209,7,0,0
+1797360065214,13,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,539,20,20,http://localhost:4445/documentos/201,13,0,0
+1797360065214,14,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,539,20,20,http://localhost:4445/documentos/202,14,0,0
+1797360065324,16,subida documento,201,Created,escritura 1-2,text,true,,374,249141,20,20,http://localhost:4445/documentos,16,0,0
+1797360065324,17,subida documento,201,Created,escritura 1-7,text,true,,374,249181,20,20,http://localhost:4445/documentos,17,0,0
+1797360065340,15,alta examen (POST),201,Created,escritura 1-8,text,true,,460,579,20,20,http://localhost:4445/examenes,15,0,0
+1797360065386,10,login,200,OK,escritura 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360065386,11,alta examen (POST),201,Created,escritura 1-3,text,true,,460,579,20,20,http://localhost:4445/examenes,11,0,0
+1797360065386,11,login,200,OK,escritura 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1797360065386,11,edicion examen (PUT),200,OK,escritura 1-15,text,true,,491,597,20,20,http://localhost:4445/examenes/210,11,0,0
+1797360065386,11,edicion examen (PUT),200,OK,escritura 1-5,text,true,,490,596,20,20,http://localhost:4445/examenes/211,11,0,0
+1797360065386,12,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,537,20,20,http://localhost:4445/examenes/199,12,0,0
+1797360065386,12,alta examen (POST),201,Created,escritura 1-18,text,true,,461,580,20,20,http://localhost:4445/examenes,12,0,0
+1797360065401,6,alta examen (POST),201,Created,escritura 1-13,text,true,,461,580,20,20,http://localhost:4445/examenes,6,0,0
+1797360065416,11,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,539,20,20,http://localhost:4445/documentos/203,11,0,0
+1797360065463,8,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,537,20,20,http://localhost:4445/examenes/200,8,0,0
+1797360065510,17,baja examen (DELETE),200,OK,escritura 1-19,text,true,,283,537,20,20,http://localhost:4445/examenes/201,17,0,0
+1797360065510,17,baja documento (DELETE),200,OK,escritura 1-17,text,true,,283,539,20,20,http://localhost:4445/documentos/204,17,0,0
+1797360065510,18,subida documento,201,Created,escritura 1-20,text,true,,374,249156,20,20,http://localhost:4445/documentos,18,0,0
+1797360065510,19,login,200,OK,escritura 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,19,0,0
+1797360065510,19,subida documento,201,Created,escritura 1-10,text,true,,374,249136,20,20,http://localhost:4445/documentos,19,0,0
+1797360065541,7,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,537,20,20,http://localhost:4445/examenes/202,7,0,0
+1797360065541,8,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,537,20,20,http://localhost:4445/examenes/203,8,0,0
+1797360065650,13,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,539,20,20,http://localhost:4445/documentos/206,13,0,0
+1797360065650,18,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,539,20,20,http://localhost:4445/documentos/205,18,0,0
+1797360065665,14,edicion examen (PUT),200,OK,escritura 1-8,text,true,,490,596,20,20,http://localhost:4445/examenes/212,14,0,0
+1797360065711,18,edicion examen (PUT),200,OK,escritura 1-18,text,true,,491,597,20,20,http://localhost:4445/examenes/214,18,0,0
+1797360065711,18,login,200,OK,escritura 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,18,0,0
+1797360065711,21,edicion examen (PUT),200,OK,escritura 1-13,text,true,,491,597,20,20,http://localhost:4445/examenes/215,21,0,0
+1797360065711,21,alta examen (POST),201,Created,escritura 1-16,text,true,,461,580,20,20,http://localhost:4445/examenes,21,0,0
+1797360065711,21,edicion examen (PUT),200,OK,escritura 1-3,text,true,,490,596,20,20,http://localhost:4445/examenes/213,21,0,0
+1797360065711,22,alta examen (POST),201,Created,escritura 1-11,text,true,,461,580,20,20,http://localhost:4445/examenes,22,0,0
+1797360065711,25,subida documento,201,Created,escritura 1-5,text,true,,374,249156,20,20,http://localhost:4445/documentos,25,0,0
+1797360065711,26,subida documento,201,Created,escritura 1-15,text,true,,374,249146,20,20,http://localhost:4445/documentos,26,0,0
+1797360065728,10,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,537,20,20,http://localhost:4445/examenes/204,10,0,0
+1797360065773,6,login,200,OK,escritura 1-14,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360065835,17,baja documento (DELETE),200,OK,escritura 1-20,text,true,,283,539,20,20,http://localhost:4445/documentos/207,17,0,0
+1797360065835,17,alta examen (POST),201,Created,escritura 1-6,text,true,,460,579,20,20,http://localhost:4445/examenes,17,0,0
+1797360065835,18,login,200,OK,escritura 1-19,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,18,0,0
+1797360065835,19,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,539,20,20,http://localhost:4445/documentos/208,19,0,0
+1797360065835,20,baja examen (DELETE),200,OK,escritura 1-17,text,true,,283,537,20,20,http://localhost:4445/examenes/205,20,0,0
+1797360065851,6,login,200,OK,escritura 1-9,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360065851,7,login,200,OK,escritura 1-4,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360065973,8,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,537,20,20,http://localhost:4445/examenes/206,8,0,0
+1797360065973,10,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,537,20,20,http://localhost:4445/examenes/207,10,0,0
+1797360065989,10,subida documento,201,Created,escritura 1-8,text,true,,374,249156,20,20,http://localhost:4445/documentos,10,0,0
+1797360066034,18,edicion examen (PUT),200,OK,escritura 1-16,text,true,,491,597,20,20,http://localhost:4445/examenes/216,18,0,0
+1797360066034,24,alta examen (POST),201,Created,escritura 1-1,text,true,,460,579,20,20,http://localhost:4445/examenes,24,0,0
+1797360066034,26,edicion examen (PUT),200,OK,escritura 1-11,text,true,,491,597,20,20,http://localhost:4445/examenes/217,26,0,0
+1797360066034,26,subida documento,201,Created,escritura 1-13,text,true,,374,249171,20,20,http://localhost:4445/documentos,26,0,0
+1797360066034,38,subida documento,201,Created,escritura 1-3,text,true,,374,249156,20,20,http://localhost:4445/documentos,38,0,0
+1797360066034,39,subida documento,201,Created,escritura 1-18,text,true,,374,249176,20,20,http://localhost:4445/documentos,39,0,0
+1797360066050,24,baja documento (DELETE),200,OK,escritura 1-15,text,true,,283,539,20,20,http://localhost:4445/documentos/210,24,0,0
+1797360066050,24,baja documento (DELETE),200,OK,escritura 1-5,text,true,,283,539,20,20,http://localhost:4445/documentos/209,24,0,0
+1797360066050,31,login,200,OK,escritura 1-12,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,31,0,0
+1797360066081,7,alta examen (POST),201,Created,escritura 1-14,text,true,,461,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360066157,11,login,200,OK,escritura 1-17,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,11,0,0
+1797360066157,11,baja examen (DELETE),200,OK,escritura 1-10,text,true,,283,537,20,20,http://localhost:4445/examenes/209,11,0,0
+1797360066157,12,edicion examen (PUT),200,OK,escritura 1-6,text,true,,490,596,20,20,http://localhost:4445/examenes/218,12,0,0
+1797360066157,12,alta examen (POST),201,Created,escritura 1-19,text,true,,461,580,20,20,http://localhost:4445/examenes,12,0,0
+1797360066157,12,baja examen (DELETE),200,OK,escritura 1-20,text,true,,283,537,20,20,http://localhost:4445/examenes/208,12,0,0
+1797360066172,7,alta examen (POST),201,Created,escritura 1-4,text,true,,460,579,20,20,http://localhost:4445/examenes,7,0,0
+1797360066172,8,alta examen (POST),201,Created,escritura 1-9,text,true,,460,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360066295,7,login,200,OK,escritura 1-2,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360066295,7,login,200,OK,escritura 1-7,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,7,0,0
+1797360066310,11,baja documento (DELETE),200,OK,escritura 1-8,text,true,,283,539,20,20,http://localhost:4445/documentos/211,11,0,0
+1797360066357,12,subida documento,201,Created,escritura 1-16,text,true,,374,249156,20,20,http://localhost:4445/documentos,12,0,0
+1797360066372,15,baja documento (DELETE),200,OK,escritura 1-3,text,true,,283,539,20,20,http://localhost:4445/documentos/213,15,0,0
+1797360066372,15,baja documento (DELETE),200,OK,escritura 1-13,text,true,,283,539,20,20,http://localhost:4445/documentos/212,15,0,0
+1797360066372,16,edicion examen (PUT),200,OK,escritura 1-1,text,true,,490,596,20,20,http://localhost:4445/examenes/219,16,0,0
+1797360066372,22,subida documento,201,Created,escritura 1-11,text,true,,374,249151,20,20,http://localhost:4445/documentos,22,0,0
+1797360066388,11,alta examen (POST),201,Created,escritura 1-12,text,true,,461,580,20,20,http://localhost:4445/examenes,11,0,0
+1797360066388,11,baja examen (DELETE),200,OK,escritura 1-15,text,true,,283,537,20,20,http://localhost:4445/examenes/210,11,0,0
+1797360066388,14,baja documento (DELETE),200,OK,escritura 1-18,text,true,,283,539,20,20,http://localhost:4445/documentos/214,14,0,0
+1797360066388,14,baja examen (DELETE),200,OK,escritura 1-5,text,true,,283,537,20,20,http://localhost:4445/examenes/211,14,0,0
+1797360066403,15,edicion examen (PUT),200,OK,escritura 1-14,text,true,,491,597,20,20,http://localhost:4445/examenes/220,15,0,0
+1797360066480,15,login,200,OK,escritura 1-20,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1797360066480,15,login,200,OK,escritura 1-10,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,15,0,0
+1797360066480,17,alta examen (POST),201,Created,escritura 1-17,text,true,,461,580,20,20,http://localhost:4445/examenes,17,0,0
+1797360066480,17,edicion examen (PUT),200,OK,escritura 1-19,text,true,,491,597,20,20,http://localhost:4445/examenes/221,17,0,0
+1797360066480,17,edicion examen (PUT),200,OK,escritura 1-4,text,true,,490,596,20,20,http://localhost:4445/examenes/222,17,0,0
+1797360066480,20,subida documento,201,Created,escritura 1-6,text,true,,374,249176,20,20,http://localhost:4445/documentos,20,0,0
+1797360066494,7,edicion examen (PUT),200,OK,escritura 1-9,text,true,,490,596,20,20,http://localhost:4445/examenes/223,7,0,0
+1797360066617,8,alta examen (POST),201,Created,escritura 1-2,text,true,,460,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360066617,8,alta examen (POST),201,Created,escritura 1-7,text,true,,460,579,20,20,http://localhost:4445/examenes,8,0,0
+1797360066632,7,baja examen (DELETE),200,OK,escritura 1-8,text,true,,283,537,20,20,http://localhost:4445/examenes/212,7,0,0
+1797360066679,13,baja documento (DELETE),200,OK,escritura 1-16,text,true,,283,539,20,20,http://localhost:4445/documentos/215,13,0,0
+1797360066695,11,baja examen (DELETE),200,OK,escritura 1-3,text,true,,283,537,20,20,http://localhost:4445/examenes/213,11,0,0
+1797360066695,14,baja examen (DELETE),200,OK,escritura 1-13,text,true,,283,537,20,20,http://localhost:4445/examenes/215,14,0,0
+1797360066695,15,baja documento (DELETE),200,OK,escritura 1-11,text,true,,283,539,20,20,http://localhost:4445/documentos/216,15,0,0
+1797360066695,19,subida documento,201,Created,escritura 1-1,text,true,,374,249141,20,20,http://localhost:4445/documentos,19,0,0
+1797360066710,8,login,200,OK,escritura 1-5,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360066710,8,baja examen (DELETE),200,OK,escritura 1-18,text,true,,283,537,20,20,http://localhost:4445/examenes/214,8,0,0
+1797360066710,9,login,200,OK,escritura 1-15,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,9,0,0
+1797360066710,9,edicion examen (PUT),200,OK,escritura 1-12,text,true,,491,597,20,20,http://localhost:4445/examenes/224,9,0,0
+1797360066725,12,subida documento,201,Created,escritura 1-14,text,true,,374,249156,20,20,http://localhost:4445/documentos,12,0,0
+1797360066802,21,edicion examen (PUT),200,OK,escritura 1-17,text,true,,491,597,20,20,http://localhost:4445/examenes/225,21,0,0
+1797360066802,21,baja documento (DELETE),200,OK,escritura 1-6,text,true,,283,539,20,20,http://localhost:4445/documentos/217,21,0,0
+1797360066802,21,alta examen (POST),201,Created,escritura 1-10,text,true,,461,580,20,20,http://localhost:4445/examenes,21,0,0
+1797360066802,23,alta examen (POST),201,Created,escritura 1-20,text,true,,461,580,20,20,http://localhost:4445/examenes,23,0,0
+1797360066802,27,subida documento,201,Created,escritura 1-19,text,true,,374,249171,20,20,http://localhost:4445/documentos,27,0,0
+1797360066802,35,subida documento,201,Created,escritura 1-9,text,true,,374,249181,20,20,http://localhost:4445/documentos,35,0,0
+1797360066802,35,subida documento,201,Created,escritura 1-4,text,true,,374,249176,20,20,http://localhost:4445/documentos,35,0,0
+1797360066927,9,edicion examen (PUT),200,OK,escritura 1-2,text,true,,490,596,20,20,http://localhost:4445/examenes/226,9,0,0
+1797360066927,9,edicion examen (PUT),200,OK,escritura 1-7,text,true,,490,596,20,20,http://localhost:4445/examenes/227,9,0,0
+1797360066943,6,login,200,OK,escritura 1-8,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,6,0,0
+1797360067004,6,baja examen (DELETE),200,OK,escritura 1-16,text,true,,283,537,20,20,http://localhost:4445/examenes/216,6,0,0
+1797360067019,13,login,200,OK,escritura 1-3,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,13,0,0
+1797360067019,14,alta examen (POST),201,Created,escritura 1-15,text,true,,461,580,20,20,http://localhost:4445/examenes,14,0,0
+1797360067019,16,login,200,OK,escritura 1-13,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,16,0,0
+1797360067019,16,login,200,OK,escritura 1-18,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,16,0,0
+1797360067019,24,baja examen (DELETE),200,OK,escritura 1-11,text,true,,283,537,20,20,http://localhost:4445/examenes/217,24,0,0
+1797360067019,24,alta examen (POST),201,Created,escritura 1-5,text,true,,460,579,20,20,http://localhost:4445/examenes,24,0,0
+1797360067019,26,baja documento (DELETE),200,OK,escritura 1-1,text,true,,283,539,20,20,http://localhost:4445/documentos/218,26,0,0
+1797360067037,24,subida documento,201,Created,escritura 1-12,text,true,,374,249166,20,20,http://localhost:4445/documentos,24,0,0
+1797360067050,19,baja documento (DELETE),200,OK,escritura 1-14,text,true,,283,539,20,20,http://localhost:4445/documentos/219,19,0,0
+1797360067128,17,baja examen (DELETE),200,OK,escritura 1-6,text,true,,283,537,20,20,http://localhost:4445/examenes/218,17,0,0
+1797360067128,23,edicion examen (PUT),200,OK,escritura 1-20,text,true,,491,597,20,20,http://localhost:4445/examenes/229,22,0,0
+1797360067128,23,edicion examen (PUT),200,OK,escritura 1-10,text,true,,491,597,20,20,http://localhost:4445/examenes/228,23,0,0
+1797360067128,26,subida documento,201,Created,escritura 1-17,text,true,,374,249166,20,20,http://localhost:4445/documentos,26,0,0
+1797360067143,25,baja documento (DELETE),200,OK,escritura 1-4,text,true,,283,539,20,20,http://localhost:4445/documentos/222,25,0,0
+1797360067143,25,baja documento (DELETE),200,OK,escritura 1-9,text,true,,283,539,20,20,http://localhost:4445/documentos/221,25,0,0
+1797360067143,26,baja documento (DELETE),200,OK,escritura 1-19,text,true,,283,539,20,20,http://localhost:4445/documentos/220,26,0,0
+1797360067236,16,subida documento,201,Created,escritura 1-2,text,true,,374,249161,20,20,http://localhost:4445/documentos,16,0,0
+1797360067237,15,subida documento,201,Created,escritura 1-7,text,true,,374,249166,20,20,http://localhost:4445/documentos,15,0,0
+1797360067252,5,alta examen (POST),201,Created,escritura 1-8,text,true,,460,579,20,20,http://localhost:4445/examenes,5,0,0
+1797360067313,8,login,200,OK,escritura 1-16,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,8,0,0
+1797360067344,14,login,200,OK,escritura 1-11,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,14,0,0
+1797360067344,15,edicion examen (PUT),200,OK,escritura 1-15,text,true,,491,597,20,20,http://localhost:4445/examenes/230,15,0,0
+1797360067344,15,alta examen (POST),201,Created,escritura 1-3,text,true,,460,579,20,20,http://localhost:4445/examenes,15,0,0
+1797360067344,16,edicion examen (PUT),200,OK,escritura 1-5,text,true,,490,596,20,20,http://localhost:4445/examenes/231,16,0,0
+1797360067344,16,alta examen (POST),201,Created,escritura 1-18,text,true,,461,580,20,20,http://localhost:4445/examenes,16,0,0
+1797360067344,17,alta examen (POST),201,Created,escritura 1-13,text,true,,461,580,20,20,http://localhost:4445/examenes,17,0,0
+1797360067359,8,baja examen (DELETE),200,OK,escritura 1-1,text,true,,283,537,20,20,http://localhost:4445/examenes/219,8,0,0
+1797360067375,10,baja examen (DELETE),200,OK,escritura 1-14,text,true,,283,537,20,20,http://localhost:4445/examenes/220,10,0,0
+1797360067375,11,baja documento (DELETE),200,OK,escritura 1-12,text,true,,283,539,20,20,http://localhost:4445/documentos/223,11,0,0
+1797360067452,10,login,200,OK,escritura 1-6,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,10,0,0
+1797360067452,14,subida documento,201,Created,escritura 1-10,text,true,,374,249176,20,20,http://localhost:4445/documentos,14,0,0
+1797360067452,15,subida documento,201,Created,escritura 1-20,text,true,,374,249151,20,20,http://localhost:4445/documentos,15,0,0
+1797360067467,10,baja documento (DELETE),200,OK,escritura 1-17,text,true,,283,539,20,20,http://localhost:4445/documentos/224,10,0,0
+1797360067483,8,baja examen (DELETE),200,OK,escritura 1-9,text,true,,283,537,20,20,http://localhost:4445/examenes/223,8,0,0
+1797360067483,8,baja examen (DELETE),200,OK,escritura 1-19,text,true,,283,537,20,20,http://localhost:4445/examenes/221,8,0,0
+1797360067483,8,baja examen (DELETE),200,OK,escritura 1-4,text,true,,283,537,20,20,http://localhost:4445/examenes/222,8,0,0
+1797360067561,15,edicion examen (PUT),200,OK,escritura 1-8,text,true,,490,596,20,20,http://localhost:4445/examenes/232,15,0,0
+1797360067561,15,baja documento (DELETE),200,OK,escritura 1-2,text,true,,283,539,20,20,http://localhost:4445/documentos/225,15,0,0
+1797360067561,16,baja documento (DELETE),200,OK,escritura 1-7,text,true,,283,539,20,20,http://localhost:4445/documentos/226,16,0,0
+1797360067623,7,alta examen (POST),201,Created,escritura 1-16,text,true,,461,580,20,20,http://localhost:4445/examenes,7,0,0
+1797360067669,21,login,200,OK,escritura 1-1,text,true,,584,235,20,20,http://localhost:4445/autenticacion/login,21,0,0
+1797360067669,21,edicion examen (PUT),200,OK,escritura 1-3,text,true,,490,596,20,20,http://localhost:4445/examenes/233,21,0,0
+1797360067669,22,edicion examen (PUT),200,OK,escritura 1-18,text,true,,491,597,20,20,http://localhost:4445/examenes/235,22,0,0
+1797360067669,23,alta examen (POST),201,Created,escritura 1-11,text,true,,461,580,17,17,http://localhost:4445/examenes,23,0,0
+1797360067669,23,edicion examen (PUT),200,OK,escritura 1-13,text,true,,491,597,16,16,http://localhost:4445/examenes/234,23,0,0
+1797360067669,27,subida documento,201,Created,escritura 1-5,text,true,,374,249131,15,15,http://localhost:4445/documentos,27,0,0
+1797360067669,28,subida documento,201,Created,escritura 1-15,text,true,,374,249141,14,14,http://localhost:4445/documentos,28,0,0
+1797360067699,6,login,200,OK,escritura 1-14,text,true,,584,235,13,13,http://localhost:4445/autenticacion/login,6,0,0
+1797360067699,6,baja examen (DELETE),200,OK,escritura 1-12,text,true,,283,537,13,13,http://localhost:4445/examenes/224,6,0,0
+1797360067763,7,alta examen (POST),201,Created,escritura 1-6,text,true,,460,579,11,11,http://localhost:4445/examenes,7,0,0
+1797360067778,16,baja documento (DELETE),200,OK,escritura 1-20,text,true,,283,539,10,10,http://localhost:4445/documentos/228,16,0,0
+1797360067778,16,baja examen (DELETE),200,OK,escritura 1-17,text,true,,283,537,10,10,http://localhost:4445/examenes/225,16,0,0
+1797360067778,18,baja documento (DELETE),200,OK,escritura 1-10,text,true,,283,539,8,8,http://localhost:4445/documentos/227,18,0,0
+1797360067793,8,login,200,OK,escritura 1-4,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,8,0,0
+1797360067793,8,login,200,OK,escritura 1-9,text,true,,584,235,7,7,http://localhost:4445/autenticacion/login,8,0,0
+1797360067793,9,login,200,OK,escritura 1-19,text,true,,584,235,5,5,http://localhost:4445/autenticacion/login,9,0,0
+1797360067885,8,baja examen (DELETE),200,OK,escritura 1-2,text,true,,283,537,4,4,http://localhost:4445/examenes/226,8,0,0
+1797360067885,9,baja examen (DELETE),200,OK,escritura 1-7,text,true,,283,537,4,4,http://localhost:4445/examenes/227,9,0,0
+1797360067885,13,subida documento,201,Created,escritura 1-8,text,true,,374,249166,2,2,http://localhost:4445/documentos,13,0,0
+1797360067931,7,edicion examen (PUT),200,OK,escritura 1-16,text,true,,491,597,1,1,http://localhost:4445/examenes/236,7,0,0

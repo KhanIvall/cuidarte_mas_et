@@ -1,0 +1,61 @@
+[
+  {
+    "navegador": "chromium-pw",
+    "version": "160.0.8195.19",
+    "ancho": 1440,
+    "carga_login_ms": 888,
+    "overflow_horizontal": false,
+    "url_tras_login": "/home",
+    "ok": true
+  },
+  {
+    "navegador": "chromium-pw",
+    "version": "160.0.8195.19",
+    "ancho": 768,
+    "carga_login_ms": 786,
+    "overflow_horizontal": false,
+    "url_tras_login": "/home",
+    "ok": true
+  },
+  {
+    "navegador": "chromium-pw",
+    "version": "160.0.8195.19",
+    "ancho": 390,
+    "carga_login_ms": 749,
+    "overflow_horizontal": false,
+    "url_tras_login": "/home",
+    "ok": true
+  },
+  {
+    "navegador": "firefox",
+    "version": "162.0",
+    "ancho": 1440,
+    "carga_login_ms": 6012,
+    "overflow_horizontal": false,
+    "url_tras_login": "/home",
+    "ok": true
+  },
+  {
+    "navegador": "firefox",
+    "version": "162.0",
+    "ancho": 768,
+    "carga_login_ms": 1118,
+    "overflow_horizontal": false,
+    "url_tras_login": "/home",
+    "ok": true
+  },
+  {
+    "navegador": "firefox",
+    "version": "162.0",
+    "ancho": 390,
+    "carga_login_ms": 1113,
+    "overflow_horizontal": false,
+    "url_tras_login": "/home",
+    "ok": true
+  },
+  {
+    "navegador": "webkit",
+    "ok": false,
+    "error": "browserType.launch: Host system is missing dependencies!  Full list of missing libraries:     lcms2-2.dll"
+  }
+]
