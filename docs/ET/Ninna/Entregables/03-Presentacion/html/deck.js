@@ -255,7 +255,8 @@
         it("02-medico-pacientes.png", "Flujos críticos", "Cinco escenarios en Gherkin con Cucumber y Selenium, 32 de 32 pasos en unos 16 s, 9-12-2026."),
         it("08-medico-alta-paciente.png", "Alta de paciente", "El médico da de alta un paciente y la ficha queda visible (RF-2.3). Datos de prueba difuminados."),
         it("10-medico-alta-examen.png", "Alta de examen", "El médico registra exámenes desde la ficha del paciente (RF-3.1). Datos de prueba difuminados."),
-        it("12-admin-edicion-paciente.png", "Edición por administrador", "El administrador edita un paciente existente (RF-2.4). Datos de prueba difuminados.")
+        it("12-admin-edicion-paciente.png", "Edición por administrador", "El administrador edita un paciente existente (RF-2.4). Datos de prueba difuminados."),
+        it("19-cucumber-oficial.png", "Corrida oficial", "Reportes de Cucumber del 15-12-2026: interfaz 10 de 10 en unos 55 s y API 10 de 10. Manifiesto en Evidencias/ET-04/CORRIDA_OFICIAL.md.")
       ]
     },
     "sc-bloque1": {

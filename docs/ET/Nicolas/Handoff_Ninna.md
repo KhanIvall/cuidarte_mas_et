@@ -29,7 +29,7 @@ Fuente completa: [`Evidencias/ET-03/resultados_ET03.md`](../../../Evidencias/ET-
 | ET03-02 / 03 | RF-1.2 | no cumple | **H2 confirmada** |
 | ET03-04 | NFR-SEG-9 | no cumple | **H4 confirmada** |
 | ET03-05 | RF-2 | cumple/parcial | — |
-| ET03-06a/b/c / 07 | RF-2.6–2.8 / NFR-SEG-4 | ver resultados (06c → H9) | **H9** en DELETE |
+| ET03-06a/b/c / 07 | RF-2.6–2.8 / NFR-SEG-4 | 06a cumple · 06b cumple (admin 200, médico 403) · 06c no cumple (HTTP 500, DELETE físico) | **H9** en DELETE |
 | ET03-08 / 10 | RF-3 | cumple | — |
 | ET03-09 | RB-1 | cumple (listado) | **H14 API:** control en GET /pacientes |
 | ET03-11 | RF-3.3 | no cumple | **H9 confirmada** |

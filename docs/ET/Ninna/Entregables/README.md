@@ -1,6 +1,6 @@
 # Entregables de Ninna
 
-Entregables de esta ET. El informe y la presentación incorporan el cierre de Ari del 15 de diciembre de 2026: ZAP, navegadores, escritura bajo carga y portada en red móvil emulada. La edición y la baja de usuarios (RF-2.7 y RF-2.8) siguen sin ejecutarse.
+Entregables de esta ET. El informe y la presentación incorporan el cierre de Ari del 15 de diciembre de 2026: ZAP, navegadores, escritura bajo carga y portada en red móvil emulada. También incorporan la corrida oficial de Nicolás del 15 de diciembre: interfaz 10/10 y API 10/10 con Cucumber y Selenium, 13 capturas (`Evidencias/ET-04/CORRIDA_OFICIAL.md`) y la edición y la baja de usuarios por API. RF-2.7 cumple y RF-2.8 no cumple (HTTP 500 con DELETE físico, HZ-16).
 
 | Carpeta | Archivo | Estado |
 |---|---|---|
@@ -9,6 +9,7 @@ Entregables de esta ET. El informe y la presentación incorporan el cierre de Ar
 | `02-Informe/` | `ET-Informe-base.docx` | Base de los 9 apartados. No es el PDF final |
 | `03-Presentacion/` | `ET-Presentacion-base.pptx` | 15 láminas, mismo formato que la EP6, texto de esta ET |
 | `03-Presentacion/html/` | `index.html` | El mismo mazo HTML de la EP6, con el texto de esta ET. Se abre en el navegador |
+| `03-Presentacion/` | `ET-Presentacion.pdf` | PDF del mazo HTML, impreso a 1280×720 con su CSS de impresión (16 láminas) |
 | `03-Presentacion/` | `ET-Guion-base.docx` | Guion de 10 minutos alineado a esas láminas |
 
 La presentación y el informe de noviembre, sin reescribir, están en [`../Referencia/EV5-6/`](../Referencia/EV5-6/).
