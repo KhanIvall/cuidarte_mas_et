@@ -1,0 +1,26 @@
+ET-15 — npm audit de esta versión
+Fecha: 9 de diciembre de 2026
+Comando: npm audit --package-lock-only
+No se aplicó ningún parche. Sirve de insumo del plan de mantenimiento (ISO/IEC 27001:2022, A.8.8). No sustituye Sonar ni las fichas de ET-14.
+
+Backend (159 dependencias: 130 de producción, 29 de desarrollo)
+  críticas: 1
+  altas: 7
+  moderadas: 2
+  bajas: 0
+  total: 10
+  crítica: proxy-addr (transitiva; aviso de suplantación de IP)
+  directa alta: express
+  directa moderada: morgan
+  alta relevante para el JWT de la API: jws (transitiva)
+
+Frontend (396 dependencias: 170 de producción, 226 de desarrollo)
+  críticas: 1
+  altas: 17
+  moderadas: 6
+  bajas: 1
+  total: 25
+  crítica: cross-spawn
+  directas altas: axios, postcss, react-router-dom, vite
+
+Lectura: hay avisos de librería en los dos árboles. Subir versiones es una decisión de mantenimiento, no un hallazgo cerrado de esta ET. npm audit no ve la glosa con err.message, la falta de TLS ni un fallo de autorización.

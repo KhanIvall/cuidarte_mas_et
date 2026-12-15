@@ -1,0 +1,12 @@
+﻿Fecha: 2026-12-08 13:27 (hora local).
+API: http://localhost:4445. Rol usado para la medición: médico de laboratorio.
+
+Archivo: PDF de laboratorio, 248009 bytes.
+Examen creado para paciente 1. Documento id 2.
+
+Subida POST /documentos: HTTP 201 en 0,039 s.
+Descarga GET /documentos/2: HTTP 200 en 0,029 s, 248009 bytes.
+
+Tope del ERS (RF-4): 10 s. En esta medición de un solo usuario, subida y descarga quedan debajo del tope.
+
+Portada http://localhost:3334/ con un solo usuario: HTTP 200 en 0,004 s (1012 bytes). El comportamiento bajo concurrencia está en ET-07.

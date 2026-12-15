@@ -1,0 +1,23 @@
+Prueba de restauración ET-14
+Fecha: 9 de diciembre de 2026, 22:32 (hora local, America/Santiago)
+Quién: Skarlett Tropan
+
+Origen: contenedor cuidarteplus-postgres-et. Proyecto Compose cuidarteplus-et, carpeta C:\Users\Skarlett\Duoc\Seguridad\cuidarte_mas_et, puerto 15443. Su volumen no se borró. Después del conteo seguía con 20 pacientes.
+
+Copia: pg_dump de la base cuidarteplus, sin dueños ni privilegios. Duración 649 ms. Tamaño 21904 bytes. El archivo no se versionó.
+
+Destino: contenedor nuevo cuidarteplus-restore-prueba, imagen postgres:15-alpine, puerto 127.0.0.1:15444, volumen cuidarteplus-restore-prueba. La base nació vacía. psql -f terminó con código 0 en 317 ms. El contenedor de prueba se apagó y se eliminó después del conteo. El volumen de la prueba queda aparte del laboratorio.
+
+Conteo, origen y destino, iguales:
+
+tabla | filas
+auditoria | 0
+documentos_examen | 0
+examen_medico | 0
+pacientes | 20
+roles | 3
+tipo_examen_medico | 86
+usuario_roles | 3
+usuarios | 3
+
+8 tablas. Las filas volvieron. No hay copia diaria, retención ni copia fuera de este equipo. El control sigue en cumple parcial.

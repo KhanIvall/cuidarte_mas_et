@@ -1,0 +1,11 @@
+{
+  "fecha": "2026-12-09",
+  "metodo": "GET",
+  "url": "http://localhost:4445/tipo-examen/no-es-numero",
+  "http": 500,
+  "cuerpo": {
+    "error": "Error al obtener tipo de examen",
+    "glosa": "invalid input syntax for type bigint: \"no-es-numero\""
+  },
+  "lectura": "La glosa entrega al cliente el mensaje interno de PostgreSQL. Hipótesis H6 confirmada para NFR-SEG-6."
+}

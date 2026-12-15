@@ -1,0 +1,9 @@
+Captura: tshark 4.x, interfaz NPF_Loopback, filtro tcp port 4445 or tcp port 3334.
+Momento: fase de 200 usuarios de la segunda corrida (pausa 300 ms), 2026-12-08.
+Duración del archivo: 29,6 s. Frames: 66251. Bytes: 84625525.
+
+Jerarquía: frame / null / ip / tcp / http. Dentro de HTTP, 27644 frames HTTP, de ellos json y data-text-lines.
+No hay TLS. El tráfico de esta corrida va en claro (HTTP).
+Retransmisiones TCP (tcp.analysis.retransmission): 0 en los tres intervalos de 10 s.
+
+El pcap se borró después de esta lectura porque las respuestas HTTP de login llevan el token de sesión.

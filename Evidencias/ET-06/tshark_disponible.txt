@@ -1,0 +1,1 @@
+tshark no disponible en PATH; evidencia vía HTTP claro documentada en hallazgo.txt

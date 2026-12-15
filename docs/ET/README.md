@@ -2,6 +2,8 @@
 
 Paquete de planificación de la Evaluación Final Transversal. Cada integrante ejecuta lo suyo y deja evidencia. El informe y la presentación los integra Ninna con esos insumos.
 
+El contexto del ramo, del producto y de las entregas EV1 a EV5-6 está en [`../contexto/README.md`](../contexto/README.md). Eso no reemplaza este paquete: las pruebas y el informe salen de esta versión.
+
 ## Empezar aquí
 
 1. [`00_Analisis_Encargo.md`](./00_Analisis_Encargo.md) — qué pide esta ET, rúbrica, ambiente y qué no se hereda del semestre.
@@ -14,12 +16,14 @@ Paquete de planificación de la Evaluación Final Transversal. Cada integrante e
 
 ## Material docente (no modificar)
 
-En [`../`](../):
+En [`../material-docente/`](../material-docente/):
 
-- `1. EFT_Estudiante Caso_B Encargo.pdf` — informe y pauta del encargo
-- `1. EFT_Estudiante Caso_B Presentación.pdf` — defensa y pauta individual
-- `1. ETF_Estudiante_ERS_B.pdf` — ERS v2.0 (24-06-2026)
-- `1. EFT_Estudiante Levantamiento imágenes en docker.pdf`
+- [`1. EFT_Estudiante Caso_B Encargo.pdf`](../material-docente/1.%20EFT_Estudiante%20Caso_B%20Encargo.pdf) — informe y pauta del encargo
+- [`1. EFT_Estudiante Caso_B Presentación.pdf`](../material-docente/1.%20EFT_Estudiante%20Caso_B%20Presentaci%C3%B3n.pdf) — defensa y pauta individual
+- [`1. ETF_Estudiante_ERS_B.pdf`](../material-docente/1.%20ETF_Estudiante_ERS_B.pdf) — ERS v2.0 (24-06-2026)
+- [`1. EFT_Estudiante Levantamiento imágenes en docker.pdf`](../material-docente/1.%20EFT_Estudiante%20Levantamiento%20im%C3%A1genes%20en%20docker.pdf)
+
+El mapa de carpetas está en [`../README.md`](../README.md).
 
 ## Cómo trabajar
 

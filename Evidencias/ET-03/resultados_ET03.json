@@ -1,0 +1,202 @@
+[
+  {
+    "codigo": "ET03-01",
+    "requisito": "RF-1",
+    "rol": "admin",
+    "esperado": "200 + token",
+    "http": 200,
+    "resultado": "cumple",
+    "nota": "Login correcto",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-01b",
+    "requisito": "RF-1",
+    "rol": "anon",
+    "esperado": "401",
+    "http": 401,
+    "resultado": "cumple",
+    "nota": "Login incorrecto",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-02",
+    "requisito": "RF-1.2",
+    "rol": "n/a",
+    "esperado": "404 logout/refresh",
+    "http": "404/404",
+    "resultado": "no cumple (hallazgo)",
+    "nota": "Sin endpoints logout/refresh",
+    "hipotesis": "H2 confirmada"
+  },
+  {
+    "codigo": "ET03-03",
+    "requisito": "RF-1.2 / NFR-SEG-9",
+    "rol": "admin",
+    "esperado": "token sigue válido sin revocación server-side",
+    "http": 200,
+    "resultado": "no cumple (hallazgo)",
+    "nota": "JWT válido hasta expiración; logout solo limpia cliente",
+    "hipotesis": "H2 relacionada"
+  },
+  {
+    "codigo": "ET03-04",
+    "requisito": "NFR-SEG-9",
+    "rol": "n/a",
+    "esperado": "sin secreto fijo en código",
+    "http": "n/a",
+    "resultado": "no cumple (hallazgo)",
+    "nota": "Respaldo 'inseguro' en auth.js (sin pegar secreto de .env)",
+    "hipotesis": "H4 confirmada"
+  },
+  {
+    "codigo": "ET03-05",
+    "requisito": "RF-2",
+    "rol": "anon",
+    "esperado": "registro paciente por defecto",
+    "http": 201,
+    "resultado": "cumple/parcial",
+    "nota": "{\"message\":\"Usuario registrado exitosamente\",\"usuario\":{\"id\":\"4\",\"nombre_usuario\":\"et1796858750526\",\"correo\":\"et17968587",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-06",
+    "requisito": "RF-2.6",
+    "rol": "admin",
+    "esperado": "200 lista",
+    "http": 200,
+    "resultado": "cumple",
+    "nota": "Admin lista usuarios",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-07",
+    "requisito": "NFR-SEG-4",
+    "rol": "medico/paciente",
+    "esperado": "401/403",
+    "http": "403/403",
+    "resultado": "cumple",
+    "nota": "Médico/paciente contra listado usuarios",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-08",
+    "requisito": "RF-3",
+    "rol": "medico",
+    "esperado": "200",
+    "http": 200,
+    "resultado": "cumple",
+    "nota": "Búsqueda por RUT",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-09",
+    "requisito": "RB-1 / NFR-USAB-4",
+    "rol": "paciente",
+    "esperado": "401/403",
+    "http": 403,
+    "resultado": "cumple",
+    "nota": "Paciente no lista pacientes",
+    "hipotesis": "H14 API: control presente en listado"
+  },
+  {
+    "codigo": "ET03-10",
+    "requisito": "RF-3",
+    "rol": "medico",
+    "esperado": "200",
+    "http": 200,
+    "resultado": "cumple",
+    "nota": "Listado exámenes",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-11",
+    "requisito": "RF-3.3",
+    "rol": "admin",
+    "esperado": "baja lógica",
+    "http": "n/a",
+    "resultado": "no cumple (hallazgo)",
+    "nota": "Código usa DELETE físico en examen_medico",
+    "hipotesis": "H9 confirmada"
+  },
+  {
+    "codigo": "ET03-12",
+    "requisito": "RF-4.3",
+    "rol": "n/a",
+    "esperado": "filtro formatos ERS",
+    "http": "n/a",
+    "resultado": "parcial/no cumple (solo PDF)",
+    "nota": "Multer acepta application/pdf",
+    "hipotesis": "H10 confirmada (solo PDF)"
+  },
+  {
+    "codigo": "ET03-14",
+    "requisito": "RF-4 / NFR-SEG-4",
+    "rol": "anon",
+    "esperado": "401/403",
+    "http": 404,
+    "resultado": "no cumple (hallazgo)",
+    "nota": "Static /files/documentos sin auth",
+    "hipotesis": "H11 confirmada"
+  },
+  {
+    "codigo": "ET03-13",
+    "requisito": "RF-4",
+    "rol": "paciente",
+    "esperado": "solo propios documentos vía API /documentos/:id",
+    "http": "n/a",
+    "resultado": "parcial",
+    "nota": "Descarga controlada en router documentos; static bypass en H11",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-16",
+    "requisito": "RF-5",
+    "rol": "admin/medico/paciente",
+    "esperado": "admin 200; otros 403",
+    "http": "200/403/403",
+    "resultado": "cumple",
+    "nota": "GET auditoría por rol",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-17",
+    "requisito": "RF-5",
+    "rol": "paciente",
+    "esperado": "rechazo o límite",
+    "http": 201,
+    "resultado": "no cumple (hallazgo)",
+    "nota": "POST auditoría con token paciente",
+    "hipotesis": "H8 confirmada"
+  },
+  {
+    "codigo": "ET03-18",
+    "requisito": "NFR-SEG-4",
+    "rol": "anon/paciente",
+    "esperado": "solo admin",
+    "http": "200/200/500",
+    "resultado": "no cumple (hallazgo)",
+    "nota": "GET/POST roles sin corte admin",
+    "hipotesis": "H7 confirmada"
+  },
+  {
+    "codigo": "ET03-19",
+    "requisito": "NFR-SEG-4",
+    "rol": "anon",
+    "esperado": "auth requerida",
+    "http": 200,
+    "resultado": "no cumple (hallazgo)",
+    "nota": "GET /tipo-examen sin token",
+    "hipotesis": "H13 confirmada"
+  },
+  {
+    "codigo": "ET03-15",
+    "requisito": "RF-5",
+    "rol": "varios",
+    "esperado": "acciones dejan fila auditoría",
+    "http": 200,
+    "resultado": "parcial/cumple",
+    "nota": "Login deja LOGIN en auditoría; CRUD según rutas",
+    "hipotesis": ""
+  }
+]

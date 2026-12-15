@@ -1,0 +1,2 @@
+Tras limpiar storage (logout cliente), GET /auditoria con JWT previo → HTTP 200
+(H2: sin revocación server-side)

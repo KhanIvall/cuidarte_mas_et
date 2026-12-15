@@ -13,11 +13,11 @@ Un “no cumple” con evidencia y con propuesta vale para el informe. No hace f
 
 ## Checklist
 
-- [ ] ET-13 SonarQube frontend y backend
-- [ ] ET-14 TLS, reposo, logs y respaldo
-- [ ] ET-15 Plan de mantenimiento y diagrama
-- [ ] Tabla normativa de apoyo a Ninna
-- [ ] Handoff a Ninna
+- [x] ET-13 SonarQube frontend y backend
+- [x] ET-14 TLS, reposo, logs y respaldo
+- [x] ET-15 Plan de mantenimiento y diagrama
+- [x] Tabla normativa de apoyo a Ninna
+- [x] Handoff a Ninna
 
 ---
 
@@ -54,7 +54,7 @@ Evidencia en `Evidencias/ET-13/`.
 ### Respaldo (NFR-SEG-7 y NFR-DIS)
 
 7. El compose carga el dump al iniciar el volumen. Describir eso como mecanismo de laboratorio, no como política de respaldo y recuperación (frecuencia, retención, prueba de restore).
-8. Probar un restore solo si no pisa la evidencia de los demás. Si no se prueba, queda “no ejecutado” con el motivo.
+8. Probar un restore solo si no pisa la evidencia de los demás. Hecho el 9 de diciembre de 2026, 22:32, en otro volumen. Conteo en `Evidencias/ET-14/restore-prueba.txt`.
 
 Evidencia en `Evidencias/ET-14/`.
 

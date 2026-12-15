@@ -1,0 +1,3 @@
+API login admin: HTTP 200 token=sí
+API login medico: HTTP 200 token=sí
+API login paciente: HTTP 200 token=sí

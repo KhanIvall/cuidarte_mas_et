@@ -1,0 +1,10 @@
+{
+  "fecha": "2026-12-09",
+  "metodo": "GET",
+  "url": "http://localhost:4445/tipo-examen/999999",
+  "http": 404,
+  "cuerpo": {
+    "error": "No encontrado"
+  },
+  "lectura": "Un id numérico que no existe no pasa por el catch. Esta respuesta no trae el mensaje interno. El hallazgo está en los errores 500."
+}

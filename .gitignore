@@ -1,10 +1,14 @@
 BACKEND/node_modules
 FRONTEND/node_modules
+qa/node_modules
 
 .env
 BACKEND/.env
 FRONTEND/.env
 
-BACKEND/uploads
+BACKEND/uploads/**
+!BACKEND/uploads/documentos/
+!BACKEND/uploads/documentos/.gitkeep
 *.pcapng
 *.pcap
+jmeter.log

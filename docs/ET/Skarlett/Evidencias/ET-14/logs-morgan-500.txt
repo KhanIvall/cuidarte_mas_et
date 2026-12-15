@@ -1,0 +1,36 @@
+ET-14 — log del servidor en el 500
+Fecha local: 9 de diciembre de 2026, 21:52 (America/Santiago). En el contenedor quedó 2026-12-10 00:52 UTC.
+Ambiente: contenedor cuidarteplus-backend-et, API http://localhost:4445. Morgan está en modo dev (app.js).
+No hay credenciales ni filas de pacientes en este extracto.
+
+Petición
+  GET /tipo-examen/no-es-numero
+
+Respuesta al cliente
+  HTTP/1.1 500 Internal Server Error
+  X-Powered-By: Express
+  Access-Control-Allow-Origin: *
+  Content-Type: application/json; charset=utf-8
+  Content-Length: 108
+
+  {"error":"Error al obtener tipo de examen","glosa":"invalid input syntax for type bigint: \"no-es-numero\""}
+
+Morgan (salida del contenedor de la API, colores ANSI quitados)
+  GET /tipo-examen/no-es-numero 500 70.594 ms - 108
+
+console.error (el catch de BACKEND/src/routes/tipo-examen.js, línea 34)
+  error: invalid input syntax for type bigint: "no-es-numero"
+      at /app/node_modules/pg-pool/index.js:45:11
+      at async /app/src/routes/tipo-examen.js:24:20
+    severity: ERROR
+    code: 22P02
+    routine: pg_strtoint64
+
+Postgres (contenedor cuidarteplus-postgres-et, la misma hora)
+  ERROR: invalid input syntax for type bigint: "no-es-numero"
+  STATEMENT: SELECT * FROM tipo_examen_medico WHERE id = $1
+
+Lectura
+  El cliente recibe el mismo texto que el log del servidor y que el log de la base.
+  H6 queda confirmada también por el log, no solo por el JSON.
+  El mismo 500 trae la cabecera X-Powered-By: Express. Eso coincide con la regla S5689 de ET-13.
