@@ -243,7 +243,8 @@
     }
   }, true);
 
-  /* Galerías por punto (láminas 7 y 8 · Nicolás) */
+  /* Galerías por punto (láminas 7 y 8 · Nicolás) — evidencias ET de este repo */
+  const E4 = "../../../../../../Evidencias/ET-04/";
   const EG = {
     "inc-01": {
       title: "INC-01 · bcrypt en el login",
@@ -391,177 +392,132 @@
       ]
     },
     "sc-run": {
-      title: "Corrida Selenium final · 9da03b4",
+      title: "Suite Cucumber + ampliación ET-04",
       items: [
         {
-          src: "assets/evidencias/auth02-login-medico.png",
-          label: "Muestra de la suite (AUTH-02)",
-          desc: "Retest del 30-11-2026, 13:12–13:15: 17/17 en 2 min 24 s sobre el commit 9da03b4, con Docker local."
+          src: E4 + "02_medico_pacientes.png",
+          label: "Flujos @ui",
+          desc: "Cinco escenarios Gherkin: 32/32 pasos en ~16 s (9 dic 2026). Reporte: qa/reports/cucumber-report.html."
         },
         {
-          src: "assets/evidencias/auth05-humo-roles.png",
-          label: "Humo post-mitigación",
-          desc: "AUTH-05 valida login por rol después de las mitigaciones. Forma parte del 100 % de éxito de la corrida."
+          src: E4 + "08_medico_alta_paciente.png",
+          label: "Alta paciente",
+          desc: "Tag @alta-edicion: médico da de alta paciente (RF-2.2)."
         },
         {
-          src: "assets/evidencias/pac03-registrar.png",
-          label: "Flujo de pacientes",
-          desc: "PAC-03 registra un paciente sintético en la UI. Evidencia de que la suite cubre más allá del login."
+          src: E4 + "10_medico_alta_examen.png",
+          label: "Alta examen",
+          desc: "Médico registra examen desde la ficha del paciente (RF-3, NFR-USAB-4)."
+        },
+        {
+          src: E4 + "12_admin_edicion_paciente.png",
+          label: "Admin edita paciente",
+          desc: "Administrador edita paciente; paciente recibe 403 si intenta alta por API."
         }
       ]
     },
     "sc-auth": {
-      title: "Autenticación · AUTH-01 a 03",
+      title: "Paciente → mis resultados",
       items: [
         {
-          src: "assets/evidencias/auth01-step04-mensaje.png",
-          label: "AUTH-01 · rechazo",
-          desc: "Credenciales inválidas: mensaje de error y se permanece en login."
-        },
-        {
-          src: "assets/evidencias/auth02-step03-home.png",
-          label: "AUTH-02 · home médico",
-          desc: "Login correcto: entra al home."
-        },
-        {
-          src: "assets/evidencias/auth02-step04-rol.png",
-          label: "AUTH-02 · rol Médico",
-          desc: "La UI afirma el rol Médico."
-        },
-        {
-          src: "assets/evidencias/auth03-step02-login.png",
-          label: "AUTH-03 · con sesión",
-          desc: "Antes del logout hay sesión médica activa."
-        },
-        {
-          src: "assets/evidencias/auth03-step03-logout.png",
-          label: "AUTH-03 · cerrar sesión",
-          desc: "Se dispara el logout desde la UI."
-        },
-        {
-          src: "assets/evidencias/auth03-step04-login-assert.png",
-          label: "AUTH-03 · vuelve a login",
-          desc: "Tras logout la interfaz queda en /login. Cierra el bloque 3/3."
+          src: E4 + "01_paciente_mis_resultados.png",
+          label: "RF-4.1",
+          desc: "Login paciente y vista Mis resultados. Escenario Cucumber verde."
         }
       ]
     },
     "sc-humo": {
-      title: "Humo por rol · AUTH-05",
+      title: "Médico · pacientes y exámenes",
       items: [
         {
-          src: "assets/evidencias/auth05-medico.png",
-          label: "Médico",
-          desc: "Tras el login, la UI afirma el rol Médico. Smoke post-mitigación para el perfil clínico."
+          src: E4 + "02_medico_pacientes.png",
+          label: "Pacientes",
+          desc: "Listado de pacientes tras login médico (RF-2.5)."
         },
         {
-          src: "assets/evidencias/auth05-admin.png",
-          label: "Administrador",
-          desc: "El seed admin entra y la interfaz reconoce el rol Admin."
+          src: E4 + "03_medico_examenes.png",
+          label: "Exámenes",
+          desc: "Pantalla de exámenes del médico (RB-3)."
         },
         {
-          src: "assets/evidencias/auth05-paciente.png",
-          label: "Paciente",
-          desc: "El paciente autentica y queda con su rol. Completa el 3/3 de humo por rol."
+          src: E4 + "09_medico_edicion_paciente.png",
+          label: "Edición",
+          desc: "Edición de paciente por médico (@alta-edicion)."
         }
       ]
     },
     "sc-exa": {
-      title: "Exámenes · EXA-01, 02 y 04",
+      title: "Administrador · usuarios y auditoría",
       items: [
         {
-          src: "assets/evidencias/exa01-step03-listado.png",
-          label: "EXA-01 · listado",
-          desc: "Navegación a exámenes y listado visible."
+          src: E4 + "04_admin_usuarios.png",
+          label: "Usuarios",
+          desc: "Panel de usuarios con rol admin (RF-2.6)."
         },
         {
-          src: "assets/evidencias/exa01-step06-form.png",
-          label: "EXA-01 · formulario",
-          desc: "Apertura del formulario de edición del primer examen."
-        },
-        {
-          src: "assets/evidencias/exa02-step06-guardar.png",
-          label: "EXA-02 · guardar",
-          desc: "Se guardan observaciones editadas."
-        },
-        {
-          src: "assets/evidencias/exa02-step07-assert.png",
-          label: "EXA-02 · confirmación",
-          desc: "Assert de guardado exitoso."
-        },
-        {
-          src: "assets/evidencias/exa04-step06-listar.png",
-          label: "EXA-04 · listar",
-          desc: "Listado previo a eliminar."
-        },
-        {
-          src: "assets/evidencias/exa04-step08-confirmar.png",
-          label: "EXA-04 · confirmar borrado",
-          desc: "Diálogo de confirmación al eliminar el examen."
+          src: E4 + "05_admin_auditoria.png",
+          label: "Auditoría",
+          desc: "Listado de auditoría accesible al administrador (RF-5.1)."
         }
       ]
     },
     "sc-pac": {
-      title: "Pacientes · PAC-01 a 03",
+      title: "Paciente en ruta de administración",
       items: [
         {
-          src: "assets/evidencias/pac01-step04-tabla.png",
-          label: "PAC-01 · tabla",
-          desc: "La tabla de pacientes carga con datos del seed."
+          src: E4 + "06_paciente_ruta_usuarios.png",
+          label: "UI bloquea",
+          desc: "Paciente navega hacia usuarios: la UI no entrega el panel (RB-1 en pantalla)."
         },
         {
-          src: "assets/evidencias/pac02-step04-editar.png",
-          label: "PAC-02 · editar",
-          desc: "Se abre el formulario del primer paciente."
-        },
-        {
-          src: "assets/evidencias/pac02-step05-form.png",
-          label: "PAC-02 · formulario",
-          desc: "Formulario de edición visible."
-        },
-        {
-          src: "assets/evidencias/pac02-step06-volver.png",
-          label: "PAC-02 · volver",
-          desc: "Regreso al listado sin romper la navegación."
-        },
-        {
-          src: "assets/evidencias/pac03-step04-tab.png",
-          label: "PAC-03 · tab registrar",
-          desc: "Pestaña de alta de paciente."
-        },
-        {
-          src: "assets/evidencias/pac03-step07-creado.png",
-          label: "PAC-03 · creado",
-          desc: "Paciente sintético creado y visible en el flujo."
+          src: E4 + "13_paciente_pantalla_pacientes.png",
+          label: "Listado visible",
+          desc: "H14: la ruta pacientes puede mostrarse; el control real está en la API."
         }
       ]
     },
     "sc-rbac": {
-      title: "Roles · RBAC-01 a 03",
+      title: "Cierre de sesión · hallazgo H2",
       items: [
         {
-          src: "assets/evidencias/rbac01-step03-usuarios.png",
-          label: "RBAC-01 · intento médico",
-          desc: "El médico intenta ir a usuarios/admin."
+          src: E4 + "07_despues_logout_cliente.png",
+          label: "Logout UI",
+          desc: "Tras cerrar sesión la interfaz vuelve al login."
         },
         {
-          src: "assets/evidencias/rbac01-medico-bloqueado.png",
-          label: "RBAC-01 · bloqueado",
-          desc: "No obtiene el panel de administración."
-        },
+          src: E4 + "07_despues_logout_cliente.png",
+          label: "API sin revocar",
+          desc: "El mismo JWT sigue válido en API (ver Evidencias/ET-04/07_token_post_logout.txt). UI pasa; servidor no cumple CP-02."
+        }
+      ]
+    },
+    "et03-h2": {
+      title: "HZ-09 · token sin revocar",
+      items: [
         {
-          src: "assets/evidencias/rbac02-step03-usuarios.png",
-          label: "RBAC-02 · admin entra",
-          desc: "El administrador abre usuarios."
-        },
+          src: E4 + "07_despues_logout_cliente.png",
+          label: "Cliente en /login",
+          desc: "Logout solo limpia el cliente. ET03-03: Bearer sigue con 200."
+        }
+      ]
+    },
+    "et03-h8": {
+      title: "HZ-12 · auditoría abierta",
+      items: [
         {
-          src: "assets/evidencias/rbac02-step04-lista.png",
-          label: "RBAC-02 · lista seed",
-          desc: "Lista de usuarios del seed visible."
-        },
+          src: E4 + "05_admin_auditoria.png",
+          label: "Listado admin",
+          desc: "ET03-17: paciente pudo insertar filas con POST /auditoria (201). La lectura admin funciona; la escritura no está acotada."
+        }
+      ]
+    },
+    "et03-h9": {
+      title: "HZ-16 · baja física",
+      items: [
         {
-          src: "assets/evidencias/rbac03-step03-nav.png",
-          label: "RBAC-03 · nav paciente",
-          desc: "El paciente ve su navegación sin menú de administración."
+          src: E4 + "11_medico_edicion_examen.png",
+          label: "Edición examen",
+          desc: "ET03-11: DELETE físico en código. La UI edita; el borrado no cumple baja lógica del ERS."
         }
       ]
     },
