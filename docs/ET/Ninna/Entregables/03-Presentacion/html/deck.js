@@ -305,12 +305,23 @@
       title: "HZ-16 · baja física",
       items: [it("10-medico-alta-examen.png", "Exámenes del médico", "La baja de un examen borra la fila en la base y no hace una baja lógica con confirmación. Datos de prueba difuminados.")]
     },
+    "eg-jmeter": {
+      title: "JMeter · escritura a 200 usuarios, 15-12-2026",
+      items: [it("jmeter-escritura-200.png", "Escritura · 0 % error", "Dashboard del escalón de 200 usuarios. El p95 de alta, edición y bajas queda entre 577 y 608 ms.")]
+    },
+    "eg-lh": {
+      title: "Lighthouse · Slow 4G, 15-12-2026",
+      items: [it("lh-slow4g.png", "Portada en Slow 4G", "Puntaje 65. First Contentful Paint y Largest Contentful Paint en 5,3 s. En red local la portada queda en 4 ms.")]
+    },
     "eg-compat": {
-      title: "Compatibilidad · Chrome 158, 8-12-2026",
+      title: "Compatibilidad · Chrome 158 el 8-12 y el resto el 15-12",
       items: [
-        it("chrome-desktop-1440.png", "1440 px", "Login en dos columnas, formulario usable."),
-        it("chrome-tablet-768.png", "768 px", "El formulario se mantiene usable."),
-        it("chrome-mobile-390.png", "390 px", "El diseño no pasa a una columna y la imagen se recorta. Campos y botón siguen visibles, HZ-07.")
+        it("chrome-desktop-1440.png", "Chrome 158 · 1440", "Login en dos columnas, formulario usable."),
+        it("chrome-tablet-768.png", "Chrome 158 · 768", "El formulario se mantiene usable."),
+        it("chrome-mobile-390.png", "Chrome 158 · 390", "El diseño no pasa a una columna y la imagen se recorta. Campos y botón siguen visibles, HZ-07."),
+        it("chromium-1440-login.png", "Chromium 160 · 1440", "Segunda versión del motor de Chrome. El login es usable a 1440 px."),
+        it("firefox-390-login.png", "Firefox 162 · 390", "El login no pasa a una columna."),
+        it("webkit-390-login.png", "WebKit 27.2 · 390", "Motor de Safari. El login no pasa a una columna.")
       ]
     },
     "eg-sonar": {
