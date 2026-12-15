@@ -40,6 +40,17 @@ class EtWorld {
     }
   }
 
+  // Capturas auxiliares (hook After y pasos intermedios): fuera de Evidencias para no duplicar las canónicas.
+  async shotAux(name) {
+    if (!this.driver) return;
+    const dir = path.resolve(__dirname, "../reports/screenshots");
+    fs.mkdirSync(dir, { recursive: true });
+    const file = path.join(dir, `${name}.png`);
+    const image = await this.driver.takeScreenshot();
+    fs.writeFileSync(file, image, "base64");
+    return file;
+  }
+
   async shot(name) {
     if (!this.driver) return;
     const file = path.join(this.evidenceDir, `${name}.png`);

@@ -12,3 +12,4 @@ BACKEND/uploads/**
 *.pcapng
 *.pcap
 jmeter.log
+qa/reports/screenshots/

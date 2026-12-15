@@ -3,7 +3,7 @@
 **Ítem:** ET-00, ET-03, ET-04, ET-05, ET-06  
 **Fecha:** 2026-12-15 (actualizado tras merge con `origin/dev`)  
 **Ambiente:** frontend `http://localhost:3334` · API `http://localhost:4445`  
-**Suite:** `qa/` (Gherkin + Cucumber + Selenium; evidencias UI con Playwright)
+**Suite:** `qa/` (Gherkin + Cucumber + Selenium; capturas en paso `guardo captura`)
 
 ---
 
@@ -13,7 +13,7 @@
 |------|--------|---------------------------|
 | ET-00 | Hecho | Docker usable; humo 3 roles OK |
 | ET-03 | Hecho | Matriz casos + hallazgos de acceso |
-| ET-04 | Hecho | Cucumber UI base 5/5 + alta/edición por rol 5/5; Playwright evidencias (flujos + alta/edición 6/6) |
+| ET-04 | Hecho | Cucumber `@ui` 10 escenarios + `@api`; reportes `cucumber-report-ui.html` / `cucumber-report-api.html`; manifiesto `Evidencias/ET-04/CORRIDA_OFICIAL.md` |
 | ET-05 | Hecho | SQLMap level 1 boolean: login y RUT no inyectables en el alcance ejecutado (NFR-SEG-5) |
 | ET-06 | Hecho | HTTP en claro: clave y JWT viajan sin TLS |
 
@@ -29,7 +29,7 @@ Fuente completa: [`Evidencias/ET-03/resultados_ET03.md`](../../../Evidencias/ET-
 | ET03-02 / 03 | RF-1.2 | no cumple | **H2 confirmada** |
 | ET03-04 | NFR-SEG-9 | no cumple | **H4 confirmada** |
 | ET03-05 | RF-2 | cumple/parcial | — |
-| ET03-06 / 07 | RF-2.6 / NFR-SEG-4 | cumple | — |
+| ET03-06a/b/c / 07 | RF-2.6–2.8 / NFR-SEG-4 | ver resultados (06c → H9) | **H9** en DELETE |
 | ET03-08 / 10 | RF-3 | cumple | — |
 | ET03-09 | RB-1 | cumple (listado) | **H14 API:** control en GET /pacientes |
 | ET03-11 | RF-3.3 | no cumple | **H9 confirmada** |
@@ -68,7 +68,7 @@ Fuente completa: [`Evidencias/ET-03/resultados_ET03.md`](../../../Evidencias/ET-
 |------|------|
 | ET-00 | `Evidencias/ET-00/` (capturas login ×3 + pantallas, `humo_api.txt`) |
 | ET-03 | `Evidencias/ET-03/resultados_ET03.md` · diseño `docs/ET/Nicolas/Casos_ET03.md` |
-| ET-04 | `Evidencias/ET-04/` · reporte Cucumber `qa/reports/cucumber-report.html` |
+| ET-04 | `Evidencias/ET-04/CORRIDA_OFICIAL.md` · `qa/reports/cucumber-report-ui.html` · `cucumber-report-api.html` |
 | ET-05 | `Evidencias/ET-05/conclusion.md` + salidas sqlmap_*.txt |
 | ET-06 | `Evidencias/ET-06/hallazgo.txt` (pcap fuera de git) |
 | Bitácora | `docs/ET/Nicolas/Bitacora_Ejecucion.md` |
@@ -89,7 +89,7 @@ Resumen: H1, H2, H4, H7, H8, H9, H10, H11, H13, tráfico HTTP (ET-06) y mantenim
 **IE6 — tipos aplicados**
 
 - Funcional API (Swagger/curl/script ET-03)  
-- Funcional UI (Cucumber + Selenium; evidencia Playwright)  
+- Funcional UI (Cucumber + Selenium; PNG en `Evidencias/ET-04/`)  
 - Seguridad dinámica: SQLMap (ET-05), tráfico HTTP (ET-06)  
 - Trazabilidad a ISO 29119 / 25010 / 27001 según hallazgo  
 
@@ -104,10 +104,7 @@ Resumen: H1, H2, H4, H7, H8, H9, H10, H11, H13, tráfico HTTP (ET-06) y mantenim
 | NFR-SEG-1 | ET-06 | no cumple (HTTP claro) | hallazgo.txt |
 | RB-1 | ET03-09 + ET-04 negativo | API cumple / UI bloquea ruta admin | capturas ET-04 |
 
-**Suite UI (avisar tasa):**  
-- Cucumber `@ui` flujos críticos: **5/5**  
-- Cucumber `@alta-edicion` (alta/edición por rol): **5/5** (API con sesión UI + verificación/captura de pantallas)  
-- Playwright evidencias flujos: **5/5**; alta/edición: **6/6** (`Evidencias/ET-04/reporte_alta_edicion.md`)
+**Suite UI (avisar tasa):** corrida 2026-12-15 — **UI 10/10**, **API 10/10**, **13 PNG** (`Evidencias/ET-04/CORRIDA_OFICIAL.md`). Comando: `cd qa && npm run run:nicolas`.
 
 **Alta y edición por rol (para lámina):** médico alta/edita paciente y examen; admin edita paciente; paciente **no** crea pacientes por API (HTTP 403) aunque la ruta `/pacientes` sea visible (H14).
 
@@ -118,4 +115,4 @@ Resumen: H1, H2, H4, H7, H8, H9, H10, H11, H13, tráfico HTTP (ET-06) y mantenim
 - Credenciales de laboratorio no se documentan en markdown públicos.  
 - tshark/Wireshark no estaba en PATH; evidencia de tráfico vía cliente HTTP al puerto real (equivalente loopback HTTP).  
 - SQLMap con `--level=1 --risk=1 --technique=B` (ventana corta); profundizar si el docente exige mayor cobertura.  
-- En `@alta-edicion`, la escritura de paciente/examen se ejecuta por API autenticada desde la sesión UI (más estable con MUI); las capturas Playwright/Selenium muestran formularios y fichas.
+- En escenarios de alta/edición, parte de la escritura usa API autenticada desde la sesión UI (estable con MUI); las capturas Selenium muestran formularios y fichas.

@@ -54,13 +54,13 @@
     "requisito": "RF-2",
     "rol": "anon",
     "esperado": "registro paciente por defecto",
-    "http": 201,
-    "resultado": "cumple/parcial",
-    "nota": "{\"message\":\"Usuario registrado exitosamente\",\"usuario\":{\"id\":\"4\",\"nombre_usuario\":\"et1796858750526\",\"correo\":\"et17968587",
+    "http": 400,
+    "resultado": "HTTP 400",
+    "nota": "{\"error\":\"RUT ya registrado\",\"glosa\":\"Este RUT ya tiene una cuenta de usuario asociada\"}",
     "hipotesis": ""
   },
   {
-    "codigo": "ET03-06",
+    "codigo": "ET03-06a",
     "requisito": "RF-2.6",
     "rol": "admin",
     "esperado": "200 lista",
@@ -68,6 +68,26 @@
     "resultado": "cumple",
     "nota": "Admin lista usuarios",
     "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-06b",
+    "requisito": "RF-2.7",
+    "rol": "admin / medico",
+    "esperado": "admin 200; medico 403 al editar ajeno",
+    "http": "200/403",
+    "resultado": "cumple",
+    "nota": "PUT admin=200 medico=403",
+    "hipotesis": ""
+  },
+  {
+    "codigo": "ET03-06c",
+    "requisito": "RF-2.8",
+    "rol": "admin",
+    "esperado": "baja con control; ERS pide lógica",
+    "http": 500,
+    "resultado": "no cumple",
+    "nota": "DELETE físico en users.js (H9 patrón similar)",
+    "hipotesis": "H9 confirmada (usuarios)"
   },
   {
     "codigo": "ET03-07",
