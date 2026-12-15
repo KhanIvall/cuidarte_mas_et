@@ -22,8 +22,8 @@ function ensurePaciente() {
     state.paciente = {
       rut: nuevoRutLab(),
       primer_nombre: "EtLab",
-      apellido_paterno: "Selenium",
-      apellido_materno: "Qa",
+      apellido_paterno: "Paciente",
+      apellido_materno: "Prueba",
       fecha_nacimiento: "1990-05-15",
       email: `etlab.${Date.now()}@test.local`,
       telefono: "+56911110000",

@@ -151,11 +151,11 @@ const tPaciente = await login("paciente");
   });
 }
 
-// 6-7 usuarios admin vs otros
+// 6a–6c usuarios admin listar / editar / baja (RF-2.6–2.8)
 {
   const list = await api("GET", "/usuarios", { token: tAdmin });
   record({
-    codigo: "ET03-06",
+    codigo: "ET03-06a",
     requisito: "RF-2.6",
     rol: "admin",
     esperado: "200 lista",
@@ -164,6 +164,92 @@ const tPaciente = await login("paciente");
     nota: "Admin lista usuarios",
     hipotesis: "",
   });
+
+  const labSuffix = `etlab${Date.now()}`;
+  const regLab = await api("POST", "/autenticacion/registro", {
+    body: {
+      nombre_usuario: labSuffix,
+      password: "Test1234",
+      correo: `${labSuffix}@lab.local`,
+      rut: "8888888-8",
+    },
+  });
+  const labUserId =
+    regLab.json?.usuario?.id ?? regLab.json?.id ?? regLab.json?.user?.id;
+  let putAdminStatus = "n/a";
+  let putMedStatus = "n/a";
+  let delAdminStatus = "n/a";
+  if (labUserId) {
+    const putAdmin = await api("PUT", `/usuarios/${labUserId}`, {
+      token: tAdmin,
+      body: { correo: `${labSuffix}-edit@lab.local` },
+    });
+    putAdminStatus = putAdmin.status;
+    const putMed = await api("PUT", `/usuarios/${labUserId}`, {
+      token: tMedico,
+      body: { correo: "medico-no-debe@lab.local" },
+    });
+    putMedStatus = putMed.status;
+    const delAdmin = await api("DELETE", `/usuarios/${labUserId}`, { token: tAdmin });
+    delAdminStatus = delAdmin.status;
+  }
+  record({
+    codigo: "ET03-06b",
+    requisito: "RF-2.7",
+    rol: "admin / medico",
+    esperado: "admin 200; medico 403 al editar ajeno",
+    http: `${putAdminStatus}/${putMedStatus}`,
+    resultado:
+      putAdminStatus === 200 && (putMedStatus === 403 || putMedStatus === 401)
+        ? "cumple"
+        : labUserId
+          ? "no cumple/parcial"
+          : "no ejecutado",
+    nota: labUserId
+      ? `PUT admin=${putAdminStatus} medico=${putMedStatus}`
+      : `No se obtuvo id de usuario laboratorio (registro HTTP ${regLab.status})`,
+    hipotesis: "",
+  });
+
+  const usersSrc = fs.readFileSync(
+    path.resolve(__dirname, "../../BACKEND/src/routes/users.js"),
+    "utf8"
+  );
+  const deleteFisico = /DELETE FROM usuarios WHERE/.test(usersSrc);
+  const regLab2 = await api("POST", "/autenticacion/registro", {
+    body: {
+      nombre_usuario: `${labSuffix}b`,
+      password: "Test1234",
+      correo: `${labSuffix}b@lab.local`,
+      rut: "7777777-7",
+    },
+  });
+  const lab2Id =
+    regLab2.json?.usuario?.id ?? regLab2.json?.id ?? regLab2.json?.user?.id;
+  let del2 = { status: "n/a" };
+  if (lab2Id) {
+    del2 = await api("DELETE", `/usuarios/${lab2Id}`, { token: tAdmin });
+  }
+  record({
+    codigo: "ET03-06c",
+    requisito: "RF-2.8",
+    rol: "admin",
+    esperado: "baja con control; ERS pide lógica",
+    http: del2.status,
+    resultado:
+      del2.status === 200 || del2.status === 204
+        ? deleteFisico
+          ? "no cumple (hallazgo baja física)"
+          : "cumple"
+        : lab2Id
+          ? "no cumple"
+          : "no ejecutado",
+    nota: deleteFisico
+      ? "DELETE físico en users.js (H9 patrón similar)"
+      : "Baja usuario laboratorio",
+    hipotesis: deleteFisico ? "H9 confirmada (usuarios)" : "",
+  });
+
   const med = await api("GET", "/usuarios", { token: tMedico });
   const pac = await api("GET", "/usuarios", { token: tPaciente });
   record({

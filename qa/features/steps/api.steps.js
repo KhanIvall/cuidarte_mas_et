@@ -81,3 +81,32 @@ Then("la respuesta debe ser una lista", async function () {
 Then("la respuesta debe incluir token", async function () {
   assert.ok(this.lastJson?.token, "Falta token en respuesta");
 });
+
+Given("registro un usuario laboratorio API con sufijo único", async function () {
+  const suffix = `gh${Date.now()}`;
+  this.labSuffix = suffix;
+  const body = {
+    nombre_usuario: suffix,
+    password: "Test1234",
+    correo: `${suffix}@lab.local`,
+    rut: "6666666-6",
+  };
+  const { status, json } = await this.api("POST", "/autenticacion/registro", { body });
+  assert.ok(status === 200 || status === 201, `Registro lab falló: ${status}`);
+  this.labUserId =
+    json?.usuario?.id ?? json?.id ?? json?.user?.id;
+  assert.ok(this.labUserId, "Sin id de usuario laboratorio");
+});
+
+When("actualizo por API el usuario laboratorio como {string}", async function (rol) {
+  const token = this.tokens[rol] || this.currentToken;
+  assert.ok(token, `Sin token para rol ${rol}`);
+  const correo =
+    rol === "admin"
+      ? `${this.labSuffix}-edit@lab.local`
+      : "medico-no-debe@lab.local";
+  await this.api("PUT", `/usuarios/${this.labUserId}`, {
+    token,
+    body: { correo },
+  });
+});

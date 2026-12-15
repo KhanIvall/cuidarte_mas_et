@@ -12,7 +12,9 @@ Fecha diseño: 2026-12-09 · Ambiente: API `http://localhost:4445`
 | ET03-03 | RF-1.2 | admin | GET con token tras logout UI | 401 si revoca | (ejecución) | H2 |
 | ET03-04 | NFR-SEG-9 | n/a | Revisión JWT_SECRET en código | sin fallback fijo | (ejecución) | H4 |
 | ET03-05 | RF-2 | anon | POST /autenticacion/registro | paciente por defecto | (ejecución) | Evidencias/ET-03 |
-| ET03-06 | RF-2.6–2.8 | admin | GET/PUT/DELETE usuarios | permitido | (ejecución) | Evidencias/ET-03 |
+| ET03-06a | RF-2.6 | admin | GET /usuarios | 200 lista | (ejecución) | Evidencias/ET-03 |
+| ET03-06b | RF-2.7 | admin/médico | PUT usuario laboratorio | admin 200; médico 403 | (ejecución) | Evidencias/ET-03 |
+| ET03-06c | RF-2.8 | admin | DELETE usuario laboratorio | baja (física = hallazgo H9) | (ejecución) | Evidencias/ET-03 |
 | ET03-07 | NFR-SEG-4 | médico/paciente | mismas rutas usuarios | 401/403 | (ejecución) | Evidencias/ET-03 |
 | ET03-08 | RF-3 | médico | buscar RUT, CRUD paciente | 200 operaciones válidas | (ejecución) | Evidencias/ET-03 |
 | ET03-09 | RB-1, NFR-USAB-4 | paciente | GET /pacientes | 401/403 | (ejecución) | H14 |

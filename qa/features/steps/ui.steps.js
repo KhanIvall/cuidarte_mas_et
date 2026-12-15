@@ -1,5 +1,7 @@
 const { Given, When, Then } = require("@cucumber/cucumber");
 const assert = require("assert");
+const fs = require("fs");
+const path = require("path");
 const { By, until, Key } = require("selenium-webdriver");
 
 const LAB = {
@@ -122,6 +124,8 @@ Then(
   "el token guardado sigue siendo aceptado por {string} {string}",
   async function (method, route) {
     const { status } = await this.api(method, route, { token: this.savedToken });
+    const note = `${method} ${route} tras logout UI: HTTP ${status} (hallazgo H2 si 200)\n`;
+    fs.writeFileSync(path.join(this.evidenceDir, "07_token_post_logout.txt"), note, "utf8");
     assert.strictEqual(
       status,
       200,
