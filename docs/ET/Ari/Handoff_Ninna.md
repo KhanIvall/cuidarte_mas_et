@@ -29,7 +29,7 @@ Fechas: 2026-12-08 (primera ronda) y 2026-12-15 (cierre de pendientes). Ambiente
 1. Guardar la contraseña con bcrypt y exigir 12 caracteres con mayúscula, minúscula, número y símbolo (NFR-SEG-2, Ley 19.628).
 2. Bloquear el login tras varios fallos consecutivos (ISO/IEC 25010, seguridad).
 3. Restringir CORS al origen del frontend y agregar `X-Content-Type-Options`, `X-Frame-Options` y una CSP en las respuestas normales (por ejemplo con helmet en Express y cabeceras en el servidor del frontend). Quitar `X-Powered-By` y la versión en `Server` (ISO/IEC 27001, hardening). ZAP lo confirma.
-4. Servir la API por TLS. Hoy Wireshark ve el JSON en claro (NFR-SEG-1). El cruce con la ficha de Skarlett queda pendiente de que ella pegue su ET-14.
+4. Servir la API por TLS. Hoy Wireshark ve el JSON en claro (NFR-SEG-1). La ficha de Skarlett (ET-14) llega a la misma conclusión: el laboratorio se publica por HTTP.
 5. En 390 px, apilar el login en una sola columna y pasar las tarjetas de la portada a 2 columnas o 1 (NFR-COMPAT-2).
 6. Para la escritura bajo carga: revisar las consultas de roles y auditoría que se repiten en cada POST/PUT/DELETE (cada petición consulta los roles en la base) y el tamaño del pool de conexiones de Postgres (NFR-PERF-1).
 7. Para la red móvil: dividir el bundle (lazy loading), comprimir con gzip/brotli y achicar la imagen del login (NFR-PERF-2).
