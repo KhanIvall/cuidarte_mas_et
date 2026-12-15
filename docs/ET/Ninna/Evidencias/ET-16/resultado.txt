@@ -18,6 +18,9 @@ Figuras
 12-letra-14px.png
 13-tab-contrasena.png
 14-paciente-juan-perez.png
+15-contraste-encabezado.png
+16-login-390.png
+17-boton-390.png
 
 Se dejaron fuera tres capturas. El login en reposo repite la pantalla de 01 y 02. Otra abre las herramientas del navegador con un aviso que tapa la página; de esa vista solo se usa el dato de ancho. La tercera muestra a Juan Pérez, pero corta la tabla de exámenes y no trae la dirección; la figura 14 la reemplaza.
 
@@ -47,8 +50,10 @@ NFR-USAB-1. Letra, ancho y foco
 11: login en el mismo ancho. Se leen las etiquetas Nombre de usuario y Contraseña, y el botón Entrar queda entero. La foto sigue a la derecha: la página no pasa a una sola columna.
 12: el recuadro medido hereda font-size 14px (1rem, regla del body). No se marcó el título, así que 14px no es el tamaño del encabezado. En ese recuadro no aparece el 12 px que nombra el ERS.
 13: en el login, Tab deja el borde azul y el cursor dentro de Contraseña. El campo Nombre de usuario, que quedó vacío, muestra "El nombre de usuario es requerido". La etiqueta Contraseña se lee junto al campo marcado.
-No se midió el contraste ni el alto del botón.
-Resultado: parcial.
+15: en /home, sesión médico, el encabezado "Bienvenido, medico" mide 29,75 px. El texto es rgb(50, 147, 186), que es #3293BA. El fondo del área principal es rgb(245, 245, 245). El contraste es 3,2 a 1. "Bienvenido," va en peso 400 y "medico" en peso 700. Para un título de ese tamaño el mínimo habitual es 3 a 1, y 3,2 lo supera. No llega a 4,5 a 1.
+16: login con el ancho de la ventana en 390 px. El contenedor sigue en flex-direction row. La columna del formulario mide 195 px y la foto queda al lado. No baja a una sola columna. El botón Entrar mide 139 px de ancho y 45,5 px de alto. La letra del botón es 15,75 px.
+17: inicio del médico en el mismo ancho de 390 px. "Cargar Nuevo Examen" mide 76 px de ancho y 76,3 px de alto; el texto se parte en tres líneas. "Editar Cuenta" mide 76 por 54,9 px. El botón "Abrir menú de navegación" y el "Menú de usuario" miden 37 por 37 px. La referencia habitual de un botón tocable es 44 por 44 px. Entrar la supera. Los dos íconos de 37 px no.
+Resultado: parcial. El alto de Entrar ya está medido. El login a 390 px sigue en dos columnas y los íconos del encabezado quedan bajo 44 px.
 
 Limitación
 No se hizo el estudio con 5 adultos mayores que pide el criterio del ERS. Esta revisión no lo reemplaza.
