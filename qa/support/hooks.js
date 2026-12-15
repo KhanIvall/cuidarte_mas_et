@@ -11,11 +11,11 @@ After(async function (scenario) {
     const stamp = new Date().toISOString().replace(/[:.]/g, "-");
     const status = scenario.result?.status === Status.PASSED ? "ok" : "fail";
     try {
-      await this.shot(`${stamp}_${status}_${this.scenarioName}`);
+      await this.shotAux(`${stamp}_${status}_${this.scenarioName}`);
       const logs = await this.driver.manage().logs().get("browser").catch(() => []);
       if (logs?.length) {
         const logPath = path.join(
-          this.evidenceDir,
+          path.resolve(__dirname, "../reports/screenshots"),
           `${stamp}_${status}_${this.scenarioName}_console.txt`
         );
         fs.writeFileSync(

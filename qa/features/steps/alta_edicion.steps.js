@@ -37,7 +37,7 @@ Before({ tags: "@alta-edicion" }, async function () {
 
 When("doy de alta un paciente de laboratorio con datos únicos", async function () {
   // Alta por API con el JWT de la sesión UI (médico); la UI se valida en búsqueda/captura.
-  // El formulario MUI completo se evidencia con Playwright (npm run evidence:alta).
+  // Las capturas intermedias van a qa/reports/screenshots; la canónica la toma el paso "guardo captura".
   const p = ensurePaciente();
   this.labPaciente = p;
   const token = await this.driver.executeScript("return localStorage.getItem('token');");
@@ -62,7 +62,15 @@ When("doy de alta un paciente de laboratorio con datos únicos", async function 
 
   await this.driver.get(`${this.baseUrl}/pacientes`);
   await this.driver.wait(until.elementLocated(By.xpath("//button[contains(.,'Registrar Paciente')]")), 15000);
-  await this.shot("medico_alta_paciente_form_disponible");
+  await this.shotAux("medico_alta_paciente_form_disponible");
+  // 08a: formulario de alta abierto (página completa).
+  const registrar = await this.driver.findElement(By.xpath("//button[contains(.,'Registrar Paciente')]"));
+  await this.driver.executeScript("arguments[0].click();", registrar);
+  await this.driver.wait(until.elementLocated(By.xpath("//*[contains(.,'Registrar nuevo paciente')]")), 15000);
+  await this.driver.sleep(600);
+  await this.shotFull("08a_medico_formulario_alta");
+  await this.driver.get(`${this.baseUrl}/pacientes`);
+  await this.driver.wait(until.elementLocated(By.xpath("//button[contains(.,'Registrar Paciente')]")), 15000);
 });
 
 async function buscarPorRutUI(driver, rut) {
@@ -105,7 +113,7 @@ Then("debo ver el paciente recién creado en la búsqueda", async function () {
       apiCheck.status === 200,
     `No aparece ficha del paciente. Texto: ${body.slice(0, 400)}`
   );
-  await this.shot("medico_alta_paciente_busqueda");
+  await this.shotAux("medico_alta_paciente_busqueda");
 });
 
 When("busco el paciente de laboratorio por RUT", async function () {
@@ -145,13 +153,21 @@ async function editarTelefono(world, telefono) {
   assert.ok(status === 200, `Edición API falló HTTP ${status}: ${JSON.stringify(json)}`);
   await driver.get(`${world.baseUrl}/pacientes`);
   await buscarPorRutUI(driver, p.rut);
-  await world.shot("edicion_paciente_ficha");
+  await world.shotAux("edicion_paciente_ficha");
 }
 
 When("edito el teléfono del paciente a un valor de prueba", async function () {
   this.labPaciente.telefono = `+5692${String(Date.now()).slice(-7)}`;
   if (state.paciente) state.paciente.telefono = this.labPaciente.telefono;
   await editarTelefono(this, this.labPaciente.telefono);
+  // 09a: formulario de edición del médico (página completa).
+  const editar = await this.driver.wait(until.elementLocated(By.xpath("//button[contains(.,'Editar Paciente')]")), 15000);
+  await this.driver.executeScript("arguments[0].click();", editar);
+  await this.driver.wait(until.elementLocated(By.xpath("//*[contains(.,'Modifica los datos del paciente')]")), 15000);
+  await this.driver.sleep(600);
+  await this.shotFull("09a_medico_form_edicion");
+  await this.driver.get(`${this.baseUrl}/pacientes`);
+  await buscarPorRutUI(this.driver, this.labPaciente.rut);
 });
 
 When("edito el teléfono del paciente a un valor de prueba admin", async function () {
@@ -193,6 +209,9 @@ When("abro el formulario de nuevo examen", async function () {
     ),
     20000
   );
+  // 10a: formulario de nuevo examen (página completa).
+  await driver.sleep(600);
+  await this.shotFull("10a_medico_form_nuevo_examen");
 });
 
 When("creo un examen de laboratorio para el paciente de prueba", async function () {
@@ -225,7 +244,7 @@ When("creo un examen de laboratorio para el paciente de prueba", async function 
   state.examenId = json?.id;
   await this.driver.get(`${this.baseUrl}/examenes`);
   await this.driver.sleep(1200);
-  await this.shot("medico_alta_examen_listado");
+  await this.shotAux("medico_alta_examen_listado");
 });
 
 Then("debo ver el examen en el listado", async function () {
@@ -257,7 +276,7 @@ When("edito el diagnóstico del primer examen editable", async function () {
   assert.ok(status === 200, `Edición examen HTTP ${status}: ${JSON.stringify(json)}`);
   await this.driver.get(`${this.baseUrl}/examenes?edit=${examenId}`);
   await this.driver.sleep(1500);
-  await this.shot("medico_edicion_examen_form");
+  await this.shotAux("medico_edicion_examen_form");
 });
 
 Then("debo ver el título de editar examen o el listado actualizado", async function () {

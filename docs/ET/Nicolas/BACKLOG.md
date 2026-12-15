@@ -20,6 +20,7 @@ El guard de React no cuenta como autorización. La prueba de rol se hace contra 
 - [x] ET-06 Wireshark de sesión
 - [x] Handoff a Ninna
 - [x] ET-19 Propuestas apartado 7 — [`ET-19-Propuestas.md`](./ET-19-Propuestas.md)
+- [x] ET-20 RF-2.7 y RF-2.8 por API — corrida oficial 15-12 (`Evidencias/ET-03/resultados_ET03.md`, ET03-06b/c)
 
 ---
 

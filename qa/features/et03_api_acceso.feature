@@ -68,6 +68,16 @@ Característica: Control de acceso y funcionalidad API (ET-03)
     Cuando consulto "GET" "/auditoria" con mi token
     Entonces el código HTTP debe ser 200
 
+  @RF27
+  Escenario: RF-2.7 admin edita usuario laboratorio y médico recibe 403
+    Dado que inicio sesión API como "admin"
+    Y registro un usuario laboratorio API con sufijo único
+    Cuando actualizo por API el usuario laboratorio como "admin"
+    Entonces el código HTTP debe ser 200
+    Dado que inicio sesión API como "medico"
+    Cuando actualizo por API el usuario laboratorio como "medico"
+    Entonces el código HTTP debe ser 401 o 403
+
   Escenario: Médico busca paciente por RUT
     Dado que inicio sesión API como "medico"
     Cuando consulto "GET" "/pacientes/buscar/rut/11111111-1" con mi token

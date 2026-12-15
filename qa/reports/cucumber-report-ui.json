@@ -1,0 +1,1333 @@
+[
+  {
+    "description": "  Como evaluador de la ET\n  Quiero evidenciar alta y edición de paciente y examen según rol\n  Para la defensa y trazabilidad RF-3 / RB-1",
+    "elements": [
+      {
+        "description": "",
+        "id": "alta-y-edición-por-rol-(et-04-ampliación);médico-da-de-alta-un-paciente-nuevo",
+        "keyword": "Escenario",
+        "line": 11,
+        "name": "Médico da de alta un paciente nuevo",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 813400
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 181299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1039141900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 12,
+            "name": "inicio sesión UI como \"medico\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 627274100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 13,
+            "name": "doy de alta un paciente de laboratorio con datos únicos",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1392392399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 14,
+            "name": "debo ver el paciente recién creado en la búsqueda",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:98"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2505695400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 15,
+            "name": "guardo captura \"medico_alta_paciente\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 143729099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 154866200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          },
+          {
+            "name": "@alta-edicion",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "alta-y-edición-por-rol-(et-04-ampliación);médico-edita-un-paciente-existente",
+        "keyword": "Escenario",
+        "line": 17,
+        "name": "Médico edita un paciente existente",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 219500
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 165699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1026337499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 18,
+            "name": "inicio sesión UI como \"medico\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 667877499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 19,
+            "name": "busco el paciente de laboratorio por RUT",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:119"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2466660200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 20,
+            "name": "edito el teléfono del paciente a un valor de prueba",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:159"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6007826600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 21,
+            "name": "debo ver el teléfono actualizado en la ficha",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:179"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1125051200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 22,
+            "name": "guardo captura \"medico_edicion_paciente\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 174615999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 144909999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          },
+          {
+            "name": "@alta-edicion",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "alta-y-edición-por-rol-(et-04-ampliación);médico-crea-y-edita-un-examen-del-paciente",
+        "keyword": "Escenario",
+        "line": 24,
+        "name": "Médico crea y edita un examen del paciente",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 90599
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 184700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1124550699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 25,
+            "name": "inicio sesión UI como \"medico\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 666267700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 26,
+            "name": "abro el formulario de nuevo examen",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:193"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2045592599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 27,
+            "name": "creo un examen de laboratorio para el paciente de prueba",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:217"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1437202799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 28,
+            "name": "debo ver el examen en el listado",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:250"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 889364699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 29,
+            "name": "guardo captura \"medico_alta_examen\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 170424100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 30,
+            "name": "edito el diagnóstico del primer examen editable",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:262"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1741761099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 31,
+            "name": "debo ver el título de editar examen o el listado actualizado",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:282"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27128000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 32,
+            "name": "guardo captura \"medico_edicion_examen\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 150646300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 116325499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          },
+          {
+            "name": "@alta-edicion",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "alta-y-edición-por-rol-(et-04-ampliación);admin-puede-editar-paciente-existente",
+        "keyword": "Escenario",
+        "line": 34,
+        "name": "Admin puede editar paciente existente",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 72899
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 39700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 966938699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 35,
+            "name": "inicio sesión UI como \"admin\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 621697599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 36,
+            "name": "busco el paciente de laboratorio por RUT",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:119"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2453192500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 37,
+            "name": "edito el teléfono del paciente a un valor de prueba admin",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:173"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2558263500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 38,
+            "name": "debo ver el teléfono actualizado en la ficha",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:179"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1126055899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 39,
+            "name": "guardo captura \"admin_edicion_paciente\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 168105100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 147529299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          },
+          {
+            "name": "@alta-edicion",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "alta-y-edición-por-rol-(et-04-ampliación);paciente-no-opera-alta-de-pacientes-ajenos",
+        "keyword": "Escenario",
+        "line": 41,
+        "name": "Paciente no opera alta de pacientes ajenos",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 100899
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 31099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1087776499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 42,
+            "name": "inicio sesión UI como \"paciente\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 713591300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 43,
+            "name": "navego a \"/pacientes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 903111299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 44,
+            "name": "no debo ver el botón de registrar paciente o no opero el alta",
+            "match": {
+              "location": "features\\steps\\alta_edicion.steps.js:294"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20145900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 45,
+            "name": "guardo captura \"paciente_sin_alta_api\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 155861599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 133389499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          },
+          {
+            "name": "@alta-edicion",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "alta-y-edición-por-rol-(et-04-ampliación)",
+    "line": 3,
+    "keyword": "Característica",
+    "name": "Alta y edición por rol (ET-04 ampliación)",
+    "tags": [
+      {
+        "name": "@ui",
+        "line": 2
+      },
+      {
+        "name": "@et04",
+        "line": 2
+      },
+      {
+        "name": "@selenium",
+        "line": 2
+      },
+      {
+        "name": "@alta-edicion",
+        "line": 2
+      }
+    ],
+    "uri": "features\\et04_alta_edicion_rol.feature"
+  },
+  {
+    "description": "  Como evaluador de la ET\n  Quiero automatizar los flujos ya descritos en ET-03\n  Para evidenciar ejecución ordenada y trazabilidad requisito → caso → resultado",
+    "elements": [
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);login-de-paciente-y-llegada-a-sus-resultados",
+        "keyword": "Escenario",
+        "line": 11,
+        "name": "Login de paciente y llegada a sus resultados",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 217400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1236213499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 12,
+            "name": "inicio sesión UI como \"paciente\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 692329299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 13,
+            "name": "navego a \"/mis-resultados\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 899137199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 14,
+            "name": "la URL actual debe contener \"/mis-resultados\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6823600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 15,
+            "name": "guardo captura \"paciente_mis_resultados\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 133130899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 111872400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);login-de-médico,-listado-de-pacientes-y-exámenes",
+        "keyword": "Escenario",
+        "line": 17,
+        "name": "Login de médico, listado de pacientes y exámenes",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 82900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1159301699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 18,
+            "name": "inicio sesión UI como \"medico\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 707153100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 19,
+            "name": "navego a \"/pacientes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 912253199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 20,
+            "name": "la URL actual debe contener \"/pacientes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5946600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 21,
+            "name": "guardo captura \"medico_pacientes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 166493500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 22,
+            "name": "navego a \"/examenes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 982163699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 23,
+            "name": "la URL actual debe contener \"/examenes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6196499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 24,
+            "name": "guardo captura \"medico_examenes\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 214078200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 213548499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);login-de-admin-y-apertura-de-usuarios-y-auditoría",
+        "keyword": "Escenario",
+        "line": 26,
+        "name": "Login de admin y apertura de usuarios y auditoría",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 141900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1293959700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 27,
+            "name": "inicio sesión UI como \"admin\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 708809099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 28,
+            "name": "navego a \"/usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1015110299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 29,
+            "name": "la URL actual debe contener \"/usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6811399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 30,
+            "name": "guardo captura \"admin_usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 174414700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 31,
+            "name": "navego a \"/auditoria\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 989177599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 32,
+            "name": "la URL actual debe contener \"/auditoria\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:103"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4501300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 33,
+            "name": "guardo captura \"admin_auditoria\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 159697700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 126774800
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);caso-negativo-de-rol-paciente-en-ruta-admin",
+        "keyword": "Escenario",
+        "line": 35,
+        "name": "Caso negativo de rol paciente en ruta admin",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 84999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 885054199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 36,
+            "name": "inicio sesión UI como \"paciente\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 563345000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 37,
+            "name": "navego a \"/usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 868126799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 38,
+            "name": "no debo permanecer autorizado en \"/usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:108"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29326600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 39,
+            "name": "guardo captura \"paciente_bloqueado_usuarios\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 101175400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 98726699
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "flujos-críticos-ui-por-rol-(et-04-selenium);logout-de-interfaz-no-revoca-el-token-en-api",
+        "keyword": "Escenario",
+        "line": 41,
+        "name": "Logout de interfaz no revoca el token en API",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 125599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que abro el navegador en el frontend ET",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1029799599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 42,
+            "name": "inicio sesión UI como \"admin\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 659929100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 43,
+            "name": "guardo el token de sesión local",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10038100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 44,
+            "name": "cierro sesión desde la interfaz",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:73"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1101868300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 45,
+            "name": "el token guardado sigue siendo aceptado por \"GET\" \"/auditoria\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:123"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18183100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 46,
+            "name": "guardo captura \"logout_sin_revocacion\"",
+            "match": {
+              "location": "features\\steps\\ui.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 484934099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 283720000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ui",
+            "line": 2
+          },
+          {
+            "name": "@et04",
+            "line": 2
+          },
+          {
+            "name": "@selenium",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "flujos-críticos-ui-por-rol-(et-04-selenium)",
+    "line": 3,
+    "keyword": "Característica",
+    "name": "Flujos críticos UI por rol (ET-04 Selenium)",
+    "tags": [
+      {
+        "name": "@ui",
+        "line": 2
+      },
+      {
+        "name": "@et04",
+        "line": 2
+      },
+      {
+        "name": "@selenium",
+        "line": 2
+      }
+    ],
+    "uri": "features\\et04_flujos_ui.feature"
+  }
+]

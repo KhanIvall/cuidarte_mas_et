@@ -1,0 +1,1096 @@
+[
+  {
+    "description": "  Como evaluador de la ET\n  Quiero ejecutar casos contra la API local\n  Para cerrar hipótesis de auth, RBAC, documentos y auditoría",
+    "elements": [
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);no-existen-endpoints-de-logout-ni-refresh",
+        "keyword": "Escenario",
+        "line": 12,
+        "name": "No existen endpoints de logout ni refresh",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 869899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95661900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 13,
+            "name": "consulto \"POST\" \"/autenticacion/logout\" sin cuerpo",
+            "match": {
+              "location": "features\\steps\\api.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11804900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 14,
+            "name": "el código HTTP debe ser 404",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 577700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 15,
+            "name": "consulto \"POST\" \"/autenticacion/refresh\" sin cuerpo",
+            "match": {
+              "location": "features\\steps\\api.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5283500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 16,
+            "name": "el código HTTP debe ser 404",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 365200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 574000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          },
+          {
+            "name": "@H2",
+            "line": 11
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);catálogo-tipo-examen-responde-sin-autenticación",
+        "keyword": "Escenario",
+        "line": 19,
+        "name": "Catálogo tipo-examen responde sin autenticación",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 227100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7612900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 20,
+            "name": "consulto \"GET\" \"/tipo-examen\" sin cuerpo",
+            "match": {
+              "location": "features\\steps\\api.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4976100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 21,
+            "name": "el código HTTP debe ser 200",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 230300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 22,
+            "name": "la respuesta debe ser una lista",
+            "match": {
+              "location": "features\\steps\\api.steps.js:77"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 190599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 38700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          },
+          {
+            "name": "@H13",
+            "line": 18
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);roles-sin-token-y-con-token-de-paciente",
+        "keyword": "Escenario",
+        "line": 25,
+        "name": "Roles sin token y con token de paciente",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 71199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9238199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 26,
+            "name": "consulto \"GET\" \"/roles\" sin cuerpo",
+            "match": {
+              "location": "features\\steps\\api.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6449300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 27,
+            "name": "el código HTTP debe ser 200",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 128300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 28,
+            "name": "que inicio sesión API como \"paciente\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21113200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 29,
+            "name": "consulto \"GET\" \"/roles\" con mi token",
+            "match": {
+              "location": "features\\steps\\api.steps.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5569899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 30,
+            "name": "el código HTTP debe ser 200",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 189499
+            }
+          },
+          {
+            "arguments": [
+              {
+                "content": "{\"nombre\":\"rol-et-tmp\"}",
+                "line": 32
+              }
+            ],
+            "keyword": "Cuando ",
+            "line": 31,
+            "name": "consulto \"POST\" \"/roles\" con cuerpo:",
+            "match": {
+              "location": "features\\steps\\api.steps.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7320799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 35,
+            "name": "el código HTTP no debe ser 401 ni 403",
+            "match": {
+              "location": "features\\steps\\api.steps.js:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 261600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 43599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          },
+          {
+            "name": "@H7",
+            "line": 24
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);post-auditoría-acepta-token-de-paciente-y-texto-arbitrario",
+        "keyword": "Escenario",
+        "line": 38,
+        "name": "POST auditoría acepta token de paciente y texto arbitrario",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 213000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7129099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 39,
+            "name": "que inicio sesión API como \"paciente\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35745299
+            }
+          },
+          {
+            "arguments": [
+              {
+                "content": "{\"accion\":\"ET_TEST\",\"detalles\":\"texto arbitrario de prueba\"}",
+                "line": 41
+              }
+            ],
+            "keyword": "Cuando ",
+            "line": 40,
+            "name": "consulto \"POST\" \"/auditoria\" con cuerpo:",
+            "match": {
+              "location": "features\\steps\\api.steps.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9211999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 44,
+            "name": "el código HTTP debe ser 201",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 139799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 53300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          },
+          {
+            "name": "@H8",
+            "line": 37
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);static-files-documentos-sin-token",
+        "keyword": "Escenario",
+        "line": 47,
+        "name": "Static files documentos sin token",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 91899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8852699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 48,
+            "name": "consulto \"GET\" \"/files/documentos/\" sin cuerpo",
+            "match": {
+              "location": "features\\steps\\api.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5130999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 49,
+            "name": "el código HTTP no debe ser 401 ni 403",
+            "match": {
+              "location": "features\\steps\\api.steps.js:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 214500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 54500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          },
+          {
+            "name": "@H11",
+            "line": 46
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);paciente-no-lista-pacientes-ajenos-por-api",
+        "keyword": "Escenario",
+        "line": 52,
+        "name": "Paciente no lista pacientes ajenos por API",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 89100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5865700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 53,
+            "name": "que inicio sesión API como \"paciente\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14827200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 54,
+            "name": "consulto \"GET\" \"/pacientes\" con mi token",
+            "match": {
+              "location": "features\\steps\\api.steps.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6493399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 55,
+            "name": "el código HTTP debe ser 401 o 403",
+            "match": {
+              "location": "features\\steps\\api.steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 463400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 76800
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          },
+          {
+            "name": "@H14",
+            "line": 51
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);login-correcto-e-incorrecto",
+        "keyword": "Escenario",
+        "line": 57,
+        "name": "Login correcto e incorrecto",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 74900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6955199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 58,
+            "name": "intento login API con usuario \"admin\" y clave \"admin\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13756400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 59,
+            "name": "el código HTTP debe ser 200",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 219299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 60,
+            "name": "la respuesta debe incluir token",
+            "match": {
+              "location": "features\\steps\\api.steps.js:81"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 148700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 61,
+            "name": "intento login API con usuario \"admin\" y clave \"clave-incorrecta\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8936799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 62,
+            "name": "el código HTTP debe ser 401",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 126600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 26100
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);admin-lista-usuarios-y-auditoría",
+        "keyword": "Escenario",
+        "line": 64,
+        "name": "Admin lista usuarios y auditoría",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 119700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7234100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 65,
+            "name": "que inicio sesión API como \"admin\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10535699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 66,
+            "name": "consulto \"GET\" \"/usuarios\" con mi token",
+            "match": {
+              "location": "features\\steps\\api.steps.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7686000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 67,
+            "name": "el código HTTP debe ser 200",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 250700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 68,
+            "name": "consulto \"GET\" \"/auditoria\" con mi token",
+            "match": {
+              "location": "features\\steps\\api.steps.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12694500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 69,
+            "name": "el código HTTP debe ser 200",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 418499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 65300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);rf-2.7-admin-edita-usuario-laboratorio-y-médico-recibe-403",
+        "keyword": "Escenario",
+        "line": 72,
+        "name": "RF-2.7 admin edita usuario laboratorio y médico recibe 403",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 130200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7799399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 73,
+            "name": "que inicio sesión API como \"admin\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13527999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Y ",
+            "line": 74,
+            "name": "registro un usuario laboratorio API con sufijo único",
+            "match": {
+              "location": "features\\steps\\api.steps.js:85"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21283699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 75,
+            "name": "actualizo por API el usuario laboratorio como \"admin\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:101"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13507700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 76,
+            "name": "el código HTTP debe ser 200",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 108000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 77,
+            "name": "que inicio sesión API como \"medico\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8630600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 78,
+            "name": "actualizo por API el usuario laboratorio como \"medico\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:101"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5260000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 79,
+            "name": "el código HTTP debe ser 401 o 403",
+            "match": {
+              "location": "features\\steps\\api.steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 118300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 46499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          },
+          {
+            "name": "@RF27",
+            "line": 71
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "control-de-acceso-y-funcionalidad-api-(et-03);médico-busca-paciente-por-rut",
+        "keyword": "Escenario",
+        "line": 81,
+        "name": "Médico busca paciente por RUT",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 72799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 9,
+            "name": "que la API está disponible en el ambiente ET",
+            "match": {
+              "location": "features\\steps\\api.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6329099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 82,
+            "name": "que inicio sesión API como \"medico\"",
+            "match": {
+              "location": "features\\steps\\api.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11759000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 83,
+            "name": "consulto \"GET\" \"/pacientes/buscar/rut/11111111-1\" con mi token",
+            "match": {
+              "location": "features\\steps\\api.steps.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9427800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 84,
+            "name": "el código HTTP debe ser 200",
+            "match": {
+              "location": "features\\steps\\api.steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 164999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 71600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 2
+          },
+          {
+            "name": "@et03",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "control-de-acceso-y-funcionalidad-api-(et-03)",
+    "line": 3,
+    "keyword": "Característica",
+    "name": "Control de acceso y funcionalidad API (ET-03)",
+    "tags": [
+      {
+        "name": "@api",
+        "line": 2
+      },
+      {
+        "name": "@et03",
+        "line": 2
+      }
+    ],
+    "uri": "features\\et03_api_acceso.feature"
+  }
+]

@@ -12,4 +12,6 @@ Solo archivos canónicos. Sin capturas `FAIL` ni dumps intermedios.
 | `11` | Edición examen |
 | `12` | Edición paciente como admin |
 | `13` + `13_paciente_alta_api.txt` | Paciente en UI vs rechazo API 403 |
-| `reporte_*.md` | Resumen de corridas |
+| `CORRIDA_OFICIAL.md` | Manifiesto de la última corrida Cucumber/Selenium |
+
+Reportes HTML: `qa/reports/cucumber-report-ui.html` y `cucumber-report-api.html`.
