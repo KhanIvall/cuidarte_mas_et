@@ -244,7 +244,7 @@
   <div class="head"><h2 class="anim d1">Cinco riesgos de sesión, roles y auditoría se confirmaron en la API</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
   <div class="body">
     <div class="grid g3">
-      <article class="card soft inc anim d2">
+      <article class="card soft inc anim d2" tabindex="0" role="button" data-eg="et03-h2">
         <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></span>HZ-09 · CP-02</span><span class="chip no">No cumple</span></div>
         <h3>Revocar el token</h3>
         <div class="term"><p>CP-02</p><p>token válido tras el cierre de sesión</p></div>
@@ -259,7 +259,7 @@
         <h3>Exigir admin en la API</h3>
         <div class="term"><p>RF-1.2, la API lo sigue aceptando</p><p>roles y tipos de examen sin sesión</p></div>
       </article>
-      <article class="card soft inc anim d5">
+      <article class="card soft inc anim d5" tabindex="0" role="button" data-eg="et03-h8">
         <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg></span>HZ-12 · CP-18</span><span class="chip no">No cumple</span></div>
         <h3>Quién puede escribir</h3>
         <div class="term"><p>CP-18</p><p>un paciente inserta filas, 201</p></div>
@@ -269,7 +269,7 @@
         <h3>Documentos con rol</h3>
         <div class="term"><p>CP-17</p><p>carpeta sin sesión en el código, anónimo vio 404</p></div>
       </article>
-      <article class="card soft inc anim d7">
+      <article class="card soft inc anim d7" tabindex="0" role="button" data-eg="et03-h9">
         <div class="row between"><span class="tag tagline"><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg></span>HZ-16 · CP-13</span><span class="chip no">No cumple</span></div>
         <h3>Baja lógica</h3>
         <div class="term"><p>CP-13</p><p>la baja de exámenes es física</p></div>
@@ -279,11 +279,11 @@
   </div>
 </section>
 
-<section class="slide" id="lamina-8" data-section="Automatización" data-presenter="Nicolás Barra" data-say="La interfaz se automatizó con Cucumber, en cinco escenarios escritos en Gherkin. El paciente llega a sus resultados, el médico trabaja con pacientes y exámenes, el administrador revisa usuarios y auditoría, un paciente no entra a una ruta de administración y el último escenario revisa el token después del cierre. Los cinco pasaron, con 32 de 32 pasos en unos 16 segundos. Ese tiempo cambia el costo de la regresión, porque repetir la suite después de cada cambio no exige horas de prueba manual y deja evidencia fechada. La suite también muestra su límite. El cierre funciona en pantalla, pero la API sigue aceptando el token, y eso solo lo detecta la prueba de API. SQLMap en nivel 1 no encontró inyección en login ni en la búsqueda.">
+<section class="slide" id="lamina-8" data-section="Automatización" data-presenter="Nicolás Barra" data-say="La interfaz se automatizó con Cucumber y Gherkin: cinco escenarios de flujo crítico más cinco de alta y edición por rol, diez de diez en verde. El paciente llega a sus resultados, el médico da de alta y edita paciente y examen, el administrador revisa usuarios y auditoría, un paciente no opera rutas de admin y un escenario contrasta logout en pantalla con el token que la API sigue aceptando. Los pasos base son treinta y dos de treinta y dos en unos dieciséis segundos; la ampliación suma capturas en Evidencias ET-04. La suite no reemplaza la API: ocultar un botón no impide la llamada directa. SQLMap en nivel uno no encontró inyección en login ni en la búsqueda por RUT.">
   <header class="top anim"><img class="logo" src="cuidarte-logo.svg" alt="Cuidarte+"><span class="pill"><i></i><b>08</b><span>Herramientas</span></span></header>
   <div class="head"><h2 class="anim d1">La suite de interfaz pasó cinco de cinco escenarios en unos 16 segundos</h2><svg class="rib anim d2" viewBox="0 0 140 18" aria-hidden="true"><path class="p1" pathLength="1" d="M1 10H44L49 10L53 4L58 15L62 7L65 10H96"/><path class="p2" pathLength="1" d="M103 9.5L107.5 14L117 4.5"/><circle class="p3" cx="128" cy="10" r="2.6"/></svg></div>
   <div class="suite2">
-    <article class="run-hero anim d3" tabindex="0" role="button" aria-label="Abrir evidencias de la corrida de interfaz">
+    <article class="run-hero anim d3" tabindex="0" role="button" data-eg="sc-run" aria-label="Abrir evidencias de la corrida de interfaz">
       <div class="run-hero-top">
         <p class="k">Suite Cucumber</p>
         <span class="chip ok">5 de 5</span>
@@ -311,20 +311,20 @@
       </div>
       <ul class="run-facts">
         <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></span><span><b>10-12 dic</b><small>ejecución</small></span></li>
-        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg></span><span><b>6 de 6</b><small>criterio</small></span></li>
+        <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg></span><span><b>10/10</b><small>Cucumber</small></span></li>
         <li><span class="ic sm"><svg class="ico" aria-hidden="true"><use href="#i-branch"/></svg></span><span><b>esta ET</b><small>versión 2.0</small></span></li>
       </ul>
       <div class="run-grow">
         <div class="rg"><span>Plan</span><b>CP-21</b><span class="rg-track"><i style="--w:100%"></i></span></div>
-        <div class="rg"><span>Corrida</span><b>0</b><span class="rg-track"><i style="--w:0%"></i></span></div>
+        <div class="rg"><span>Corrida</span><b>10/10</b><span class="rg-track"><i style="--w:100%"></i></span></div>
       </div>
       <div class="pips-row">
         <div class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <span>sin corrida en este repositorio</span>
+        <span>Evidencias/ET-04 · qa/reports/cucumber-report.html</span>
       </div>
     </article>
     <ul class="scene-grid anim d4">
-      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de autenticación">
+      <li class="sc" tabindex="0" role="button" data-eg="sc-auth" aria-label="Abrir evidencias de autenticación">
         <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-key"/></svg></span>
         <div>
           <div class="row between"><h3>Paciente a resultados</h3><span class="chip ok">Pasa</span></div>
@@ -332,7 +332,7 @@
           <span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span>
         </div>
       </li>
-      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de humo por rol">
+      <li class="sc" tabindex="0" role="button" data-eg="sc-humo" aria-label="Abrir evidencias de humo por rol">
         <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>
         <div>
           <div class="row between"><h3>Médico y exámenes</h3><span class="chip ok">Pasa</span></div>
@@ -340,7 +340,7 @@
           <span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span>
         </div>
       </li>
-      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de exámenes">
+      <li class="sc" tabindex="0" role="button" data-eg="sc-exa" aria-label="Abrir evidencias de exámenes">
         <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg></span>
         <div>
           <div class="row between"><h3>Admin y auditoría</h3><span class="chip ok">Pasa</span></div>
@@ -348,7 +348,7 @@
           <span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span>
         </div>
       </li>
-      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de pacientes">
+      <li class="sc" tabindex="0" role="button" data-eg="sc-pac" aria-label="Abrir evidencias de pacientes">
         <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg></span>
         <div>
           <div class="row between"><h3>Paciente en ruta admin</h3><span class="chip ok">Pasa</span></div>
@@ -356,7 +356,7 @@
           <span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span>
         </div>
       </li>
-      <li class="sc" tabindex="0" role="button" aria-label="Abrir evidencias de roles">
+      <li class="sc" tabindex="0" role="button" data-eg="sc-rbac" aria-label="Abrir evidencias de roles">
         <span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span>
         <div>
           <div class="row between"><h3>Token tras el cierre</h3><span class="chip ok">Pasa</span></div>

@@ -53,3 +53,11 @@ Salidas en `Evidencias/ET-05/`. Conclusión (level 1 boolean): **no explotable e
 ## Handoff — Hecho
 
 Archivo: `docs/ET/Nicolas/Handoff_Ninna.md` (tabla, hipótesis, rutas, propuestas apartado 7, IE6/IE8).
+
+---
+
+## Sincronización dev — 2026-12-15
+
+- Merge fast-forward `origin/dev` (entregables Ninna + evidencia Skarlett ET-13…ET-15).
+- ET-19 formalizado en `ET-19-Propuestas.md` para integración del apartado 7.
+- PPT HTML lámina 8: barra de corrida y galerías apuntan a `Evidencias/ET-04/` de esta ET.
